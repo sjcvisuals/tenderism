@@ -6,7 +6,7 @@ The page is `index.html`. Notice data is `notices.json`, refreshed from Find a T
 
 ## Publish
 
-GitHub Pages, from the `main` branch, root folder. The address is `https://sjcvisuals.github.io/tenderism/`.
+GitHub Actions publishes the page on every push to `main`. The address is `https://sjcvisuals.github.io/tenderism/`.
 
 ## Refresh locally
 
