@@ -1,0 +1,305 @@
+{
+  "generatedAt": "2026-11-30T17:33:17.311Z",
+  "source": "Find a Tender and Contracts Finder",
+  "notices": [
+    {
+      "id": "cf-ocds-b5fd17-fbd6419b-01a6-4dd7-bd12-eb80abffa2af",
+      "ocid": "ocds-b5fd17-fbd6419b-01a6-4dd7-bd12-eb80abffa2af",
+      "source": "contracts-finder",
+      "title": "National Trust - NI - Lead Designer & Multidisciplinary team for capital works for CaR Visitor Infrastructure Project",
+      "buyer": "THE NATIONAL TRUST FOR PLACES OF HISTORIC INTEREST OR NATURAL BEAUTY",
+      "description": "The National Trust is seeking to appoint a Lead Designer and multidisciplinary consultancy team to support the Carrick-a-Rede Visitor Infrastructure Project. This landmark project aims to sustainably grow visitor numbers to 250,000 annually within seven years, enhance the visitor experience, and strengthen Carrick-a-Rede's position as a premier destination along the Causeway Coastal Route.\nThe appointed team will help develop and deliver infrastructure improvements that support long-term growth, conservation objectives, and positive community outcomes. Interested organisations are invited to demonstrate their experience, capability, and innovative approach to delivering this high-profile visitor destination project.\nClosing Date for RFP - 2nd December 2026\nDeadline for Queries - 25th November 2026\nAward Contract - 9th December 2026\nThis opportunity is being conducted on the Proactis Plaza portal.\nhttps://supplierlive.proactisp2p.com/\nClick on the \"Opportunities\" button and filter on\nCustomer name - The National Trust\nAll communication is to be carried out via the Proactis portal",
+      "value": 40000,
+      "deadline": "2026-12-02T16:00:00Z",
+      "clarificationDeadline": null,
+      "region": "Northern Ireland, United Kingdom · SWINDON, England",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/a17cebab-4b5c-4273-8ffc-6d579de4a34d",
+      "stage": "tender",
+      "lots": [],
+      "score": 62,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: lead designer, visitor experience."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-11-04T19:57:00Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07b757",
+      "ocid": "ocds-h6vhtk-07b757",
+      "source": "find-a-tender",
+      "title": "National Gallery Events Supplier Framework",
+      "buyer": "National Gallery",
+      "description": "The National Gallery wishes to establish a Framework Agreement for the provision of Event Services for events held across Gallery sites. The Framework will consist of 5 lots, namely: Catering; Floristry; Production; Furniture; Entertainment\nThe Gallery's ambitious and evolving events programme ranges from intimate receptions and dinners to exhibition openings, film screenings, experiential events, major brand activations and exclusive Gallery takeovers. Events can accommodate up to 2,000 guests, with multiple events taking place simultaneously.\nEvery event should contribute positively to the Gallery's reputation, deliver exceptional guest experiences, broaden audience engagement and generate vital income in support of the Gallery's charitable and cultural objectives.\nThe Framework is intended for experienced suppliers with a proven track record of delivering high-quality events in prestigious, heritage, cultural or similarly complex venues. Suppliers must demonstrate the resources, expertise and operational capability to meet the demands of a unique public building and a wide range of clients and event formats.\nWe are seeking creative, forward-thinking partners who bring fresh ideas and develop imaginative, practical and commercially viable solutions that enhance the Gallery's events offer and guest experience\nThe Approved Supplier List supports external clients including Corporate Members and Sponsors, Venue Hire Clients and Donors. Appointments are made directly by the client, and inclusion does not guarantee any minimum level of work, either directly from the Gallery or from clients. A 10% commission is payable to the Gallery on contracts awarded through the Approved Supplier List.\nThis Framework Agreement will operate for a period of four years. Note that the values for each Lot are estimates only and actuals may vary; these estimates include spend by external clients as well as Gallery spend.",
+      "value": 22720000,
+      "deadline": "2026-12-04T12:00:00Z",
+      "clarificationDeadline": "2026-11-23T12:00:00Z",
+      "region": "UKI32, United Kingdom · London, UKI32, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/106123-2026",
+      "stage": "tender",
+      "lots": [
+        {
+          "title": "Caterers",
+          "description": "The Gallery requires suppliers who provide event catering services, capable of adapting to a wide range of client expectations, budgets and event formats, providing creative, practical and commercially viable solutions that uphold the Gallery's standards and reputation.\nAll caterers appointed to the framework must deliver both food and beverage experiences of the highest standard, demonstrating excellence in both quality and presentation. Suppliers should prioritise responsibly and sustainably sourced produce and maintain full compliance with all applicable food safety legislation, standards and best practice throughout the supply chain and event delivery process."
+        },
+        {
+          "title": "Floristry",
+          "description": "The suppliers shall provide a range of floristry services to the Gallery for events. The floral displays supplied shall be of an exceptionally high standard and reflect the Gallery's reputation as one of the most important galleries in the world.\nMoving floral display within a building of significant national importance and priceless paintings requires suppliers to have and maintain appropriate resources to enable the movement and assembly of in accordance with the Gallery's strict policies and procedures without exception."
+        },
+        {
+          "title": "Production",
+          "description": "The suppliers shall provide a range of technical services to the Gallery, which shall include some or all of: lighting, audio, video, rigging and staging, project management. The suppliers shall have access to a suitable range of products, either as their own stock or via sub-contracted rental. The suppliers shall ensure that all products meet the necessary safety standards for use, and are appropriately maintained."
+        },
+        {
+          "title": "Furniture Hire",
+          "description": "The Gallery requires suppliers to provide a range of event furniture, capable of adapting to a wide range of client expectations, budgets and event formats, providing creative, practical and commercially viable solutions that uphold the Gallery's standards and reputation. The stock supplied shall be of an appropriate standard and reflect the Gallery's reputation as one of the most important galleries in the world.\nMoving furniture and setting up décor within a building of significant national importance and priceless paintings requires suppliers to have and maintain appropriate resources to enable the movement and assembly of in accordance with the Gallery's policies and procedures. Staffing"
+        },
+        {
+          "title": "Entertainment",
+          "description": "The Gallery requires a range of entertainment options for private and corporate client events as well as to make use of for our own events. The suppliers must be able to respond to a range of briefs and budgets, providing entertainment that is befitting of the Gallery's unique and historic venue. With a 2am licence, often entertainment can run late into the night and the suppliers must be able to provide and manage appropriate levels of staff during the event, maintaining consistently high levels of service throughout."
+        }
+      ],
+      "score": 68,
+      "verdict": "review",
+      "reasons": [
+        "The fit is the Production lot: lighting, audio, video and staging. Catering and floristry are other lots.",
+        "Reads as studio work: gallery, experiential, exhibition.",
+        "The published value is above the studio's usual band. Check whether it is a framework, not one job."
+      ],
+      "priority": 1,
+      "publishedAt": "2026-11-09T11:20:06Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07b94c",
+      "ocid": "ocds-h6vhtk-07b94c",
+      "source": "find-a-tender",
+      "title": "BFI Player Motion Design System and Brand Toolkit",
+      "buyer": "British Film Institute",
+      "description": "BFI Player has an established visual identity and style guide, but limited guidance on how that identity should behave across motion and audiovisual communications.\nAs audiovisual content is becoming an increasingly important part of how audiences discover, engage with, and recognise BFI Player, we are looking to evolve our existing brand framework into a codified motion design system and audiovisual toolkit.\nWe are seeking a creative partner to define how the existing BFI Player brand behaves in motion, translating into a practical system of assets, templates and guidance that can be applied consistently across future marketing, product, and partner activity.",
+      "value": 35000,
+      "deadline": "2026-12-07T12:00:00+00:00",
+      "clarificationDeadline": "2026-11-30T12:00:00+00:00",
+      "region": "LONDON, UKI31, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/106993-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 72,
+      "verdict": "go",
+      "reasons": [
+        "Reads as studio work: motion design, creative partner, audiovisual."
+      ],
+      "priority": 2,
+      "publishedAt": "2026-11-11T10:41:54Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07b7e5",
+      "ocid": "ocds-h6vhtk-07b7e5",
+      "source": "find-a-tender",
+      "title": "NRM Great Hall Visitor Offer - Lead Designer",
+      "buyer": "Science Museum Group",
+      "description": "The Science Museum Group (SMG) is looking to appoint a creative Lead Designer: Exhibition and Graphic Designer to develop and deliver the reinterpretation of the Great Hall; a large permanent gallery space at the National Railway Museum (NRM) in York",
+      "value": 150000,
+      "deadline": "2026-12-10T17:00:00+00:00",
+      "clarificationDeadline": "2026-11-27T17:00:00+00:00",
+      "region": "London, UKI33, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/106364-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 80,
+      "verdict": "go",
+      "reasons": [
+        "Reads as studio work: lead designer, exhibition, gallery."
+      ],
+      "priority": 3,
+      "publishedAt": "2026-11-09T15:51:49Z"
+    },
+    {
+      "id": "cf-ocds-b5fd17-960c3f3f-87df-44ff-93ff-1f8113ffcb06",
+      "ocid": "ocds-b5fd17-960c3f3f-87df-44ff-93ff-1f8113ffcb06",
+      "source": "contracts-finder",
+      "title": "CA18709 - RFQ 2026/50 - NMANDD PEACEPLUS Thriving Together - Minority Community Integration programme - Capturing Culture, An Ulster-Scots Film Project",
+      "buyer": "Newry, Mourne and Down District Council (NMD)",
+      "description": "Competent consultancy companies are hereby invited to tender to design, develop and deliver a structured programme celebrating Ulster-Scots heritage - the project will support the integration of minority ethnic and newcomer residents living within the Mournes DEA, through a series of interactive workshops, cultural experiences and participatory film-making activities. Participants will work collaboratively to create a short documentary film that explores Ulster-Scots traditions, culture and identity.\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18709.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18709 as the reason for registration.\n Any queries please contact MultiQuote on 020 3920 8054.",
+      "value": 10153.62,
+      "deadline": "2026-12-17T12:00:00Z",
+      "clarificationDeadline": null,
+      "region": "United Kingdom · Newry, England",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/c7f1c9a3-b333-477b-b15e-f960072ffcb0",
+      "stage": "tender",
+      "lots": [],
+      "score": 38,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: film project.",
+        "The published value sits under the studio's usual minimum."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-11-19T12:34:19Z"
+    },
+    {
+      "id": "cf-ocds-b5fd17-0e6b4c08-05b7-4094-bdd2-028fabb769b0",
+      "ocid": "ocds-b5fd17-0e6b4c08-05b7-4094-bdd2-028fabb769b0",
+      "source": "contracts-finder",
+      "title": "CA18707 - RFQ 2026/49 - NMANDD PEACEPLUS Thriving Together - Celebrating Cultures and Diversity - 3.5 Women's Festival",
+      "buyer": "Newry, Mourne and Down District Council (NMD)",
+      "description": "Competent and creative suppliers are invited to tender for the design, development, and delivery of a two-stage Women's Festival.\nStage 1 will deliver pre-festival workshops and a cross-border learning visit to build the confidence, skills and independence of women from diverse backgrounds. Activities will focus on practical life skills, wellbeing, leadership and personal development, with opportunities to build networks and learn from inspiring women and community organisations. Stage 2 will culminate in an Inclusive Women's Festival around International Women's Day 2027, celebrating participants' achievements through taster sessions, demonstrations, information stands and talks. The festival will showcase learning outcomes while encouraging attendees to access support, explore new interests and connect with local groups.\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18707.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18707 as the reason for registration.\n Any queries please contact MultiQuote on 020 3920 8054.",
+      "value": 19545.4,
+      "deadline": "2026-12-17T12:00:00Z",
+      "clarificationDeadline": null,
+      "region": "United Kingdom · Newry, England",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/6dc1388e-b51b-42a8-b7e8-2320c31e37e5",
+      "stage": "tender",
+      "lots": [],
+      "score": 38,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: festival.",
+        "The published value sits under the studio's usual minimum."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-11-19T11:12:50Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07c63c",
+      "ocid": "ocds-h6vhtk-07c63c",
+      "source": "find-a-tender",
+      "title": "Station Hall Evaluation Services",
+      "buyer": "Science Museum Group",
+      "description": "Station Hall is a grade II listed building and permanent exhibition space. Following extensive construction works and a new permanent exhibition, the gallery re-opened in September 2025. We want to evaluate how well the redeveloped Station Hall meets its aims and intended outcomes, understand visitor responses and identify priorities for future development. The research will have two strands:\n•\tSummative evaluation of the existing exhibition and visitor experience.\n•\tFront-end research to inform future public programme activities and interactive exhibits.\nFindings should help identify gaps in the current visitor offer and support the museum’s audience growth. The evaluation should encompass responses to the content, interpretive methods and spatial environment of the galleries. The soundscape, gallery interpretation and engagement activities should have particular attention paid to them.",
+      "value": 30000,
+      "deadline": "2026-12-18T23:59:59+00:00",
+      "clarificationDeadline": null,
+      "region": "London, UKI33, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/112826-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 96,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: visitor experience, interpretation, interpretive.",
+        "The title reads as advice or a written plan. Confirm there is something to design and install."
+      ],
+      "priority": 4,
+      "publishedAt": "2026-11-28T12:24:38Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07c63b",
+      "ocid": "ocds-h6vhtk-07c63b",
+      "source": "find-a-tender",
+      "title": "Request for Quotation for the Provision of a Creative Partner for the Bolsover Creative Heath Capus",
+      "buyer": "Bolsover District Council",
+      "description": "Bolsover District Council is seeking a Creative Partner to help turn the Bolsover Creative Health Campus from an emerging proposition into an active, connected, investable and sustainable programme. The Campus is an ecosystem approach linking town-centre assets, public realm, existing infrastructure, organisations, businesses and community activity. It includes the former Co-op, former White Swan, 36/36a Market Place, public realm and wider cultural and community infrastructure across Bolsover town centre.",
+      "value": 50000,
+      "deadline": "2026-12-21T12:00:00Z",
+      "clarificationDeadline": "2026-12-21T12:00:00Z",
+      "region": "UKF12, United Kingdom · Clowne, UKF12, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/112821-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 40,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: creative partner."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-11-27T19:53:57Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07c68a",
+      "ocid": "ocds-h6vhtk-07c68a",
+      "source": "find-a-tender",
+      "title": "Visitor and Events Catering Services",
+      "buyer": "Design Dundee Limited (V&A Dundee)",
+      "description": "V&A Dundee is seeking experienced, innovative and commercially capable catering partners to deliver distinctive visitor and events catering services that complement its role as Scotland’s design museum and as an internationally recognised cultural destination. This procurement covers two separate Lots, enabling suppliers to bid for the opportunity that best matches their expertise and operating model.\nBidders may apply for either Lot 1, Lot 2, or both lots, according to their experience, capability and proposed operating model. Each Lot will be assessed independently, and bidders applying for both Lots should ensure that their response clearly demonstrates their ability to meet the requirements of each.\nThe purpose of this stage 1 (SPD) is to assess bidders’ suitability, relevant experience, financial and operational capacity, and ability to deliver the required services. This process will enable the Client to identify those bidders best placed to proceed to the Invitation to Tender stage.\nThe Client currently anticipates inviting five bidders for each Lot to participate in the Invitation to Tender stage. However, the Client reserves the discretion to increase or reduce this number depending on the quality, strength and overall range of responses received at stage 1 (SPD).\nVision for Catering at V&A Dundee\nThe Client vision is to provide welcoming, high-quality and memorable food and drink experiences that form an integral part of every visit. The catering offer should reflect V&A Dundee’s commitment to design, creativity and excellent visitor experience; celebrate Dundee, Scotland and the best of seasonal produce; provide inclusive choices for a wide range of dietary requirements; and operate responsibly through sustainable sourcing, efficient use of resources and reduced waste. Services should be flexible, commercially robust and capable of responding to changing visitor levels, exhibitions, events and special occasions.",
+      "value": null,
+      "deadline": "2026-12-28T17:00:00Z",
+      "clarificationDeadline": null,
+      "region": "Dundee, UKM71, United Kingdom · Dundee, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/112984-2026",
+      "stage": "tender",
+      "lots": [
+        {
+          "title": "Lot 2 – Plaza Mobile Catering, Bars and Street Food",
+          "description": "Lot 2 covers mobile catering, bar and street-food provision on the V&A Dundee Plaza and in other agreed external or temporary locations.\nProviders must be capable of supplying their own mobile units to be positioned at agreed points on the Plaza.\nApplications are particularly sought from local food providers, or from applicants proposing delivery through partnerships with local food providers. The appointed supplier will be expected to deliver an adaptable, visually engaging and operationally resilient offer suited to seasonal trading, outdoor activity, festivals, programmed events and periods of high footfall. The service should broaden the food and drink available to visitors while maintai"
+        },
+        {
+          "title": "Lot 1 – Tatha Bar and Kitchen and Events Catering Services",
+          "description": "·\tOperation of Tatha Café, with a focus on good quality and distinctly local food and beverage offers, with flexibility for pop ups and events day to night\n·\tEvents catering in museum spaces and Tatha, including premium dining, conferences, incentive and travel trade-friendly products and experiential events\n·\tCafé and catering spaces well designed for operator and customer flow, welcoming and integrated with VAD cultural identity\n·\tCapital investment in furnishings and operational flow to improve the customer experience Additional information: Applicants should respond only to the lot or lots for which they can demonstrate the required capability, capacity and relevant experience. Each lot "
+        }
+      ],
+      "score": 48,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: visitor experience, experiential, museum."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-11-30T11:57:16Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-0612f9",
+      "ocid": "ocds-h6vhtk-0612f9",
+      "source": "find-a-tender",
+      "title": "High Lodge Attractions",
+      "buyer": "Forestry Commission",
+      "description": "Forestry England have a requirement for the provision of on site attractions at High Lodge, Thetford Forest. We will be awarding up to four permissions agreements to deliver family leisure activities which add to our visitor experience on site whilst encouraging physical activity and increasing customer stay length.",
+      "value": 400000,
+      "deadline": "2027-01-15T12:00:00Z",
+      "clarificationDeadline": "2027-01-05T17:00:00Z",
+      "region": "Bristol, UKK12, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/111927-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 38,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: visitor experience."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-11-26T09:17:00Z"
+    },
+    {
+      "id": "cf-ocds-b5fd17-26f049fb-0814-49d5-8159-32a51d5603b1",
+      "ocid": "ocds-b5fd17-26f049fb-0814-49d5-8159-32a51d5603b1",
+      "source": "contracts-finder",
+      "title": "CA18728 - Milton Keynes College Interactive Immersive learning Environment",
+      "buyer": "Milton Keynes College",
+      "description": "Milton Keynes College Group requires the supply, installation, commissioning and handover of one interactive immersive learning environment with the option of completing a second immersive learning environment should the further budget allocation be agreed to.\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18728.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18728 as the reason for registration.\n Any queries please contact MultiQuote on 020 3920 8054.",
+      "value": 120000,
+      "deadline": "2027-01-15T12:00:00Z",
+      "clarificationDeadline": null,
+      "region": "United Kingdom · Milton Keynes, England",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/82a9200f-48c2-4a3f-b249-3c4472a09b74",
+      "stage": "tender",
+      "lots": [],
+      "score": 42,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: immersive."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-11-30T16:00:12Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07c72a",
+      "ocid": "ocds-h6vhtk-07c72a",
+      "source": "find-a-tender",
+      "title": "Costumed Interpretation Service for the Roman Baths",
+      "buyer": "Bath & North East Somerset Council",
+      "description": "Bath & North East Somerset Council intends to procure a professional Costumed Interpretation Service for the Roman Baths. The service will provide high-quality, historically accurate live interpretation to enhance visitor engagement, learning and the overall visitor experience. The requirement will include costumed character encounters, support for family programming and trails, scheduled first-person performances, development and delivery of a summer family theatre show, and associated training, script development and performance management.\nThe Council is seeking a suitably experienced provider with specialist expertise in professional theatre and performance, historical interpretation, casting and management of performers, and delivering engaging, inclusive experiences within The Roman Baths. The contract is expected to commence on 1 April 2027, for an initial three-year term with the potential to extend for a further two years.",
+      "value": null,
+      "deadline": "2027-02-05T23:59:59Z",
+      "clarificationDeadline": null,
+      "region": "UKK1, United Kingdom · Bath, UKK12, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/113257-2026",
+      "stage": "planning",
+      "lots": [],
+      "score": 66,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: interpretation, visitor experience."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-11-30T17:32:24Z"
+    }
+  ]
+}

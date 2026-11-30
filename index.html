@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tenderism · borabora studios</title>
+    <meta
+      name="description"
+      content="Open UK tender notices for borabora studios, soonest deadline first. Find a Tender and Contracts Finder."
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b0b0b;
+        --panel: #151515;
+        --fg: #fff;
+        --muted: rgb(255 255 255 / 0.6);
+        --line: rgb(255 255 255 / 0.12);
+        --field: rgb(255 255 255 / 0.04);
+        --accent: #4da3ff;
+        --error: #f09880;
+        --radius: 6px;
+        font: 13px/1.45 "Helvetica Neue", Helvetica, "Segoe UI", system-ui, Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--fg); }
+      a { color: inherit; }
+      button, input, select, textarea { font: inherit; color: inherit; }
+      button { cursor: pointer; }
+      :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .app-bar {
+        position: sticky; top: 0; z-index: 2;
+        display: flex; align-items: center; gap: 12px; min-height: 56px;
+        padding: 8px 16px; border-bottom: 1px solid var(--line);
+        background: rgb(11 11 11 / 0.92); backdrop-filter: blur(10px);
+      }
+      .word { font-weight: 700; letter-spacing: -0.04em; text-decoration: none; font-size: 16px; }
+      .slash { opacity: 0.3; }
+      .app { color: var(--muted); text-decoration: none; }
+      .actions { margin-left: auto; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+      .status { color: var(--muted); }
+      .button, .chip, .field input, .field select, .note {
+        background: var(--field); border: 1px solid var(--line); border-radius: var(--radius);
+      }
+      .button {
+        font-weight: 700; border-radius: 999px; padding: 6px 14px; background: var(--fg); color: #000; border: 0;
+      }
+      .button.secondary { background: none; color: var(--fg); border: 1px solid rgb(255 255 255 / 0.3); }
+      .button.danger { background: none; color: var(--error); border: 0; padding: 6px 0; font-weight: 400; }
+      .field { display: flex; flex-direction: column; gap: 6px; }
+      .label { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+      input, select, textarea { padding: 6px 10px; }
+      input:focus, select:focus, textarea:focus { outline: none; border-color: rgb(255 255 255 / 0.6); }
+      main { width: min(1100px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 64px; }
+      h1 { margin: 0; font-size: 28px; line-height: 1.05; letter-spacing: -0.025em; font-weight: 700; }
+      .lede { max-width: 62ch; color: var(--muted); margin: 12px 0 0; }
+      .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin: 22px 0; }
+      .toolbar .field { min-width: 140px; }
+      .grow { flex: 1 1 220px; }
+      h2 { margin: 28px 0 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+      .row { border-top: 1px solid var(--line); }
+      .summary {
+        width: 100%; text-align: left; background: none; border: 0; color: inherit;
+        display: grid; gap: 8px; padding: 14px 2px; cursor: pointer;
+      }
+      @media (min-width: 800px) {
+        .summary { grid-template-columns: 92px minmax(0, 1fr) 150px; align-items: start; }
+      }
+      .summary:hover { background: rgb(255 255 255 / 0.03); }
+      .title { font-weight: 700; font-size: 16px; letter-spacing: -0.02em; line-height: 1.25; }
+      .meta, .when { color: var(--muted); }
+      .when { font-weight: 700; color: var(--fg); }
+      .soon { color: var(--error); }
+      .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+      .chip { border-radius: 999px; padding: 2px 10px; font-size: 12px; }
+      .chip.go { background: var(--fg); color: #000; border-color: var(--fg); }
+      .chip.review { border-color: var(--accent); color: var(--accent); }
+      .detail { background: var(--panel); border: 1px solid rgb(255 255 255 / 0.15); border-radius: var(--radius); padding: 16px; margin: 0 0 14px; }
+      .detail p { margin: 0 0 10px; max-width: 70ch; }
+      .lots { display: grid; gap: 8px; margin: 12px 0; }
+      .lot { padding: 8px 10px; border-radius: var(--radius); background: rgb(255 255 255 / 0.04); }
+      .lot strong { display: block; }
+      .lot span { color: var(--muted); }
+      .detail-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 12px; }
+      .note { width: 100%; min-height: 72px; margin-top: 8px; }
+      .empty, .error { color: var(--muted); padding: 16px; background: var(--panel); border-radius: var(--radius); }
+      .error { color: var(--error); }
+      footer { margin-top: 36px; color: var(--muted); max-width: 70ch; }
+      @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+    </style>
+  </head>
+  <body>
+    <header class="app-bar">
+      <a class="word" href="https://www.borastudios.com">bora</a>
+      <span class="slash">/</span>
+      <a class="app" href="./">tenderism</a>
+      <span class="slash">/</span>
+      <span>desk</span>
+      <div class="actions">
+        <span class="status" id="updated">Reading notices</span>
+      </div>
+    </header>
+    <main>
+      <h1>What needs a decision.</h1>
+      <p class="lede">
+        Open UK notices that look like the exhibitions, attractions and installs borabora builds.
+        The National Gallery, BFI and Science Museum sit at the top. Everything else is the soonest deadline first.
+        Notes stay in this browser. The page does not submit anything.
+      </p>
+      <div class="toolbar">
+        <label class="field grow"><span class="label">Search</span><input id="q" type="search" placeholder="Gallery, festival, buyer" /></label>
+        <label class="field"><span class="label">Sort the rest</span>
+          <select id="sort">
+            <option value="deadline">Soonest deadline</option>
+            <option value="fit">Closest fit</option>
+          </select>
+        </label>
+        <label class="field"><span class="label">Show</span>
+          <select id="passed">
+            <option value="hide">Hide passed</option>
+            <option value="show">Include passed</option>
+          </select>
+        </label>
+      </div>
+      <div id="app"><p class="empty">Reading the saved notices.</p></div>
+      <footer>
+        Notices are read from Find a Tender and Contracts Finder and saved in this repository.
+        A refresh runs on GitHub every six hours. Pursuing, passing and notes never leave this browser.
+      </footer>
+    </main>
+    <script>
+      const FIRST = [
+        "fts-ocds-h6vhtk-07b757",
+        "fts-ocds-h6vhtk-07b94c",
+        "fts-ocds-h6vhtk-07b7e5",
+        "fts-ocds-h6vhtk-07c63c",
+      ];
+      const storeKey = "tenderism";
+      const londonDay = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" });
+      const londonWhen = new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Europe/London", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23",
+      });
+      const money = new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP", maximumFractionDigits: 0 });
+
+      function loadStore() {
+        try { return JSON.parse(localStorage.getItem(storeKey)) || {}; } catch { return {}; }
+      }
+      function saveStore(store) { localStorage.setItem(storeKey, JSON.stringify(store)); }
+      function daysUntil(iso) {
+        if (!iso) return null;
+        const end = new Date(iso);
+        if (Number.isNaN(end.getTime())) return null;
+        const start = Date.parse(londonDay.format(new Date()));
+        const finish = Date.parse(londonDay.format(end));
+        return Math.round((finish - start) / 86_400_000);
+      }
+      function when(iso) {
+        if (!iso) return "No deadline";
+        const date = new Date(iso);
+        if (Number.isNaN(date.getTime())) return "Date not readable";
+        return `${londonWhen.format(date).replace(",", "")} UK`;
+      }
+      function left(iso) {
+        const days = daysUntil(iso);
+        if (days == null) return "No deadline published";
+        if (days < 0) return `Closed ${Math.abs(days)} day${Math.abs(days) === 1 ? "" : "s"} ago`;
+        if (days === 0) return "Closes today";
+        if (days === 1) return "Closes tomorrow";
+        return `${days} days left`;
+      }
+      function escape(value) {
+        return String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
+      }
+      function questions(notice) {
+        const days = daysUntil(notice.clarificationDeadline);
+        if (days == null || days > 1) return "";
+        const passed = new Date(notice.clarificationDeadline).getTime() < Date.now();
+        return `<p class="${passed ? "meta" : "soon"}">${passed ? "Questions closed" : days === 0 ? "Questions close today" : "Questions close tomorrow"}</p>`;
+      }
+      function row(notice, store) {
+        const days = daysUntil(notice.deadline);
+        const pursuing = Boolean(store.pursuing?.[notice.id]);
+        const lots = (notice.lots || []).map((lot) => `<div class="lot"><strong>${escape(lot.title || "Lot")}</strong><span>${escape(lot.description || "")}</span></div>`).join("");
+        return `<article class="row" data-id="${escape(notice.id)}">
+          <button class="summary" type="button" aria-expanded="false">
+            <span class="chips">
+              <span class="chip ${notice.verdict === "go" ? "go" : "review"}">${notice.verdict === "go" ? "Go" : "Review"} ${escape(notice.score)}</span>
+              ${pursuing ? '<span class="chip">Pursuing</span>' : ""}
+            </span>
+            <span>
+              <span class="title">${escape(notice.title)}</span>
+              <span class="meta">${escape(notice.buyer)} · ${notice.value == null ? "Value not stated" : money.format(notice.value)}${notice.region ? ` · ${escape(notice.region)}` : ""}</span>
+              <span class="meta">${escape((notice.reasons || [])[0] || "")}</span>
+            </span>
+            <span>
+              <span class="when ${days != null && days <= 3 ? "soon" : ""}">${escape(left(notice.deadline))}</span>
+              <span class="meta">${escape(when(notice.deadline))}</span>
+              ${questions(notice)}
+            </span>
+          </button>
+          <div class="detail" hidden>
+            ${(notice.reasons || []).map((reason) => `<p>${escape(reason)}</p>`).join("")}
+            ${notice.description ? `<p>${escape(notice.description)}</p>` : ""}
+            ${lots ? `<div class="lots">${lots}</div>` : ""}
+            <label class="field"><span class="label">Note, on this computer</span>
+              <textarea class="note" data-note>${escape(store.notes?.[notice.id] || "")}</textarea>
+            </label>
+            <div class="detail-actions">
+              ${notice.url ? `<a class="button" href="${escape(notice.url)}" target="_blank" rel="noreferrer">Official notice</a>` : ""}
+              <button class="button secondary" type="button" data-pursue>${pursuing ? "Stop pursuing" : "Pursue"}</button>
+              <button class="button danger" type="button" data-pass>${store.passed?.[notice.id] ? "Put back" : "Pass"}</button>
+            </div>
+          </div>
+        </article>`;
+      }
+      function section(title, notices, store) {
+        if (!notices.length) return "";
+        return `<h2>${escape(title)}</h2>${notices.map((notice) => row(notice, store)).join("")}`;
+      }
+
+      let data = [];
+      const app = document.querySelector("#app");
+      const updated = document.querySelector("#updated");
+
+      function render() {
+        const store = loadStore();
+        const q = document.querySelector("#q").value.trim().toLowerCase();
+        const sort = document.querySelector("#sort").value;
+        const showPassed = document.querySelector("#passed").value === "show";
+        const matched = data.filter((notice) => {
+          if (!showPassed && store.passed?.[notice.id]) return false;
+          if (!q) return true;
+          return `${notice.title} ${notice.buyer} ${notice.region} ${notice.description}`.toLowerCase().includes(q);
+        });
+        const byDeadline = (a, b) => {
+          const ad = a.deadline ? new Date(a.deadline).getTime() : Infinity;
+          const bd = b.deadline ? new Date(b.deadline).getTime() : Infinity;
+          return ad - bd || b.score - a.score;
+        };
+        const first = FIRST.map((id) => matched.find((notice) => notice.id === id && !store.pursuing?.[notice.id])).filter(Boolean);
+        const rest = matched.filter((notice) => !FIRST.includes(notice.id) && !store.pursuing?.[notice.id]);
+        rest.sort(sort === "fit" ? (a, b) => b.score - a.score || byDeadline(a, b) : byDeadline);
+        const pursuing = matched.filter((notice) => store.pursuing?.[notice.id]).sort(byDeadline);
+        if (!matched.length) {
+          app.innerHTML = `<p class="empty">Nothing matches. Clear the search, or include notices you have passed.</p>`;
+          return;
+        }
+        app.innerHTML = [
+          section("Pursuing", pursuing, store),
+          section("Start with these", first, store),
+          section(sort === "fit" ? "Then by fit" : "Then by deadline", rest, store),
+        ].join("");
+      }
+
+      app.addEventListener("click", (event) => {
+        const article = event.target.closest(".row");
+        if (!article) return;
+        const id = article.dataset.id;
+        const store = loadStore();
+        if (event.target.closest("[data-pursue]")) {
+          store.pursuing = store.pursuing || {};
+          store.pursuing[id] = !store.pursuing[id];
+          saveStore(store);
+          render();
+          return;
+        }
+        if (event.target.closest("[data-pass]")) {
+          store.passed = store.passed || {};
+          store.passed[id] = !store.passed[id];
+          if (store.passed[id] && store.pursuing) store.pursuing[id] = false;
+          saveStore(store);
+          render();
+          return;
+        }
+        const summary = event.target.closest(".summary");
+        if (!summary) return;
+        const detail = article.querySelector(".detail");
+        const open = detail.hidden;
+        detail.hidden = !open;
+        summary.setAttribute("aria-expanded", String(open));
+      });
+      app.addEventListener("input", (event) => {
+        if (!event.target.matches("[data-note]")) return;
+        const id = event.target.closest(".row")?.dataset.id;
+        if (!id) return;
+        const store = loadStore();
+        store.notes = store.notes || {};
+        store.notes[id] = event.target.value;
+        saveStore(store);
+      });
+      for (const id of ["q", "sort", "passed"]) document.querySelector(`#${id}`).addEventListener("input", render);
+
+      fetch("./notices.json")
+        .then((response) => {
+          if (!response.ok) throw new Error(String(response.status));
+          return response.json();
+        })
+        .then((payload) => {
+          data = Array.isArray(payload.notices) ? payload.notices : [];
+          const generated = payload.generatedAt ? when(payload.generatedAt) : "";
+          updated.textContent = generated ? `Updated ${generated}` : `${data.length} notices`;
+          render();
+        })
+        .catch(() => {
+          updated.textContent = "Notices unavailable";
+          app.innerHTML = `<p class="error">The notices file did not load. Refresh the page in a moment.</p>`;
+        });
+    </script>
+  </body>
+</html>

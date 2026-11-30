@@ -1,0 +1,30 @@
+name: Refresh notices
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node scripts/refresh.mjs
+      - name: Commit notices
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notices.json
+          if git diff --staged --quiet; then
+            echo "No notice changes."
+            exit 0
+          fi
+          git commit -m "Refresh open tender notices"
+          git push
