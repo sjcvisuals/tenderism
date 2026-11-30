@@ -6,7 +6,9 @@ The page is `index.html`. Notice data is `notices.json`, refreshed from Find a T
 
 ## Publish
 
-GitHub Actions publishes the page on every push to `main`. The address is `https://sjcvisuals.github.io/tenderism/`.
+In the repository, open Settings, then Pages. Set the source to Deploy from a branch, branch `main`, folder `/ (root)`. The address is `https://sjcvisuals.github.io/tenderism/`.
+
+This session can push the page, and it cannot switch Pages on. That switch is in the repository settings.
 
 ## Refresh locally
 
