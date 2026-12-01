@@ -4,7 +4,7 @@
   "portal": "http://www.delta-esourcing.com/respond/KZ376HH8J8",
   "deadline": "2026-12-04T12:00:00+00:00",
   "lot": "Lot 3 Production",
-  "lotDecision": "The studio’s position, confirmed 1 December 2026, is that it supplies digital content. It can supply hardware. It does not intend to supply the production equipment, and it is not the system integrator for lighting, audio, rigging and staging. On that position the studio cannot apply as lead for Lot 3. The Gallery said so on 17 November 2026, and again on 24 November when it excluded specialist video companies. The route that remains is a production company, with its own equipment, as lead supplier, and BoraBora GmbH named as the content subcontractor. That partner is not chosen. Insurance stays with BoraBora GmbH. A UK entity does not hold it.",
+  "lotDecision": "The studio’s position, confirmed 1 December 2026, is that it supplies digital content. It can supply hardware. It does not intend to supply the production equipment, and it is not the system integrator for lighting, audio, rigging and staging. On that position the studio cannot apply as lead for Lot 3. The Gallery said so on 17 November 2026, and again on 24 November when it excluded specialist video companies. The route that remains is a production company, with its own equipment, as lead supplier, and BoraBora GmbH named as the content subcontractor. That partner is not chosen. If a bid is made, the lead supplier is the UK company. It does not hold the £10 million cover yet. The policies are not required for Friday. The UK company commits to putting them in place before any award, and only buys them if the bid succeeds.",
   "stages": [
     {
       "id": "psq",
@@ -49,9 +49,9 @@
       "method": "Information",
       "limit": "",
       "ask": "The organisation that will sign the framework. Not a trading name.",
-      "note": "Insurance is held by BoraBora GmbH, so the GmbH is the organisation that would sign. A UK entity does not hold the cover. The commercial register number and the registered office still have to be copied from the register. They are not guessed here.",
-      "needs": ["Commercial register number", "Registered office", "The court or registry that holds the company"],
-      "draft": "BoraBora GmbH\n\nRegistered office: [from the commercial register]\nRegistry and number: [Amtsgericht and HRB, or the equivalent]\n\nThe London studio is borabora studios. It is not the contracting party, and it does not hold the insurance."
+      "note": "The lead supplier is the UK company, which is the organisation that would sign. Its registered name and company number have to be copied from Companies House. They are not guessed here. BoraBora GmbH holds insurance today. That cover is not being used for this bid.",
+      "needs": ["Registered name of the UK company", "Company number", "Registered office"],
+      "draft": "[Registered name of the UK company]\n\nCompany number: [from Companies House]\nRegistered office: [from Companies House]\n\nThis is the company that would sign. borabora studios is the London studio name. BoraBora GmbH is not the lead supplier on this bid."
     },
     {
       "id": "q2",
@@ -73,7 +73,7 @@
       "ask": "Single supplier, or a consortium. If a consortium: name, legal structure, lead member, and this organisation’s role.",
       "note": "A production partner could be the lead, with the studio as a named subcontractor for content. That is a different bid from a single-supplier Lot 3 application. Clarification 6 describes the same idea for catering.",
       "needs": ["The production company’s name, if one is going to lead"],
-      "draft": "BoraBora GmbH is not bidding as a single supplier for Lot 3. The studio supplies digital content and can supply hardware. It is not the system integrator and it does not intend to supply the lighting, audio, rigging and staging.\n\nIf the bid goes ahead, a production company with its own equipment is the lead supplier. BoraBora GmbH is a named subcontractor for digital content. The lead’s name, the structure, and the split of responsibility have to be written here once that company is chosen. Questions 6 to 9 then apply to the lead’s reliance on the GmbH."
+      "draft": "The UK company would be the lead supplier. It supplies digital content and can supply hardware. It is not the system integrator and it does not intend to supply the lighting, audio, rigging and staging, so it is not bidding Lot 3 alone.\n\nIf the bid goes ahead, a production company with its own equipment is the lead supplier. The UK company is a named subcontractor for digital content. The production company’s name, the structure, and the split of responsibility have to be written here once that company is chosen. Questions 6 to 9 then apply."
     },
     {
       "id": "q4",
@@ -181,9 +181,9 @@
       "method": "Pass or fail",
       "limit": "",
       "ask": "Employers’ liability £10,000,000 and public liability £10,000,000, each and every claim, already held or committed before award.",
-      "note": "The policies stay with BoraBora GmbH. Nothing is moved to a UK entity for this bid. German statutory accident cover is not the same thing as a UK employers’ liability policy at £10 million each and every claim. The broker has to say whether the GmbH’s current policy already matches the Gallery’s wording for work in London. If it does not, the questionnaire allows a commitment to buy that cover before any award, and the extra cover is only bought if the bid succeeds. Do not invent a policy number.",
-      "needs": ["Broker’s view on whether the GmbH policy already meets £10 million employers’ liability and £10 million public liability, each and every claim, for UK work", "Insurer, policy number, limit and expiry", "A quote if the current policy is short of that wording"],
-      "draft": "The insurance stays with BoraBora GmbH. A UK entity does not hold it, and this bid does not move it.\n\nEmployers’ liability, £10,000,000 each and every claim, for work in the UK: [broker to confirm whether the GmbH policy already does this]. Insurer, policy, expiry: [ ].\nPublic liability, £10,000,000 each and every claim, for work in the UK: [broker to confirm]. Insurer, policy, expiry: [ ].\n\nIf either policy does not already match that wording, BoraBora GmbH commits to obtaining it before any award and will attach the broker’s quote. The Gallery will not issue work until the levels are in place."
+      "note": "No insurance documents are required for the Friday upload. The Gallery’s instruction is that extra cover does not have to be bought unless the bid succeeds, and no work is issued until the levels are met. The answer is a commitment, in the UK company’s name, to obtain £10 million employers’ liability and £10 million public liability, each and every claim, before any award. A broker’s quote is the example the form gives of how to show that. A certificate is not required now. Do not invent a policy number.",
+      "needs": ["A broker’s quote in the UK company’s name, if one is easy to get before Friday", "Nothing else. Do not buy the policies for this deadline"],
+      "draft": "Yes. The UK company does not hold this cover yet.\n\nEmployers’ liability, £10,000,000 each and every claim: not yet in place. The UK company commits to obtaining it before any award.\nPublic liability, £10,000,000 each and every claim: not yet in place. The UK company commits to obtaining it before any award.\n\nHow it will be obtained: [attach a broker’s quote if one is in hand. If it is not, write the broker’s name and that the quote will follow].\n\nThe policies will be bought only if the bid succeeds. The Gallery has said no work is issued until the levels are met."
     },
     {
       "id": "q14",
@@ -249,7 +249,7 @@
       "ask": "One or more of catering, floristry, production, furniture hire, entertainment.",
       "note": "Do not tick Lot 3 as lead. Digital content, including where the studio also supplies hardware, is the bid the Gallery refused from specialist video companies. A production partner would tick Lot 3, and would name the GmbH underneath.",
       "needs": ["A production company willing to be lead, or a decision to leave this framework"],
-      "draft": "Lot 1 Catering: No\nLot 2 Floristry: No\nLot 3 Production: No as lead. BoraBora GmbH supplies digital content and can supply hardware. It does not intend to supply the production equipment and it is not the system integrator.\nLot 4 Furniture hire: No\nLot 5 Entertainment: No\n\nLot 3 is only ticked if a production company with its own equipment submits as lead and names BoraBora GmbH for content."
+      "draft": "Lot 1 Catering: No\nLot 2 Floristry: No\nLot 3 Production: No as lead. The UK company supplies digital content and can supply hardware. It does not intend to supply the production equipment and it is not the system integrator.\nLot 4 Furniture hire: No\nLot 5 Entertainment: No\n\nLot 3 is only ticked if a production company with its own equipment submits as lead and names the UK company for content."
     },
     {
       "id": "q20",
@@ -285,7 +285,7 @@
       "ask": "Facilities and resources used to deliver the services, and the maintenance regime, including PAT where it applies.",
       "note": "This answer is for a production lead. On the studio’s current position it is not submitted as BoraBora’s own Lot 3 answer. Hardware the studio can supply is not the lighting, audio, rigging and staging package, and the studio is not taking the system-integrator role.",
       "needs": ["Only if a production partner leads: their warehouse, their owned kit, and their PAT regime"],
-      "draft": "BoraBora GmbH designs and supplies digital content. It can supply hardware that the content plays on. It does not intend to supply event lighting, audio, rigging or staging, and it is not the system integrator for that package.\n\nThat is why this answer is not a Lot 3 bid. The Gallery requires the lead supplier to be a production company with its own equipment and a direct safety contract. Screens and media players do not meet that description.\n\nIf a production company leads, this page is theirs: owned stock, where it is kept, and the PAT regime. Rental sits underneath that company, not underneath the studio."
+      "draft": "The UK company designs and supplies digital content. It can supply hardware that the content plays on. It does not intend to supply event lighting, audio, rigging or staging, and it is not the system integrator for that package.\n\nThat is why this answer is not a Lot 3 bid. The Gallery requires the lead supplier to be a production company with its own equipment and a direct safety contract. Screens and media players do not meet that description.\n\nIf a production company leads, this page is theirs: owned stock, where it is kept, and the PAT regime. Rental sits underneath that company, not underneath the studio."
     },
     {
       "id": "q23",
@@ -318,9 +318,9 @@
       "method": "Pass or fail",
       "limit": "",
       "ask": "Health and safety statistics for the last three years, including RIDDOR reportable incidents.",
-      "note": "RIDDOR is the UK Reporting of Injuries, Diseases and Dangerous Occurrences Regulations. It is the duty to tell the Health and Safety Executive about a defined list of serious workplace events: a death, a specified injury, a worker off work for more than seven days, a defined occupational disease, or a dangerous occurrence such as a collapse of lifting equipment. Ordinary cuts and near-misses are not reportable. The pass mark is no more than two reportable incidents in three years. BoraBora GmbH should count incidents that were reported in Germany as well, not only UK RIDDOR forms. Do not estimate a zero.",
+      "note": "RIDDOR is the UK Reporting of Injuries, Diseases and Dangerous Occurrences Regulations. It is the duty to tell the Health and Safety Executive about a defined list of serious workplace events: a death, a specified injury, a worker off work for more than seven days, a defined occupational disease, or a dangerous occurrence such as a collapse of lifting equipment. Ordinary cuts and near-misses are not reportable. The pass mark is no more than two reportable incidents in three years. Answer for the UK company that would sign, and say the date it started operating. If the work to date has been done by BoraBora GmbH, say so and give that record too. Do not estimate a zero.",
       "needs": ["The number of serious reportable incidents in each of the last three years, UK or German", "A one-line explanation if the number is not zero"],
-      "draft": "RIDDOR is the UK report to the Health and Safety Executive for deaths, specified injuries, over-seven-day injuries, listed occupational diseases, and listed dangerous occurrences.\n\nBoraBora GmbH, last three years, incidents of that seriousness, whether reported in the UK or in Germany:\nYear to November 2024: [number]\nYear to November 2025: [number]\nYear to November 2026: [number]\n\n[Explanation if any number is above zero.]\n\nMore than two across the three years is a fail. The number has to come from the studio’s own record."
+      "draft": "RIDDOR is the UK report to the Health and Safety Executive for deaths, specified injuries, over-seven-day injuries, listed occupational diseases, and listed dangerous occurrences.\n\nThe UK company started operating on [date]. Reportable incidents since then:\nYear to November 2024: [number]\nYear to November 2025: [number]\nYear to November 2026: [number]\n\n[Explanation if any number is above zero.]\n\nMore than two across the three years is a fail. The number has to come from the studio’s own record."
     },
     {
       "id": "q26",
