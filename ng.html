@@ -98,7 +98,7 @@
       </div>
     </header>
     <main>
-      <h1>National Gallery, Lot 3.</h1>
+      <h1>National Gallery, passed.</h1>
       <p class="lede" id="lede"></p>
       <div class="warn" id="decision"></div>
       <div class="stages" id="stages"></div>
@@ -107,10 +107,10 @@
         <label><span class="label">Room password</span><br /><input id="password" type="password" autocomplete="current-password" /></label>
         <button class="button" id="unlock" type="button">Open</button>
       </div>
-      <h2>What has to be true before Friday</h2>
+      <h2>The questionnaire, kept as a record</h2>
       <p class="count" id="progress"></p>
       <div id="list"></div>
-      <h2>Stage two, when it exists</h2>
+      <h2>What stage two would have asked</h2>
       <ul class="prep" id="prep"></ul>
       <footer>
         <p>Drafts use only what is already public, or they leave a bracket. Insurance, payment days, RIDDOR, headcount, the company number and the three case studies are blank on purpose.</p>
@@ -167,6 +167,10 @@
       }
 
       function countdown() {
+        if (seed.passed) {
+          $("clock").textContent = "Passed";
+          return;
+        }
         const end = new Date(seed.deadline).getTime();
         const diff = end - Date.now();
         if (diff <= 0) {
@@ -179,8 +183,10 @@
       }
 
       function renderShell() {
-        $("lede").textContent = "The document that has to be on Delta by Friday 4 December 2026 at noon UK is the procurement specific questionnaire. The Gallery’s stage two, a full proposal, is issued on 11 January 2027 only to suppliers who pass. This page drafts the questionnaire and tracks what is still missing. It does not submit it.";
-        $("decision").innerHTML = "<span class='label'>Read this before writing the scored answers</span><p><strong>Lot 3 is not a content brief.</strong> " + escapeHtml(seed.lotDecision) + "</p>";
+        $("lede").textContent = seed.passed
+          ? "Passed on 1 December 2026. Nothing is uploaded to Delta. The notes below are the record of why the five lots do not fit, kept in case the question comes back."
+          : "The document that has to be on Delta by Friday 4 December 2026 at noon UK is the procurement specific questionnaire.";
+        $("decision").innerHTML = "<span class='label'>" + (seed.passed ? "Why it was passed" : "Read this before writing the scored answers") + "</span><p><strong>Lot 3 is not a content brief.</strong> " + escapeHtml(seed.lotDecision) + "</p>";
         $("stages").innerHTML = seed.stages.map((stage) =>
           "<article><span class='label'>" + escapeHtml(stage.gallery) + "</span><h3>" + escapeHtml(stage.title) + "</h3><p>" + escapeHtml(stage.when) + "</p><p>" + escapeHtml(stage.detail) + "</p></article>"
         ).join("");

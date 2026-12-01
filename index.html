@@ -108,9 +108,8 @@
       <h1>What needs a decision.</h1>
       <p class="lede">
         Open UK notices that look like the exhibitions, attractions and installs borabora builds.
-        The National Gallery, BFI and Science Museum sit at the top. Everything else is the soonest deadline first.
-        Notes stay in this browser. The page does not submit anything.
-        The <a href="ng.html">National Gallery questionnaire</a> is the live submission, due Friday 4 December 2026 at noon UK.
+        The BFI and the Science Museum sit at the top. Everything else is the soonest deadline first.
+        The National Gallery framework is under Passed. Notes stay in this browser. The page does not submit anything.
       </p>
       <div class="toolbar">
         <label class="field grow"><span class="label">Search</span><input id="q" type="search" placeholder="Gallery, festival, buyer" /></label>
@@ -120,22 +119,15 @@
             <option value="fit">Closest fit</option>
           </select>
         </label>
-        <label class="field"><span class="label">Show</span>
-          <select id="passed">
-            <option value="hide">Hide passed</option>
-            <option value="show">Include passed</option>
-          </select>
-        </label>
       </div>
       <div id="app"><p class="empty">Reading the saved notices.</p></div>
       <footer>
         Notices are read from Find a Tender and Contracts Finder and saved in this repository.
-        A refresh runs on GitHub every six hours. Pursuing, passing and notes never leave this browser.
+        A refresh runs on GitHub every six hours. The National Gallery pass is saved with the page. Other passes and notes stay in this browser.
       </footer>
     </main>
     <script>
       const FIRST = [
-        "fts-ocds-h6vhtk-07b757",
         "fts-ocds-h6vhtk-07b94c",
         "fts-ocds-h6vhtk-07b7e5",
         "fts-ocds-h6vhtk-07c63c",
@@ -182,20 +174,29 @@
         const passed = new Date(notice.clarificationDeadline).getTime() < Date.now();
         return `<p class="${passed ? "meta" : "soon"}">${passed ? "Questions closed" : days === 0 ? "Questions close today" : "Questions close tomorrow"}</p>`;
       }
+      function studioPass(id) {
+        return studioPassed.find((item) => item.id === id) || null;
+      }
+      function isPassed(id, store) {
+        return Boolean(studioPass(id) || store.passed?.[id]);
+      }
       function row(notice, store) {
         const days = daysUntil(notice.deadline);
         const pursuing = Boolean(store.pursuing?.[notice.id]);
+        const decided = studioPass(notice.id);
+        const passed = isPassed(notice.id, store);
         const lots = (notice.lots || []).map((lot) => `<div class="lot"><strong>${escape(lot.title || "Lot")}</strong><span>${escape(lot.description || "")}</span></div>`).join("");
+        const reason = decided?.reason || store.notes?.[notice.id] || (notice.reasons || [])[0] || "";
         return `<article class="row" data-id="${escape(notice.id)}">
           <button class="summary" type="button" aria-expanded="false">
             <span class="chips">
-              <span class="chip ${notice.verdict === "go" ? "go" : "review"}">${notice.verdict === "go" ? "Go" : "Review"} ${escape(notice.score)}</span>
+              ${passed ? '<span class="chip">Passed</span>' : `<span class="chip ${notice.verdict === "go" ? "go" : "review"}">${notice.verdict === "go" ? "Go" : "Review"} ${escape(notice.score)}</span>`}
               ${pursuing ? '<span class="chip">Pursuing</span>' : ""}
             </span>
             <span>
               <span class="title">${escape(notice.title)}</span>
               <span class="meta">${escape(notice.buyer)} · ${notice.value == null ? "Value not stated" : money.format(notice.value)}${notice.region ? ` · ${escape(notice.region)}` : ""}</span>
-              <span class="meta">${escape((notice.reasons || [])[0] || "")}</span>
+              <span class="meta">${escape(reason)}</span>
             </span>
             <span>
               <span class="when ${days != null && days <= 3 ? "soon" : ""}">${escape(left(notice.deadline))}</span>
@@ -204,7 +205,8 @@
             </span>
           </button>
           <div class="detail" hidden>
-            ${(notice.reasons || []).map((reason) => `<p>${escape(reason)}</p>`).join("")}
+            ${decided ? `<p>${escape(decided.reason)}</p>` : ""}
+            ${(notice.reasons || []).map((item) => `<p>${escape(item)}</p>`).join("")}
             ${notice.description ? `<p>${escape(notice.description)}</p>` : ""}
             ${lots ? `<div class="lots">${lots}</div>` : ""}
             <label class="field"><span class="label">Note, on this computer</span>
@@ -213,7 +215,7 @@
             <div class="detail-actions">
               ${notice.url ? `<a class="button" href="${escape(notice.url)}" target="_blank" rel="noreferrer">Official notice</a>` : ""}
               <button class="button secondary" type="button" data-pursue>${pursuing ? "Stop pursuing" : "Pursue"}</button>
-              <button class="button danger" type="button" data-pass>${store.passed?.[notice.id] ? "Put back" : "Pass"}</button>
+              ${decided ? "" : `<button class="button danger" type="button" data-pass>${store.passed?.[notice.id] ? "Put back" : "Pass"}</button>`}
             </div>
           </div>
         </article>`;
@@ -224,6 +226,7 @@
       }
 
       let data = [];
+      let studioPassed = [];
       const app = document.querySelector("#app");
       const updated = document.querySelector("#updated");
 
@@ -231,9 +234,7 @@
         const store = loadStore();
         const q = document.querySelector("#q").value.trim().toLowerCase();
         const sort = document.querySelector("#sort").value;
-        const showPassed = document.querySelector("#passed").value === "show";
         const matched = data.filter((notice) => {
-          if (!showPassed && store.passed?.[notice.id]) return false;
           if (!q) return true;
           return `${notice.title} ${notice.buyer} ${notice.region} ${notice.description}`.toLowerCase().includes(q);
         });
@@ -242,18 +243,21 @@
           const bd = b.deadline ? new Date(b.deadline).getTime() : Infinity;
           return ad - bd || b.score - a.score;
         };
-        const first = FIRST.map((id) => matched.find((notice) => notice.id === id && !store.pursuing?.[notice.id])).filter(Boolean);
-        const rest = matched.filter((notice) => !FIRST.includes(notice.id) && !store.pursuing?.[notice.id]);
+        const active = matched.filter((notice) => !isPassed(notice.id, store));
+        const passed = matched.filter((notice) => isPassed(notice.id, store)).sort(byDeadline);
+        const first = FIRST.map((id) => active.find((notice) => notice.id === id && !store.pursuing?.[notice.id])).filter(Boolean);
+        const rest = active.filter((notice) => !FIRST.includes(notice.id) && !store.pursuing?.[notice.id]);
         rest.sort(sort === "fit" ? (a, b) => b.score - a.score || byDeadline(a, b) : byDeadline);
-        const pursuing = matched.filter((notice) => store.pursuing?.[notice.id]).sort(byDeadline);
-        if (!matched.length) {
-          app.innerHTML = `<p class="empty">Nothing matches. Clear the search, or include notices you have passed.</p>`;
+        const pursuing = active.filter((notice) => store.pursuing?.[notice.id]).sort(byDeadline);
+        if (!active.length && !passed.length) {
+          app.innerHTML = `<p class="empty">Nothing matches. Clear the search.</p>`;
           return;
         }
         app.innerHTML = [
           section("Pursuing", pursuing, store),
           section("Start with these", first, store),
           section(sort === "fit" ? "Then by fit" : "Then by deadline", rest, store),
+          section("Passed", passed, store),
         ].join("");
       }
 
@@ -293,14 +297,17 @@
         store.notes[id] = event.target.value;
         saveStore(store);
       });
-      for (const id of ["q", "sort", "passed"]) document.querySelector(`#${id}`).addEventListener("input", render);
+      for (const id of ["q", "sort"]) document.querySelector(`#${id}`).addEventListener("input", render);
 
-      fetch("./notices.json")
-        .then((response) => {
+      Promise.all([
+        fetch("./notices.json").then((response) => {
           if (!response.ok) throw new Error(String(response.status));
           return response.json();
-        })
-        .then((payload) => {
+        }),
+        fetch("./passed.json").then((response) => (response.ok ? response.json() : { passed: [] })).catch(() => ({ passed: [] })),
+      ])
+        .then(([payload, passes]) => {
+          studioPassed = Array.isArray(passes.passed) ? passes.passed : [];
           data = Array.isArray(payload.notices) ? payload.notices : [];
           const generated = payload.generatedAt ? when(payload.generatedAt) : "";
           updated.textContent = generated ? `Updated ${generated}` : `${data.length} notices`;

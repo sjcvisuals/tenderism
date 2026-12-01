@@ -22,6 +22,6 @@ node scripts/refresh.mjs
 
 ## National Gallery questionnaire
 
-`ng.html` is the working draft for the Event Services questionnaire, due Friday 4 December 2026 at noon UK. The Gallery’s full proposal is a later stage, issued on 11 January 2027 only if the questionnaire is passed. The page does not submit anything to Delta.
+`ng.html` is the record of the National Gallery framework, passed on 1 December 2026. `passed.json` lists the notices the studio has passed on, and the desk shows them in a Passed section. The page does not submit anything to Delta.
 
 Finished answers stay in `data/` on the server. They are not committed.
