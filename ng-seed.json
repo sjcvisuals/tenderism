@@ -1,0 +1,403 @@
+{
+  "notice": "National Gallery Event Services Framework 2027–2031",
+  "ocid": "ocds-h6vhtk-07b757",
+  "portal": "http://www.delta-esourcing.com/respond/KZ376HH8J8",
+  "deadline": "2026-12-04T12:00:00+00:00",
+  "lot": "Lot 3 Production",
+  "lotDecision": "The studio picked this category as a digital content supplier. The Gallery’s clarification of 17 and 24 November 2026 says a supplier without its own lighting, audio, video, rigging and staging equipment cannot apply for Lot 3, and a specialist video or film company cannot apply on its own. Specification clause 12.3 allows rental alongside owned stock. It does not replace the requirement to be a production company with its own equipment.",
+  "stages": [
+    {
+      "id": "psq",
+      "gallery": "Stage one",
+      "title": "Procurement specific questionnaire",
+      "when": "Upload on Delta by Friday 4 December 2026, 12:00 UK",
+      "state": "open",
+      "detail": "This is the only submission that exists today. It is pass or fail, plus five scored answers. It does not ask for a creative proposal."
+    },
+    {
+      "id": "itt",
+      "gallery": "Stage two",
+      "title": "Full tender",
+      "when": "Issued 11 January 2027, only if the questionnaire is passed. Answers due Friday 5 February 2027, 12:00 UK.",
+      "state": "waiting",
+      "detail": "The questions have not been published. Writing a proposal against the specification now would be a guess, and the Gallery will not read material sent outside the questionnaire limits. Production suppliers who are shortlisted are also visited at a live event between March and April 2027."
+    },
+    {
+      "id": "submit",
+      "gallery": "What you do on Delta",
+      "title": "A person uploads the pack",
+      "when": "After the answers below are confirmed",
+      "state": "human",
+      "detail": "This site does not log into Delta and does not send the questionnaire. When the pack is ready, someone from the studio uploads it and records the receipt here."
+    }
+  ],
+  "prep": [
+    "Specification 12.2: lighting, audio, video, rigging and staging, and project management. Some or all of those.",
+    "Specification 12.3: products can be owned stock or subcontracted rental, maintained to the safety standard.",
+    "Specification 12.5: sound and vibration limits, and extra rules inside the galleries. The contractor trains every freelancer and subcontractor.",
+    "Specification 12.6: a risk assessment for every event, and a warning where another supplier’s work is affected.",
+    "Framework clause 8: new intellectual property in the services is assigned to the Gallery. Existing intellectual property is licensed to the Gallery on a perpetual, royalty-free basis. A 10% commission is invoiced by National Gallery Company on venue-hire invoices.",
+    "Framework clause 14: £10 million public liability and £10 million employers’ liability, each and every claim. Equipment on site is at the contractor’s risk.",
+    "Framework clause 15: the contractor’s liability on a call-off is capped at £500,000 except where insurance responds. The Gallery can end a call-off immediately.",
+    "Unescorted access and a swipe pass need BPSS. Everyone, including freelancers, needs a right-to-work check. Clarification 26, 24 November 2026."
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "part": "Preliminary",
+      "title": "Lead supplier name",
+      "method": "Information",
+      "limit": "",
+      "ask": "The organisation that will sign the framework. Not a trading name.",
+      "note": "Public material names borabora studios in London and BoraBora GmbH in Cologne. The lead supplier has to be the legal entity. Do not guess a UK company number.",
+      "needs": ["Legal name", "Company number and registry", "Registered address"],
+      "draft": ""
+    },
+    {
+      "id": "q2",
+      "part": "Preliminary",
+      "title": "Central Digital Platform identifier",
+      "method": "Information",
+      "limit": "",
+      "ask": "The unique PPON identifier from Find a Tender.",
+      "note": "The lead supplier, and any associated person relied on, must be registered. https://www.gov.uk/find-tender",
+      "needs": ["PPON identifier"],
+      "draft": ""
+    },
+    {
+      "id": "q3",
+      "part": "Preliminary",
+      "title": "Bidding structure",
+      "method": "Information",
+      "limit": "",
+      "ask": "Single supplier, or a consortium. If a consortium: name, legal structure, lead member, and this organisation’s role.",
+      "note": "A production partner could be the lead, with the studio as a named subcontractor for content. That is a different bid from a single-supplier Lot 3 application. Clarification 6 describes the same idea for catering.",
+      "needs": ["Confirm single supplier, or name the consortium and its lead"],
+      "draft": "Single supplier. Specialist freelance crew would be subcontractors, named once an event needs them. No consortium is proposed.\n\nChange this answer if a production company with its own equipment will be the lead supplier. In that case the studio’s role is consortium member or named subcontractor, and questions 6 to 9 apply."
+    },
+    {
+      "id": "q4",
+      "part": "Preliminary",
+      "title": "Debarment list",
+      "method": "Pass or fail",
+      "limit": "",
+      "ask": "Are you on the debarment list?",
+      "note": "A yes, or no answer at all, excludes the supplier. Check the register before answering.",
+      "needs": ["A checked answer of No, or the details if Yes"],
+      "draft": ""
+    },
+    {
+      "id": "q5",
+      "part": "Part 1",
+      "title": "Core supplier information",
+      "method": "Pass or fail",
+      "limit": "A PDF downloaded from the Central Digital Platform",
+      "ask": "Share up-to-date basic information, economic and financial standing, connected persons, and exclusion grounds.",
+      "note": "Clarification 32: this PDF is required. Clarification 19: there is no minimum turnover for Lot 3, and accounts are not required with the questionnaire. The Gallery may ask later.",
+      "needs": ["The CDP PDF, attached here and uploaded to Delta"],
+      "draft": ""
+    },
+    {
+      "id": "q6",
+      "part": "Part 2A",
+      "title": "Associated persons",
+      "method": "Information",
+      "limit": "",
+      "ask": "Are you relying on another supplier to meet a condition of participation?",
+      "note": "If the answer is No, questions 7, 8 and 9 are not applicable. If the studio needs another company to meet the Lot 3 experience or the insurance, the answer is Yes and that company must be named.",
+      "needs": ["Yes or No"],
+      "draft": ""
+    },
+    {
+      "id": "q7",
+      "part": "Part 2A",
+      "title": "What each associated person covers",
+      "method": "Information",
+      "limit": "",
+      "ask": "For each associated person, which condition of participation they are relied on to meet.",
+      "note": "Leave blank if question 6 is No.",
+      "needs": [],
+      "draft": ""
+    },
+    {
+      "id": "q8",
+      "part": "Part 2A",
+      "title": "Associated person information",
+      "method": "Information",
+      "limit": "",
+      "ask": "Basic information, financial standing if they cover finance, connected persons, and exclusion grounds.",
+      "note": "Leave blank if question 6 is No.",
+      "needs": [],
+      "draft": ""
+    },
+    {
+      "id": "q9",
+      "part": "Part 2A",
+      "title": "Associated persons on the debarment list",
+      "method": "Pass or fail",
+      "limit": "",
+      "ask": "Are any associated persons on the debarment list?",
+      "note": "Leave blank if question 6 is No.",
+      "needs": [],
+      "draft": ""
+    },
+    {
+      "id": "q10",
+      "part": "Part 2B",
+      "title": "Subcontractors",
+      "method": "Pass or fail",
+      "limit": "",
+      "ask": "Name every subcontractor, with a PPON or a company number, and their role. If nobody is known yet, say so.",
+      "note": "Clarification 2: Lot 3 suppliers may use specialist crew and logistics companies as subcontractors. Unknown subcontractors can be named later, and must be named by the final tender.",
+      "needs": ["Named companies, or a clear statement that none are appointed yet"],
+      "draft": "No subcontractor is appointed for the framework itself. Where a call-off needs crew, logistics or rental that the studio does not employ or own, the company will be named to the Gallery as soon as it is appointed, and in any event before a final tender. Each will be listed with a PPON or a company number and a one-line role."
+    },
+    {
+      "id": "q11",
+      "part": "Part 2B",
+      "title": "Subcontractors on the debarment list",
+      "method": "Pass or fail",
+      "limit": "",
+      "ask": "Is any intended subcontractor on the debarment list?",
+      "note": "If question 10 names nobody yet, say that no subcontractor is intended at this point, so the question is not applicable.",
+      "needs": ["Yes or No, once any subcontractor is named"],
+      "draft": "Not applicable at this point. No subcontractor has been appointed. Any company named later will be checked against the debarment list before it is put forward."
+    },
+    {
+      "id": "q12",
+      "part": "Part 3",
+      "title": "Paying the supply chain",
+      "method": "Pass or fail",
+      "limit": "",
+      "ask": "Confirm prompt payment, the usual contractual term, and the average payment period over the last twelve months.",
+      "note": "Pass means proper processes, and an average no more than five days later than the agreed term. Clarification 13: ignore prepayments, use the most common term, and explain disputed invoices if they affect the average.",
+      "needs": ["Usual payment term in days", "Average days to pay over the last twelve months", "Any disputed invoices worth explaining"],
+      "draft": "Yes. Supply-chain invoices are paid on the terms agreed with that supplier.\n\nMost frequent contractual term: [days, for example 30].\nAverage time to pay those invoices over the twelve months to November 2026: [days].\nPrepayments are excluded from the average.\nDisputed invoices: [none, or a short explanation].\n\nThe average has to land no more than five days after the agreed term."
+    },
+    {
+      "id": "q13",
+      "part": "Part 3",
+      "title": "Insurance",
+      "method": "Pass or fail",
+      "limit": "",
+      "ask": "Employers’ liability £10,000,000 and public liability £10,000,000, each and every claim, already held or committed before award.",
+      "note": "The levels apply to every lot, including a furniture-only bid (clarification 27). Work will not be issued until the cover is in place. Extra cover does not have to be bought unless the bid succeeds. Do not invent a policy number.",
+      "needs": ["Insurer, policy number, limit and expiry for employers’ liability", "The same for public liability", "A broker quote if either limit is not already held"],
+      "draft": "Employers’ liability, £10,000,000 each and every claim: [held / not yet held]. Insurer, policy, expiry: [ ].\nPublic liability, £10,000,000 each and every claim: [held / not yet held]. Insurer, policy, expiry: [ ].\n\nWhere a policy is not already at this level, the studio commits to putting it in place before any award, and will attach the broker’s quote to this answer. The Gallery has said no work is issued until the levels are met."
+    },
+    {
+      "id": "q14",
+      "part": "Part 3",
+      "title": "Contract terms",
+      "method": "Pass or fail",
+      "limit": "",
+      "ask": "Legal capacity to contract. Acceptance of the framework with no amendments. Willingness in principle to use the Gallery’s call-off for Gallery-hosted events.",
+      "note": "The terms cannot be negotiated. Read the framework before answering yes. Points that matter to a content studio: new intellectual property in the services is assigned to the Gallery; existing intellectual property used in the services is licensed to the Gallery perpetually and royalty-free; National Gallery Company invoices 10% of venue-hire invoices; equipment on site is uninsured by the Gallery; contractor liability on a call-off is £500,000 except where insurance pays; the Gallery can end a call-off immediately. This answer is a director’s decision. It is not pre-filled.",
+      "needs": ["A director’s yes or no after reading the framework agreement"],
+      "draft": ""
+    },
+    {
+      "id": "q15",
+      "part": "Part 3",
+      "title": "Data protection",
+      "method": "Pass or fail",
+      "limit": "No page limit. Keep it to the systems you actually use.",
+      "ask": "Technical and organisational measures for UK data protection: confidentiality and resilience, data-subject rights, consent records, overseas transfers, processing records, and testing those measures.",
+      "note": "Pass needs a description of real systems. A one-line yes will fail.",
+      "needs": ["The systems the studio actually uses for client and crew data", "Whether any personal data is stored outside the UK", "Who responds to a data-subject request"],
+      "draft": "Personal data on a Gallery event is limited to crew lists, client contacts and, where a brief includes it, guest information supplied by the Gallery or the venue-hire client. It is not used for the studio’s own marketing.\n\nAccess. Project files sit in the studio’s account with named users. Access is removed when someone leaves. Crew lists for a call-off are shared only with the people delivering that event and with the Gallery.\n\nRights. A request for access, correction, deletion or a copy is sent to [named person] and answered within one month. The privacy notice on borastudios.com is the notice for the studio’s own contacts. Guest data supplied for an event is handled on the Gallery’s instructions.\n\nConsent. Where the studio is the controller and relies on consent, the consent is a recorded opt-in, not a pre-ticked box, and it can be withdrawn.\n\nTransfers. [State whether project tools store data outside the UK. If they do, name the tool and the safeguard, such as the UK extension to EU standard clauses. If they do not, say so.]\n\nRecords. A short record of processing covers crew administration and client contacts: what is held, why, how long, and who it is shared with.\n\nTesting. Access rights are reviewed when a project closes and when a person leaves. [Name the person who does that review.]\n\nThis is a draft. Replace the brackets before it is uploaded."
+    },
+    {
+      "id": "q16",
+      "part": "Part 3",
+      "title": "Modern slavery policy",
+      "method": "Pass or fail",
+      "limit": "A link, or a document. The six headings in the question all have to be covered.",
+      "ask": "A modern slavery policy covering structure and supply chain, the policy itself, due diligence, where the risk sits, how it is measured, and training.",
+      "note": "Lots 1 and 2 are the higher-risk supply chains. Every lot still has to show a clear commitment. A link to a page is the cleanest answer.",
+      "needs": ["A director to sign the policy", "A URL, or a PDF attached to the questionnaire"],
+      "draft": "borabora is a studio. The London studio is led by Spencer Chase. Florian Woegerer is the founder. The contracting company for this bid is [legal name from question 1]. The people who deliver work are employees of that company and freelancers booked for a named role. The supply chain for Gallery work would be those freelancers, any kit hire, and any fabrication workshop.\n\nThe studio does not use forced, bonded or child labour, and it does not work with a supplier who does. Anyone in the studio can raise a concern with [named director] without being penalised for raising it.\n\nDue diligence. A new supplier or freelance regular is asked to confirm they employ people lawfully and that they pay the people they send. Right to work is checked before someone attends a Gallery site. A supplier who cannot answer is not used on a Gallery call-off.\n\nRisk. The higher risk is not in the studio’s own rooms. It is in fabrication workshops and in labour hired at short notice for a get-in. Those are the relationships checked first.\n\nMeasure. Once a year the studio records how many suppliers were asked, how many answered, and whether any engagement was refused. The first review date is [month and year].\n\nTraining. Everyone who books crew or a workshop reads this policy before their first Gallery event. [Confirm that this briefing will actually happen, and who gives it.]\n\nThis draft is not a published policy until a director signs it and it has an address."
+    },
+    {
+      "id": "q17",
+      "part": "Part 3",
+      "title": "Modern Slavery Assessment Tool",
+      "method": "Pass or fail",
+      "limit": "The completed assessment, exported and attached",
+      "ask": "Complete the Modern Slavery Assessment Tool on campaign code 94CC6 and submit the result.",
+      "note": "There is no minimum score. A missing assessment fails the question. Clarification 29. The tool is at https://supplierregistration.cabinetoffice.gov.uk/msat. The Gallery points suppliers to the helpdesk if registration is unclear.",
+      "needs": ["An account on the supplier registration service", "The completed assessment for campaign 94CC6", "The results file, attached here"],
+      "draft": ""
+    },
+    {
+      "id": "q18",
+      "part": "Part 3",
+      "title": "Carbon",
+      "method": "Pass or fail",
+      "limit": "No page limit. Attach the footprint or the strategy.",
+      "ask": "Science Based Targets, validated or aligned, and a plan. If not, the footprint, the strategy, and whatever targets exist.",
+      "note": "The contract is rated significant for carbon. B Corp on its own is not enough, and none is claimed here. Do not invent a tonne figure.",
+      "needs": ["A yes or no on Science Based Targets", "A footprint if one has been measured", "A named target and a date, or a date by which the footprint will be measured"],
+      "draft": "The studio does not have Science Based Targets, validated or aligned.\n\nFootprint for the last reporting year: [not yet measured, or attach the figure and the year].\nWhat is already in the way of working: equipment for an install is planned as a single move, and crew are not flown as a default. [Delete this sentence if it is not true of the studio’s jobs.]\nTarget: [a figure and a date, or a date by which a footprint will be measured and a target set from it].\n\nA one-page strategy note can be attached under this answer. An unsupported claim of a target will not pass."
+    },
+    {
+      "id": "q19",
+      "part": "Lots",
+      "title": "Lots applied for",
+      "method": "Information",
+      "limit": "",
+      "ask": "One or more of catering, floristry, production, furniture hire, entertainment.",
+      "note": "The category picked is production. Catering, floristry, furniture and entertainment are not this bid. Read the Lot 3 warning at the top before ticking yes on Delta.",
+      "needs": ["A decision to bid Lot 3 as lead, to bid behind a production lead, or to stop"],
+      "draft": "Lot 1 Catering: No\nLot 2 Floristry: No\nLot 3 Production: Yes, subject to the equipment decision at the top of this page\nLot 4 Furniture hire: No\nLot 5 Entertainment: No"
+    },
+    {
+      "id": "q20",
+      "part": "Technical ability",
+      "title": "Relevant experience",
+      "method": "Scored · 40%",
+      "limit": "2 A4 pages for all three examples together. Testimonials are extra and do not count toward the two pages.",
+      "pages": 2,
+      "ask": "Three clients, between January 2024 and December 2026, in a cultural, public or civic building or a venue of the same scale, in a Grade I or II* building that holds protected objects. For each: place and client contact, the services and the context, the people and their roles, and what the studio actually did.",
+      "note": "The two pages are for all three examples, not two pages each (clarification 31). The set has to cover every bullet. One Grade II example can sit alongside Grade I or II* examples (clarification 21). At most one example may be an event at the National Gallery, and other venues are preferred (clarification 12). An agency can provide the testimonial. Email is enough (clarification 23). An ongoing relationship at one venue can be one example (clarification 22). Public projects that are not, on their own, this evidence: Outernet London, Snap Inc. in London, Happitat Forest of Time in Bangkok, Nike House of Innovation, Atlantis Dubai Lost Chambers. None of those is written up here as a Grade I case study, because the listing, the client contact and the scope are not on file.",
+      "needs": ["Three venues with listing grade and protected objects", "A client contact who will answer the Gallery", "An email testimonial from each", "The names of the people who led the work"],
+      "draft": "Example 1\nVenue and grade: [Grade I or II*, and the protected objects in the rooms used]\nClient: [name, role, email, phone]\nWhen: [a date between January 2024 and December 2026]\nServices: [which of lighting, audio, video, rigging, staging and project management were delivered]\nContext: [what the event was, and the constraint of working around the collection]\nPeople: [name and role]\nOur role: [contracted by the venue, or subcontracted, and to whom]\n\nExample 2\nVenue and grade: [ ]\nClient: [ ]\nWhen: [ ]\nServices: [ ]\nContext: [ ]\nPeople: [ ]\nOur role: [ ]\n\nExample 3\nVenue and grade: [ ]\nClient: [ ]\nWhen: [ ]\nServices: [ ]\nContext: [ ]\nPeople: [ ]\nOur role: [ ]\n\nTestimonials from these three clients are attached and are not part of the two pages. No more than one example is an event at the National Gallery."
+    },
+    {
+      "id": "q21",
+      "part": "Technical ability",
+      "title": "Agency staff and freelancers",
+      "method": "Scored · 15%",
+      "limit": "2 A4 pages.",
+      "pages": 2,
+      "ask": "How far agency staff are used, how identity, right to work and security clearance are checked, and how they keep the studio’s standard and the venue’s rules.",
+      "note": "Clarification 4: a supplier who does not use agencies should explain how it would, or why it does not, and should not leave the answer blank. Clarification 24: freelancers count. This is not only about employment agencies.",
+      "needs": ["Who holds the right-to-work records", "Whether anyone who would need a Gallery pass already has BPSS"],
+      "draft": "The studio does not run events on agency labour. The core team is employed. Extra people are freelancers booked for a named role. The Gallery’s clarification of 24 November 2026 treats those freelancers as in scope here, so this answer covers them. If an employment agency were ever needed, the same checks would be written into the booking before anyone was sent to site.\n\nRight to work. Nobody is put on a Gallery crew list until the studio has seen evidence of their right to work in the UK and recorded the check. Expired evidence is checked again.\n\nSecurity. A swipe pass and unescorted access are asked for only after BPSS clearance. Crew who stay with a Gallery host, and do not need a pass, are named in advance and sign in on arrival. That split is the Gallery’s clarification of 24 November 2026.\n\nStandard. The call describes the role, the rooms, and the rules that matter in a building with paintings: where people may walk, what they may not touch, the sound and vibration limits, and the time the event starts. A studio lead is on site for the get-in and can remove someone who is not working to that standard.\n\n[Confirm who keeps the right-to-work file, and whether BPSS is already held for anyone who would need a pass.]"
+    },
+    {
+      "id": "q22",
+      "part": "Technical ability",
+      "title": "Facilities and resources",
+      "method": "Scored · 15%",
+      "limit": "1 A4 page.",
+      "pages": 1,
+      "ask": "Facilities and resources used to deliver the services, and the maintenance regime, including PAT where it applies.",
+      "note": "Make this specific to Lot 3. A kitchen is irrelevant. An empty equipment list is the Lot 3 eligibility problem, not a drafting problem.",
+      "needs": ["An inventory of lighting, audio, video, rigging and staging the studio owns", "Where it is stored", "The PAT or maintenance regime and who runs it"],
+      "draft": "The studio’s own resources are a London studio and the media playback, display and interaction equipment used to design, build and install digital work. Fabrication of physical pieces is done with workshops, not in a Gallery warehouse of the studio’s own.\n\nLot 3 needs more than that. The clarification of 17 November 2026 requires a production company with its own equipment, so that safety sits in a direct contract. Specialist video companies were told they cannot apply alone.\n\nOwned equipment that would be offered on a call-off:\n[List each item or class, the quantity, and where it is kept. If the list is only media servers and screens, say so plainly.]\n\nMaintenance:\n[Who PAT-tests electrical equipment, how often, and where the records are kept.]\n\nRental, if a call-off needs something the studio does not own, comes from a named hire company. The studio remains responsible for the safety of what it brings into the building."
+    },
+    {
+      "id": "q23",
+      "part": "Technical ability",
+      "title": "Staff turnover and recruitment",
+      "method": "Scored · 15%",
+      "limit": "1 A4 page.",
+      "pages": 1,
+      "ask": "Turnover at leadership, management and operational level over the last two years, and how people are recruited.",
+      "note": "The Gallery wants the figures and an explanation of the trend, not a slogan about culture.",
+      "needs": ["Headcount and leavers at leadership, management and operational level for 2024–2026"],
+      "draft": "Leadership, last two years: [headcount] people, [leavers] left. [One sentence on why, if there is a reason worth giving.]\nManagement: [headcount], [leavers]. [trend]\nOperational, employees: [headcount], [leavers]. [trend]\nFreelancers are booked per project and are not counted in these figures.\n\nRecruitment. A role is written against the work. The person who will run the project interviews. Right to work is checked before a start date. For a Gallery call-off, the access level is decided before the name goes on a crew list, so a pass is not being chased the week of the event.\n\n[Do not submit this with the brackets still in it. The figures are a scored answer.]"
+    },
+    {
+      "id": "q24",
+      "part": "Technical ability",
+      "title": "Health, wellbeing and benefits",
+      "method": "Scored · 15%",
+      "limit": "1 A4 page.",
+      "pages": 1,
+      "ask": "How the studio looks after staff health and wellbeing, and the benefits on offer.",
+      "note": "Describe what employees actually receive. Do not describe freelancers as if they were on the payroll.",
+      "needs": ["Holiday, sick pay, pension, and any other benefit a director will stand behind"],
+      "draft": "Event hours are planned against the Gallery’s get-in and the public opening. A named lead is on site, so crew are not left to make decisions about the collection on their own.\n\nEmployees.\nHoliday: [days]\nSick pay: [what is actually paid]\nPension: [scheme, or none yet]\nOther: [only what is real]\n\nFreelancers are booked for a defined call, briefed before they arrive, and stood down when the de-rig is done. They are not employees and they are not described as such.\n\n[A director should delete any line the studio cannot evidence.]"
+    },
+    {
+      "id": "q25",
+      "part": "Health and safety",
+      "title": "RIDDOR record",
+      "method": "Pass or fail",
+      "limit": "",
+      "ask": "Health and safety statistics for the last three years, including RIDDOR reportable incidents.",
+      "note": "Pass is no more than two reportable incidents in three years. More than two fails. Do not estimate.",
+      "needs": ["The RIDDOR count for each of the last three years", "A short explanation if the count is not zero"],
+      "draft": "Year to November 2024: [number] reportable incidents.\nYear to November 2025: [number].\nYear to November 2026: [number].\n\n[Explanation, if any count is above zero.]\n\nThe pass mark is no more than two reportable incidents across the three years."
+    },
+    {
+      "id": "q26",
+      "part": "Lot 1 only",
+      "title": "Food hygiene rating",
+      "method": "Not applicable",
+      "limit": "",
+      "ask": "Food safety inspection ratings for the last three years. Lot 1 only.",
+      "note": "Clarification 28: this question is for caterers. Leave it blank on a Lot 3 submission.",
+      "needs": [],
+      "draft": "Not applicable. This question is for Lot 1. The studio is not bidding for catering."
+    },
+    {
+      "id": "c1",
+      "part": "Conflicts",
+      "title": "Family or friends in the evaluation",
+      "method": "Declaration",
+      "limit": "",
+      "ask": "Does anyone in the organisation have a close friend or relative involved in evaluating or deciding this procurement?",
+      "note": "Answer yes or no. A yes needs the detail.",
+      "needs": ["Yes or No"],
+      "draft": ""
+    },
+    {
+      "id": "c2",
+      "part": "Conflicts",
+      "title": "Gifts and hospitality",
+      "method": "Declaration",
+      "limit": "",
+      "ask": "Has anyone recently offered discounts, gifts, trips, hospitality or favours to a person involved in the decision?",
+      "note": "",
+      "needs": ["Yes or No"],
+      "draft": ""
+    },
+    {
+      "id": "c3",
+      "part": "Conflicts",
+      "title": "Financial interest",
+      "method": "Declaration",
+      "limit": "",
+      "ask": "Does anyone involved in the decision have a financial interest in the organisation?",
+      "note": "",
+      "needs": ["Yes or No"],
+      "draft": ""
+    },
+    {
+      "id": "c4",
+      "part": "Conflicts",
+      "title": "Appearance of bias",
+      "method": "Declaration",
+      "limit": "",
+      "ask": "Is there anything that could look like bias for or against the organisation?",
+      "note": "",
+      "needs": ["Yes or No"],
+      "draft": ""
+    },
+    {
+      "id": "c5",
+      "part": "Conflicts",
+      "title": "Other clients",
+      "method": "Declaration",
+      "limit": "",
+      "ask": "Is there any current client or arrangement that could conflict with the Gallery’s services?",
+      "note": "A current National Gallery project, if one exists, belongs in this answer.",
+      "needs": ["Yes or No"],
+      "draft": ""
+    },
+    {
+      "id": "c6",
+      "part": "Conflicts",
+      "title": "Anything else",
+      "method": "Declaration",
+      "limit": "",
+      "ask": "Is there anything else the Gallery should know?",
+      "note": "The Lot 3 equipment point is better handled by bidding correctly than by a note at the end. Use this only for a real conflict.",
+      "needs": ["Yes or No"],
+      "draft": ""
+    }
+  ]
+}

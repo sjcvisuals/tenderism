@@ -17,3 +17,11 @@ node scripts/refresh.mjs
 ```
 
 `FTS_DAYS` and `FTS_PAGES` widen the Find a Tender window. `CF_DAYS` and `CF_PAGES` do the same for Contracts Finder.
+
+## National Gallery questionnaire
+
+`ng.html` is the working draft for the Event Services questionnaire, due Friday 4 December 2026 at noon UK. The Gallery’s full proposal is a later stage, issued on 11 January 2027 only if the questionnaire is passed. The page does not submit anything to Delta.
+
+On GitHub Pages the draft stays in the browser. Pages cannot store a shared copy or an insurance certificate, and the repository is public, so finished answers must not be committed.
+
+Railway is the right host for the shared room. From this directory, `node server.mjs` serves the desk and the questionnaire. On Railway, set `TENDER_PASSWORD` and mount a volume at `data/` so answers and attachments survive a redeploy. `railway.toml` is the start command. Do not commit the `data/` directory.

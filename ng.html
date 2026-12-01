@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>National Gallery questionnaire · Tenderism</title>
+    <meta name="description" content="borabora studios working draft of the National Gallery Event Services questionnaire. Nothing here is sent to the Gallery." />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b0b0b;
+        --panel: #151515;
+        --fg: #fff;
+        --muted: rgb(255 255 255 / 0.62);
+        --line: rgb(255 255 255 / 0.12);
+        --field: rgb(255 255 255 / 0.04);
+        --accent: #4da3ff;
+        --error: #f09880;
+        --ok: #b7d4a8;
+        --radius: 6px;
+        font: 13px/1.45 "Helvetica Neue", Helvetica, "Segoe UI", system-ui, Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--fg); }
+      a { color: var(--accent); }
+      button, input, select, textarea { font: inherit; color: inherit; }
+      button { cursor: pointer; }
+      :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .app-bar {
+        position: sticky; top: 0; z-index: 2;
+        display: flex; align-items: center; gap: 12px; min-height: 56px;
+        padding: 8px 16px; border-bottom: 1px solid var(--line);
+        background: rgb(11 11 11 / 0.92); backdrop-filter: blur(10px);
+      }
+      .word { font-weight: 700; letter-spacing: -0.04em; text-decoration: none; color: inherit; font-size: 16px; }
+      .slash { opacity: 0.3; }
+      .app { color: var(--muted); text-decoration: none; }
+      .actions { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+      .button, .chip, textarea, input, select {
+        background: var(--field); border: 1px solid var(--line); border-radius: var(--radius);
+      }
+      .button { font-weight: 700; border-radius: 999px; padding: 6px 14px; background: var(--fg); color: #000; border: 0; }
+      .button.secondary { background: none; color: var(--fg); border: 1px solid rgb(255 255 255 / 0.3); }
+      .button:disabled { opacity: 0.4; cursor: default; }
+      main { width: min(920px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 80px; }
+      h1 { margin: 0; font-size: 28px; line-height: 1.05; letter-spacing: -0.025em; font-weight: 700; }
+      h2 { margin: 28px 0 8px; font-size: 18px; letter-spacing: -0.02em; }
+      .lede, .note, .when { color: var(--muted); }
+      .lede { max-width: 68ch; margin: 12px 0 0; }
+      .warn, .stages, .card, .gate {
+        background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px;
+      }
+      .warn { margin-top: 18px; border-color: rgb(240 152 128 / 0.45); }
+      .warn strong { color: var(--error); }
+      .label { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+      .stages { display: grid; gap: 12px; margin-top: 16px; }
+      @media (min-width: 800px) { .stages { grid-template-columns: 1fr 1fr 1fr; } }
+      .stages h3 { margin: 4px 0; font-size: 14px; }
+      .stages p { margin: 0; color: var(--muted); }
+      .row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+      .count { color: var(--muted); }
+      .card { margin-top: 10px; }
+      .card header { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+      .card h3 { margin: 0; font-size: 15px; }
+      .meta { color: var(--muted); margin: 6px 0; }
+      textarea { width: 100%; min-height: 140px; padding: 8px 10px; resize: vertical; }
+      .facts { margin: 8px 0; padding-left: 18px; color: var(--muted); }
+      .bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+      select, input[type="password"], input[type="file"] { padding: 6px 10px; }
+      .words.over { color: var(--error); }
+      .status-ready { color: var(--ok); }
+      .status-draft { color: var(--accent); }
+      .status-needs { color: var(--error); }
+      ul.prep { margin: 8px 0 0; padding-left: 18px; color: var(--muted); }
+      .files { margin: 8px 0 0; padding-left: 18px; }
+      .gate { margin-top: 16px; display: flex; gap: 8px; align-items: end; }
+      .hidden { display: none; }
+      footer { margin-top: 28px; color: var(--muted); }
+      @media print {
+        .app-bar, .actions, .bar, .gate, footer .noprint { display: none !important; }
+        body { background: white; color: black; }
+        .card, .warn, .stages { break-inside: avoid; border-color: #ccc; background: white; }
+        a { color: black; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="app-bar">
+      <a class="word" href="https://www.borastudios.com">bora</a>
+      <span class="slash">/</span>
+      <a class="app" href="./">tenderism</a>
+      <span class="slash">/</span>
+      <span>National Gallery</span>
+      <div class="actions">
+        <span class="count" id="clock">Questionnaire</span>
+        <button class="button secondary" id="download" type="button">Download the draft pack</button>
+      </div>
+    </header>
+    <main>
+      <h1>National Gallery, Lot 3.</h1>
+      <p class="lede" id="lede"></p>
+      <div class="warn" id="decision"></div>
+      <div class="stages" id="stages"></div>
+      <p class="note" id="hosting"></p>
+      <div class="gate hidden" id="gate">
+        <label><span class="label">Room password</span><br /><input id="password" type="password" autocomplete="current-password" /></label>
+        <button class="button" id="unlock" type="button">Open</button>
+      </div>
+      <h2>What has to be true before Friday</h2>
+      <p class="count" id="progress"></p>
+      <div id="list"></div>
+      <h2>Stage two, when it exists</h2>
+      <ul class="prep" id="prep"></ul>
+      <footer>
+        <p>Drafts use only what is already public, or they leave a bracket. Insurance, payment days, RIDDOR, headcount, the company number and the three case studies are blank on purpose.</p>
+        <p class="noprint">Nothing on this page is sent to Delta. A person uploads the finished questionnaire, then notes the receipt below.</p>
+        <label class="noprint"><span class="label">Receipt, after a person has uploaded</span>
+          <textarea id="receipt" placeholder="Date, who uploaded, and the Delta reference."></textarea>
+        </label>
+      </footer>
+    </main>
+    <script>
+      const storeKey = "tenderism-ng";
+      const pageWords = 250;
+      let seed = null;
+      let state = { answers: {}, files: {}, receipt: "" };
+      let shared = false;
+      let locked = false;
+
+      const $ = (id) => document.getElementById(id);
+
+      function loadLocal() {
+        try {
+          const saved = JSON.parse(localStorage.getItem(storeKey) || "null");
+          if (saved && saved.answers) state = saved;
+        } catch { /* keep the seed */ }
+      }
+
+      function saveLocal() {
+        state.receipt = $("receipt").value;
+        localStorage.setItem(storeKey, JSON.stringify(state));
+        renderProgress();
+      }
+
+      async function saveShared() {
+        if (!shared) return;
+        state.receipt = $("receipt").value;
+        const res = await fetch("./api/ng", {
+          method: "PUT",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify(state),
+        });
+        if (res.status === 401) {
+          locked = true;
+          $("gate").classList.remove("hidden");
+        }
+      }
+
+      function answer(q) {
+        return state.answers[q.id] || { text: q.draft || "", status: q.draft ? "draft" : "needs" };
+      }
+
+      function words(text) {
+        const trimmed = text.trim();
+        return trimmed ? trimmed.split(/\s+/).length : 0;
+      }
+
+      function countdown() {
+        const end = new Date(seed.deadline).getTime();
+        const diff = end - Date.now();
+        if (diff <= 0) {
+          $("clock").textContent = "The questionnaire deadline has passed";
+          return;
+        }
+        const hours = Math.floor(diff / 36e5);
+        const days = Math.floor(hours / 24);
+        $("clock").textContent = days > 0 ? days + " days " + (hours % 24) + " hours left" : hours + " hours left";
+      }
+
+      function renderShell() {
+        $("lede").textContent = "The document that has to be on Delta by Friday 4 December 2026 at noon UK is the procurement specific questionnaire. The Gallery’s stage two, a full proposal, is issued on 11 January 2027 only to suppliers who pass. This page drafts the questionnaire and tracks what is still missing. It does not submit it.";
+        $("decision").innerHTML = "<span class='label'>Read this before writing the scored answers</span><p><strong>Lot 3 is not a content brief.</strong> " + escapeHtml(seed.lotDecision) + "</p>";
+        $("stages").innerHTML = seed.stages.map((stage) =>
+          "<article><span class='label'>" + escapeHtml(stage.gallery) + "</span><h3>" + escapeHtml(stage.title) + "</h3><p>" + escapeHtml(stage.when) + "</p><p>" + escapeHtml(stage.detail) + "</p></article>"
+        ).join("");
+        $("prep").innerHTML = seed.prep.map((line) => "<li>" + escapeHtml(line) + "</li>").join("");
+        $("receipt").value = state.receipt || "";
+      }
+
+      function renderProgress() {
+        const scored = seed.questions.filter((q) => q.method.startsWith("Scored") || q.method === "Pass or fail" || q.method === "Declaration");
+        const ready = scored.filter((q) => answer(q).status === "ready").length;
+        $("progress").textContent = ready + " of " + scored.length + " pass, fail and scored answers marked ready. A draft is not ready.";
+      }
+
+      function renderList() {
+        let part = "";
+        $("list").innerHTML = seed.questions.map((q) => {
+          const current = answer(q);
+          const heading = q.part !== part ? "<h2>" + escapeHtml(q.part) + "</h2>" : "";
+          part = q.part;
+          const count = q.pages ? words(current.text) : 0;
+          const cap = q.pages ? q.pages * pageWords : 0;
+          const over = cap && count > cap;
+          const files = (state.files[q.id] || []).map((file) =>
+            "<li><a href='./api/ng/file/" + encodeURIComponent(file.id) + "'>" + escapeHtml(file.name) + "</a></li>"
+          ).join("");
+          return heading + "<article class='card' data-id='" + q.id + "'>" +
+            "<header><h3>" + escapeHtml(q.id.toUpperCase()) + " · " + escapeHtml(q.title) + "</h3><span class='status-" + current.status + "'>" + labelStatus(current.status) + "</span></header>" +
+            "<p class='meta'>" + escapeHtml(q.method) + (q.limit ? " · " + escapeHtml(q.limit) : "") + "</p>" +
+            "<p>" + escapeHtml(q.ask) + "</p>" +
+            (q.note ? "<p class='note'>" + escapeHtml(q.note) + "</p>" : "") +
+            (q.needs && q.needs.length ? "<ul class='facts'>" + q.needs.map((item) => "<li>" + escapeHtml(item) + "</li>").join("") + "</ul>" : "") +
+            "<textarea aria-label='" + escapeHtml(q.title) + "'>" + escapeHtml(current.text) + "</textarea>" +
+            "<div class='bar'>" +
+              "<label><span class='label'>Status</span> <select>" +
+                "<option value='needs'" + (current.status === "needs" ? " selected" : "") + ">Needs a fact</option>" +
+                "<option value='draft'" + (current.status === "draft" ? " selected" : "") + ">Draft</option>" +
+                "<option value='ready'" + (current.status === "ready" ? " selected" : "") + ">Ready to upload</option>" +
+              "</select></label>" +
+              (q.pages ? "<span class='words" + (over ? " over" : "") + "'>" + count + " words · guide " + cap + " for " + q.pages + " page" + (q.pages > 1 ? "s" : "") + "</span>" : "") +
+              (shared ? "<label class='button secondary'>Attach<input type='file' hidden /></label>" : "") +
+            "</div>" +
+            (files ? "<ul class='files'>" + files + "</ul>" : "") +
+          "</article>";
+        }).join("");
+      }
+
+      function labelStatus(status) {
+        if (status === "ready") return "Ready";
+        if (status === "draft") return "Draft";
+        return "Needs a fact";
+      }
+
+      function escapeHtml(value) {
+        return String(value).replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+      }
+
+      function pack() {
+        const lines = [
+          "# National Gallery Event Services questionnaire",
+          "",
+          "Working draft for borabora studios. Not submitted. Deadline Friday 4 December 2026, 12:00 UK.",
+          "",
+          seed.lotDecision,
+          "",
+        ];
+        for (const q of seed.questions) {
+          const current = answer(q);
+          lines.push("## " + q.id.toUpperCase() + " " + q.title, "", q.method + (q.limit ? " — " + q.limit : ""), "", current.text || "[No answer yet]", "");
+        }
+        if (state.receipt) lines.push("## Receipt", "", state.receipt, "");
+        return lines.join("\n");
+      }
+
+      $("list").addEventListener("input", (event) => {
+        const card = event.target.closest(".card");
+        if (!card) return;
+        const q = seed.questions.find((item) => item.id === card.dataset.id);
+        const current = answer(q);
+        if (event.target.tagName === "TEXTAREA") current.text = event.target.value;
+        state.answers[q.id] = current;
+        saveLocal();
+        clearTimeout(card._save);
+        card._save = setTimeout(saveShared, 400);
+        const count = card.querySelector(".words");
+        if (count && q.pages) {
+          const n = words(current.text);
+          const cap = q.pages * pageWords;
+          count.textContent = n + " words · guide " + cap + " for " + q.pages + " page" + (q.pages > 1 ? "s" : "");
+          count.classList.toggle("over", n > cap);
+        }
+      });
+
+      $("list").addEventListener("change", async (event) => {
+        const card = event.target.closest(".card");
+        if (!card) return;
+        const q = seed.questions.find((item) => item.id === card.dataset.id);
+        const current = answer(q);
+        if (event.target.tagName === "SELECT") {
+          current.status = event.target.value;
+          state.answers[q.id] = current;
+          card.querySelector("header span").className = "status-" + current.status;
+          card.querySelector("header span").textContent = labelStatus(current.status);
+          saveLocal();
+          saveShared();
+        }
+        if (event.target.type === "file" && event.target.files[0]) {
+          const file = event.target.files[0];
+          const data = await file.arrayBuffer();
+          const bytes = new Uint8Array(data);
+          let binary = "";
+          for (let i = 0; i < bytes.length; i += 1) binary += String.fromCharCode(bytes[i]);
+          const res = await fetch("./api/ng/file", {
+            method: "POST",
+            headers: { "content-type": "application/json" },
+            body: JSON.stringify({ question: q.id, name: file.name, type: file.type, data: btoa(binary) }),
+          });
+          if (res.ok) {
+            const saved = await res.json();
+            state.files[q.id] = state.files[q.id] || [];
+            state.files[q.id].push(saved);
+            renderList();
+          }
+        }
+      });
+
+      $("receipt").addEventListener("input", () => { saveLocal(); saveShared(); });
+      $("download").addEventListener("click", () => {
+        const blob = new Blob([pack()], { type: "text/markdown" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = "national-gallery-psq-draft.md";
+        link.click();
+        URL.revokeObjectURL(url);
+      });
+
+      $("unlock").addEventListener("click", async () => {
+        const res = await fetch("./api/login", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ password: $("password").value }),
+        });
+        if (res.ok) location.reload();
+        else $("unlock").textContent = "Wrong password";
+      });
+
+      async function start() {
+        seed = await (await fetch("./ng-seed.json")).json();
+        loadLocal();
+        try {
+          const res = await fetch("./api/ng");
+          if (res.status === 401) {
+            locked = true;
+            $("gate").classList.remove("hidden");
+            $("hosting").textContent = "This copy is the shared room. It is locked.";
+          } else if (res.ok) {
+            const remote = await res.json();
+            shared = true;
+            if (remote.state && remote.state.answers && Object.keys(remote.state.answers).length) state = remote.state;
+            else saveShared();
+            $("hosting").textContent = remote.shared
+              ? "Answers and attachments are stored for the studio on this server. They are not in the public GitHub repository."
+              : "This server has no password yet. Set TENDER_PASSWORD before anyone else can open the address.";
+          } else {
+            $("hosting").textContent = "This copy keeps answers in this browser only. GitHub Pages cannot hold a shared draft or an insurance certificate. Railway runs the same page with a private store: set TENDER_PASSWORD and mount a volume at data/.";
+          }
+        } catch {
+          $("hosting").textContent = "This copy keeps answers in this browser only. GitHub Pages cannot hold a shared draft or an insurance certificate. Railway runs the same page with a private store: set TENDER_PASSWORD and mount a volume at data/.";
+        }
+        renderShell();
+        renderList();
+        renderProgress();
+        countdown();
+        setInterval(countdown, 60000);
+      }
+
+      start();
+    </script>
+  </body>
+</html>
