@@ -72,8 +72,19 @@ function readBody(req) {
   });
 }
 
+function signedCookie(req) {
+  const secure = req.headers["x-forwarded-proto"] === "https" ? "; Secure" : "";
+  return `tender=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=2592000${secure}`;
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || "/", "http://localhost");
+
+  if (url.pathname === "/login" && !password) {
+    res.writeHead(302, { location: "/" });
+    res.end();
+    return;
+  }
 
   if (url.pathname === "/api/login" && req.method === "POST") {
     const body = JSON.parse((await readBody(req)).toString("utf8") || "{}");
@@ -81,24 +92,26 @@ const server = http.createServer(async (req, res) => {
       send(res, 401, { ok: false });
       return;
     }
-    send(res, 200, { ok: true }, { "set-cookie": `tender=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=2592000` });
+    send(res, 200, { ok: true }, { "set-cookie": signedCookie(req) });
+    return;
+  }
+
+  if (password && !authed(req) && url.pathname !== "/login") {
+    if (url.pathname.startsWith("/api/")) {
+      send(res, 401, { ok: false });
+      return;
+    }
+    res.writeHead(302, { location: "/login" });
+    res.end();
     return;
   }
 
   if (url.pathname === "/api/ng" && req.method === "GET") {
-    if (!authed(req)) {
-      send(res, 401, { ok: false });
-      return;
-    }
     send(res, 200, { shared: Boolean(password), state: readStore() });
     return;
   }
 
   if (url.pathname === "/api/ng" && req.method === "PUT") {
-    if (!authed(req)) {
-      send(res, 401, { ok: false });
-      return;
-    }
     const incoming = JSON.parse((await readBody(req)).toString("utf8") || "{}");
     const next = {
       answers: incoming.answers && typeof incoming.answers === "object" ? incoming.answers : {},
@@ -111,10 +124,6 @@ const server = http.createServer(async (req, res) => {
   }
 
   if (url.pathname === "/api/ng/file" && req.method === "POST") {
-    if (!authed(req)) {
-      send(res, 401, { ok: false });
-      return;
-    }
     const incoming = JSON.parse((await readBody(req)).toString("utf8") || "{}");
     const name = path.basename(String(incoming.name || "file"));
     const question = String(incoming.question || "").replace(/[^a-z0-9-]/gi, "");
@@ -140,10 +149,6 @@ const server = http.createServer(async (req, res) => {
   }
 
   if (url.pathname.startsWith("/api/ng/file/") && req.method === "GET") {
-    if (!authed(req)) {
-      send(res, 401, { ok: false });
-      return;
-    }
     const id = path.basename(url.pathname).replace(/[^a-f0-9]/gi, "");
     const metaPath = path.join(uploadDir, `${id}.json`);
     const filePath = path.join(uploadDir, id);
@@ -161,7 +166,7 @@ const server = http.createServer(async (req, res) => {
     return;
   }
 
-  const requested = url.pathname === "/" ? "/index.html" : decodeURIComponent(url.pathname);
+  const requested = url.pathname === "/" ? "/index.html" : url.pathname === "/login" ? "/login.html" : decodeURIComponent(url.pathname);
   const segments = requested.split("/");
   if (requested.includes("\0") || requested.includes("..") || segments.some((part) => part.startsWith("."))) {
     send(res, 404, "Not found", { "content-type": "text/plain; charset=utf-8" });

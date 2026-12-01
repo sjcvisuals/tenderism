@@ -335,20 +335,20 @@
           if (res.status === 401) {
             locked = true;
             $("gate").classList.remove("hidden");
-            $("hosting").textContent = "This copy is the shared room. It is locked.";
+            $("hosting").textContent = "The server asked for the password again.";
           } else if (res.ok) {
             const remote = await res.json();
             shared = true;
             if (remote.state && remote.state.answers && Object.keys(remote.state.answers).length) state = remote.state;
             else saveShared();
             $("hosting").textContent = remote.shared
-              ? "Answers and attachments are stored for the studio on this server. They are not in the public GitHub repository."
-              : "This server has no password yet. Set TENDER_PASSWORD before anyone else can open the address.";
+              ? "This server holds the desk, the draft and the attachments. The password is checked before any page is sent. Answers are not in the GitHub repository."
+              : "This server has no password yet. Set TENDER_PASSWORD on Railway before the address is shared.";
           } else {
-            $("hosting").textContent = "This copy keeps answers in this browser only. GitHub Pages cannot hold a shared draft or an insurance certificate. Railway runs the same page with a private store: set TENDER_PASSWORD and mount a volume at data/.";
+            $("hosting").textContent = "This copy keeps answers in this browser. GitHub Pages cannot check a password: the files are already public in the repository. Railway hosts the whole site and checks the password before it sends a page.";
           }
         } catch {
-          $("hosting").textContent = "This copy keeps answers in this browser only. GitHub Pages cannot hold a shared draft or an insurance certificate. Railway runs the same page with a private store: set TENDER_PASSWORD and mount a volume at data/.";
+          $("hosting").textContent = "This copy keeps answers in this browser. GitHub Pages cannot check a password: the files are already public in the repository. Railway hosts the whole site and checks the password before it sends a page.";
         }
         renderShell();
         renderList();
