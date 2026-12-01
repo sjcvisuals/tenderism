@@ -22,6 +22,6 @@ node scripts/refresh.mjs
 
 ## National Gallery questionnaire
 
-`bfi.html` is the working return for the BFI Player motion design system, due Monday 7 December 2026 at noon UK. The price is not entered there. `ng.html` is the record of the National Gallery framework, passed on 1 December 2026. `passed.json` lists the notices the studio has passed on, and the desk shows them in a Passed section. The page does not submit anything to Delta.
+`bfi.html` is the BFI Player return: what the tender is, the documents to attach, and the questionnaire answers ready to copy. It is due Monday 7 December 2026 at noon UK. The price is not entered there. Ticks and files stay in the browser. `ng.html` is the record of the National Gallery framework, passed on 1 December 2026. `passed.json` lists the notices the studio has passed on, and the desk shows them in a Passed section. The page does not submit anything to Delta.
 
 Finished answers stay in `data/` on the server. They are not committed.

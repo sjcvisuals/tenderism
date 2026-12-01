@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>BFI Player return · Tenderism</title>
-    <meta name="description" content="Working return for the BFI Player motion design system. Nothing here is sent to the BFI." />
+    <meta name="description" content="What the BFI Player tender is, and what is left before it can be submitted." />
     <style>
       :root {
         color-scheme: dark;
@@ -17,209 +17,250 @@
       * { box-sizing: border-box; }
       body { margin: 0; background: var(--bg); color: var(--fg); }
       a { color: var(--accent); }
-      button, textarea, select { font: inherit; color: inherit; }
+      button, textarea, input { font: inherit; color: inherit; }
       button { cursor: pointer; }
       :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-      .app-bar {
-        position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 12px;
-        min-height: 56px; padding: 8px 16px; border-bottom: 1px solid var(--line);
-        background: rgb(11 11 11 / 0.92);
+      header {
+        display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 16px;
+        border-bottom: 1px solid var(--line);
       }
       .word { font-weight: 700; letter-spacing: -0.04em; text-decoration: none; color: inherit; font-size: 16px; }
       .slash { opacity: 0.3; }
       .app { color: var(--muted); text-decoration: none; }
-      .actions { margin-left: auto; display: flex; gap: 8px; align-items: center; }
-      .button { font-weight: 700; border: 0; border-radius: 999px; padding: 6px 14px; background: #fff; color: #000; }
-      .button.secondary { background: none; color: var(--fg); border: 1px solid rgb(255 255 255 / 0.3); }
-      main { width: min(920px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 80px; }
+      .clock { margin-left: auto; color: var(--muted); }
+      main { width: min(760px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 72px; }
       h1 { margin: 0; font-size: 28px; letter-spacing: -0.025em; line-height: 1.05; }
-      h2 { margin: 28px 0 8px; font-size: 18px; }
-      .lede, .note { color: var(--muted); }
-      .lede { max-width: 68ch; }
-      .warn, .card, .uploads, .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
-      .board { display: grid; gap: 12px; margin-top: 16px; }
-      @media (min-width: 860px) { .board { grid-template-columns: 1fr 1fr; } .wide { grid-column: 1 / -1; } }
-      .panel h2 { margin: 4px 0 8px; }
-      .panel ol, .panel ul { margin: 8px 0 0; padding-left: 18px; }
-      .left a { display: block; padding: 8px 0; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
-      .left a:hover { color: var(--accent); }
-      .card { scroll-margin-top: 72px; }
-      .warn { margin-top: 18px; border-color: rgb(240 152 128 / 0.45); }
-      .warn strong { color: var(--error); }
-      .label { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
-      .uploads { margin-top: 12px; }
-      .uploads li { margin: 8px 0; }
-      .card { margin-top: 10px; }
-      .card h3 { margin: 0; font-size: 15px; }
-      .card header { display: flex; justify-content: space-between; gap: 12px; }
-      textarea { width: 100%; min-height: 120px; margin-top: 8px; padding: 8px 10px; background: var(--field); border: 1px solid var(--line); border-radius: var(--radius); }
-      .bar { display: flex; gap: 12px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
-      select { padding: 6px 10px; background: var(--field); border: 1px solid var(--line); border-radius: var(--radius); }
-      .facts { color: var(--muted); padding-left: 18px; }
+      .lede { max-width: 62ch; color: var(--muted); }
+      h2 { margin: 28px 0 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+      .row { border-top: 1px solid var(--line); }
+      .line { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; align-items: start; padding: 12px 0; }
+      .title { width: 100%; text-align: left; background: none; border: 0; color: inherit; padding: 0; }
+      .line.done .name { color: var(--muted); text-decoration: line-through; }
+      .name { font-weight: 700; }
+      .group { margin: 18px 0 0; color: var(--muted); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+      .gap { display: block; color: var(--muted); font-weight: 400; }
+      .box { width: 16px; height: 16px; margin-top: 2px; accent-color: var(--ok); }
+      .body { display: none; padding: 0 0 14px 32px; }
+      .row.open .body { display: block; }
+      textarea, input[type="text"] {
+        width: 100%; padding: 8px 10px; background: var(--field); border: 1px solid var(--line); border-radius: var(--radius);
+      }
+      textarea { min-height: 88px; }
+      .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+      .button, .file {
+        border-radius: 999px; padding: 6px 12px; background: none; color: var(--fg); border: 1px solid rgb(255 255 255 / 0.3);
+      }
+      .file { display: inline-block; }
+      .file input { display: none; }
+      .held { color: var(--ok); }
       .over { color: var(--error); }
-      .status-ready { color: var(--ok); }
-      .status-draft { color: var(--accent); }
-      .status-needs { color: var(--error); }
-      footer { margin-top: 28px; color: var(--muted); max-width: 70ch; }
+      footer { margin-top: 28px; color: var(--muted); max-width: 62ch; }
     </style>
   </head>
   <body>
-    <header class="app-bar">
+    <header>
       <a class="word" href="https://www.borastudios.com">bora</a>
       <span class="slash">/</span>
       <a class="app" href="./">tenderism</a>
       <span class="slash">/</span>
       <span>BFI</span>
-      <div class="actions">
-        <span id="clock">Return</span>
-        <button class="button secondary" id="download" type="button">Download the draft</button>
-      </div>
+      <span class="clock" id="clock">Return</span>
     </header>
     <main>
-      <h1>BFI Player, the return.</h1>
+      <h1>BFI Player.</h1>
       <p class="lede" id="lede"></p>
-      <p><a id="portal" href="https://in-tendhost.co.uk/bfi/aspx/Home">Open the return on In-tend</a></p>
-      <div class="board">
-        <section class="panel">
-          <span class="label">Where the draft is</span>
-          <h2>This page.</h2>
-          <p>The starting text is saved with the site, at this address. Anything you type is kept in this browser only. It is not on In-tend, and it does not appear on another computer until you download the draft and take that file with you.</p>
-        </section>
-        <section class="panel">
-          <span class="label">The tender</span>
-          <h2>A motion system, not a rebrand.</h2>
-          <p>BFI Player already has an identity. The job is how that identity moves, plus templates a small team can reuse. Sound supports the picture. Quality is 80% of the mark and price is 20%. Their range is £30,000 to £35,000 excluding VAT.</p>
-          <p class="note">Work would run 8 February to 31 March 2027. Interviews, if called, are 25 to 27 January 2027.</p>
-        </section>
-        <section class="panel wide">
-          <span class="label">Delivery setup</span>
-          <h2>Three phases, files they can open, no fee entered.</h2>
-          <ol>
-            <li>8 to 19 February 2027. Read their guidelines and current films. Agree the principles and the component list before the build starts.</li>
-            <li>22 February to 19 March 2027. Idents, the graphic system and the end cards. A cut once a week. Changes stay inside the list agreed in February.</li>
-            <li>22 to 31 March 2027. After Effects and Premiere templates, the guide, and a handover on the BFI’s own machines.</li>
-          </ol>
-          <p class="note">16:9 and 9:16 are designed first. The lead, the second person, and the fee are not named yet.</p>
-        </section>
-        <section class="panel wide">
-          <span class="label">Still to sort</span>
-          <h2 id="left-count">Reading the draft</h2>
-          <div class="left" id="left"></div>
-        </section>
-      </div>
-      <div class="warn" id="gate"></div>
-      <div class="warn" id="contract"></div>
-      <h2>What has to be on the return</h2>
-      <ol class="uploads" id="uploads"></ol>
-      <p class="note" id="progress"></p>
-      <div id="list"></div>
+      <p><a id="portal" href="https://in-tendhost.co.uk/bfi/aspx/Home">The return on In-tend</a></p>
+      <h2 id="open-label">Still to do</h2>
+      <div id="open"></div>
+      <h2 id="done-label">Ready</h2>
+      <div id="done"></div>
       <footer>
-        <p>The price stays off this page. Appendix E is filled in the spreadsheet, in Excel, and the total has to match the words on Appendix A. The BFI’s range is £30,000 to £35,000 excluding VAT. That is their number, not a fee the studio has agreed.</p>
-        <p>This page is public. The invitation says tender prices, and the tender itself, are not to be shared. Do not type the fee, the day rates or a client’s private details into a draft that stays on the open site. Nothing here is sent to In-tend. A person uploads it and submits the return.</p>
+        <p>Tick a line when it is finished. Attach the file here so the set stays in one place. Questionnaire answers can be copied straight into In-tend. This page does not submit the return.</p>
+        <p>Typed answers and attached files stay in this browser. The price stays off this page. Their range is £30,000 to £35,000 excluding VAT.</p>
       </footer>
     </main>
     <script>
       const storeKey = "tenderism-bfi";
       let seed = null;
-      let state = { answers: {} };
+      let state = { answers: {}, done: {} };
+      let files = {};
       const $ = (id) => document.getElementById(id);
 
       function load() {
         try {
           const saved = JSON.parse(localStorage.getItem(storeKey) || "null");
-          if (saved && saved.answers) state = saved;
-        } catch { /* keep the seed */ }
+          if (saved && saved.answers) state = { answers: saved.answers, done: saved.done || {} };
+        } catch { /* use the seed */ }
       }
-      function save() { localStorage.setItem(storeKey, JSON.stringify(state)); renderProgress(); }
-      function answer(q) {
-        return state.answers[q.id] || { text: q.draft || "", status: q.draft ? "draft" : "needs" };
+      function save() {
+        localStorage.setItem(storeKey, JSON.stringify(state));
       }
-      function label(status) {
-        if (status === "ready") return "Ready";
-        if (status === "draft") return "Draft";
-        return "Needs a fact";
+      function db() {
+        return new Promise((resolve, reject) => {
+          const request = indexedDB.open("tenderism-bfi", 1);
+          request.onupgradeneeded = () => request.result.createObjectStore("files");
+          request.onsuccess = () => resolve(request.result);
+          request.onerror = () => reject(request.error);
+        });
+      }
+      async function readFiles() {
+        const database = await db();
+        return new Promise((resolve) => {
+          const found = {};
+          const request = database.transaction("files").objectStore("files").openCursor();
+          request.onsuccess = () => {
+            const cursor = request.result;
+            if (!cursor) { resolve(found); return; }
+            found[cursor.key] = cursor.value;
+            cursor.continue();
+          };
+          request.onerror = () => resolve(found);
+        });
+      }
+      function answer(item) {
+        return state.answers[item.id] || { text: item.draft || "" };
+      }
+      function isDone(item) {
+        return Boolean(state.done[item.id]);
       }
       function escapeHtml(value) {
-        return String(value).replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+        return String(value ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+      }
+      function items() {
+        const questions = seed.questions.filter((item) => item.part === "Online questionnaire").map((item) => ({ ...item, kind: "question" }));
+        const writing = seed.questions.filter((item) => item.part !== "Online questionnaire").map((item) => ({ ...item, kind: "answer" }));
+        const docs = seed.uploads.filter((item) => !["online", "response"].includes(item.id)).map((item) => ({ ...item, kind: "file", ask: item.detail }));
+        return [...questions, ...writing, ...docs];
+      }
+      function gap(item) {
+        if (item.kind === "file") return files[item.id] ? files[item.id].name : item.detail;
+        if (item.needs && item.needs.length && !isDone(item)) return item.needs.join(". ");
+        return item.ask;
+      }
+      function row(item) {
+        const current = answer(item);
+        const done = isDone(item);
+        const count = item.limit ? `<p class="${current.text.length > 256 ? "over" : "gap"}" data-count="${item.id}">${current.text.length} / 256 characters</p>` : "";
+        const field = item.kind === "file"
+          ? `<div class="actions"><label class="file">Attach<input type="file" data-file="${item.id}" /></label>${files[item.id] ? `<span class="held">${escapeHtml(files[item.id].name)}</span><button class="button" type="button" data-get="${item.id}">Download</button><button class="button" type="button" data-clear="${item.id}">Remove</button>` : ""}</div>`
+          : `<textarea data-text="${item.id}" aria-label="${escapeHtml(item.title)}">${escapeHtml(current.text)}</textarea>${count}<div class="actions"><button class="button" type="button" data-copy="${item.id}">Copy answer</button></div>`;
+        return `<article class="row" data-id="${item.id}">
+          <div class="line ${done ? "done" : ""}">
+            <input class="box" type="checkbox" data-done="${item.id}" ${done ? "checked" : ""} aria-label="Done: ${escapeHtml(item.title)}" />
+            <button class="title" type="button"><span class="name">${escapeHtml(item.title)}</span><span class="gap">${escapeHtml(gap(item))}</span></button>
+          </div>
+          <div class="body">${item.note ? `<p class="gap">${escapeHtml(item.note)}</p>` : ""}${field}</div>
+        </article>`;
+      }
+      function pile(list) {
+        if (!list.length) return "";
+        return [
+          ["Documents", list.filter((item) => item.kind === "file")],
+          ["Questionnaire", list.filter((item) => item.kind === "question")],
+          ["Written response", list.filter((item) => item.kind === "answer")],
+        ].filter((entry) => entry[1].length).map(([name, rows]) => `<p class="group">${name}</p>${rows.map(row).join("")}`).join("");
+      }
+      function render() {
+        const list = items();
+        const open = list.filter((item) => !isDone(item));
+        const done = list.filter((item) => isDone(item));
+        $("open-label").textContent = open.length ? `Still to do · ${open.length}` : "Still to do";
+        $("done-label").textContent = done.length ? `Ready · ${done.length}` : "Ready";
+        $("open").innerHTML = pile(open) || `<p class="gap">Nothing left on this list.</p>`;
+        $("done").innerHTML = pile(done) || `<p class="gap">Nothing ticked yet.</p>`;
+        $("lede").textContent = "Motion design system and brand toolkit for the existing BFI Player brand. Reference " + seed.ref + ". Upload by Monday 7 December 2026 at noon UK. Quality is 80% of the mark and price is 20%. Without two streaming or broadcast projects from the last five years, the BFI can set the bid aside.";
+        $("portal").href = seed.portal;
       }
       function countdown() {
         const diff = new Date(seed.deadline).getTime() - Date.now();
-        if (diff <= 0) { $("clock").textContent = "The deadline has passed"; return; }
+        if (diff <= 0) { $("clock").textContent = "Deadline passed"; return; }
         const hours = Math.floor(diff / 36e5);
-        const days = Math.floor(hours / 24);
-        $("clock").textContent = days + " days " + (hours % 24) + " hours left";
+        $("clock").textContent = Math.floor(hours / 24) + " days " + (hours % 24) + " hours";
       }
-      function renderProgress() {
-        const ready = seed.questions.filter((q) => answer(q).status === "ready").length;
-        const open = seed.questions.filter((q) => answer(q).status !== "ready");
-        $("progress").textContent = ready + " of " + seed.questions.length + " answers marked ready. A draft is not ready to paste into In-tend.";
-        $("left-count").textContent = open.length ? open.length + " still open" : "Nothing left on this page";
-        $("left").innerHTML = open.length ? open.map((q) => {
-          const gap = q.needs && q.needs.length ? q.needs.join(". ") : "Mark it ready once the text can be pasted into In-tend.";
-          return "<a href='#item-" + q.id + "'><strong>" + escapeHtml(q.title) + "</strong> · " + label(answer(q).status) + "<br><span class='note'>" + escapeHtml(gap) + "</span></a>";
-        }).join("") : "<p>Every answer is marked ready.</p>";
-      }
-      function render() {
-        $("lede").textContent = "BFI reference " + seed.ref + ". Upload by Monday 7 December 2026 at noon UK. Quality is 80% of the mark and price is 20%. The portal will not accept the return until the online questionnaire is finished and the Central Digital Platform file or share code is attached. This page does not submit it.";
-        $("portal").href = seed.portal;
-        $("gate").innerHTML = "<span class='label'>The bid can be set aside on this</span><p><strong>Two streaming or broadcast projects.</strong> " + escapeHtml(seed.gate) + "</p>";
-        $("contract").innerHTML = "<span class='label'>Before accepting the terms</span><p>" + escapeHtml(seed.contract) + "</p>";
-        $("uploads").innerHTML = seed.uploads.map((item) => "<li><strong>" + escapeHtml(item.title) + ".</strong> " + escapeHtml(item.detail) + "</li>").join("");
-        let part = "";
-        $("list").innerHTML = seed.questions.map((q) => {
-          const current = answer(q);
-          const heading = q.part !== part ? "<h2>" + escapeHtml(q.part) + "</h2>" : "";
-          part = q.part;
-          const count = q.limit ? "<span class='" + (current.text.length > 256 ? "over" : "") + "'>" + current.text.length + " / 256 characters</span>" : "";
-          return heading + "<article class='card' id='item-" + q.id + "' data-id='" + q.id + "'><header><h3>" + escapeHtml(q.title) + "</h3><span class='status-" + current.status + "'>" + label(current.status) + "</span></header><p class='note'>" + escapeHtml(q.method) + "</p><p>" + escapeHtml(q.ask) + "</p>" + (q.note ? "<p class='note'>" + escapeHtml(q.note) + "</p>" : "") + (q.needs && q.needs.length ? "<ul class='facts'>" + q.needs.map((item) => "<li>" + escapeHtml(item) + "</li>").join("") + "</ul>" : "") + "<textarea aria-label='" + escapeHtml(q.title) + "'>" + escapeHtml(current.text) + "</textarea><div class='bar'><label><span class='label'>Status</span> <select><option value='needs'" + (current.status === "needs" ? " selected" : "") + ">Needs a fact</option><option value='draft'" + (current.status === "draft" ? " selected" : "") + ">Draft</option><option value='ready'" + (current.status === "ready" ? " selected" : "") + ">Ready to paste</option></select></label>" + count + "</div></article>";
-        }).join("");
-        renderProgress();
-      }
-      function pack() {
-        const lines = ["# BFI Player motion design system", "", "Draft for borabora studios. Not submitted. Deadline Monday 7 December 2026, 12:00 UK. Reference " + seed.ref + ".", "", seed.gate, ""];
-        for (const q of seed.questions) lines.push("## " + q.title, "", answer(q).text || "[No answer yet]", "");
-        return lines.join("\n");
-      }
-      $("list").addEventListener("input", (event) => {
-        const card = event.target.closest(".card");
-        if (!card || event.target.tagName !== "TEXTAREA") return;
-        const q = seed.questions.find((item) => item.id === card.dataset.id);
-        const current = answer(q);
-        current.text = event.target.value;
-        state.answers[q.id] = current;
+      document.body.addEventListener("click", async (event) => {
+        const doneBox = event.target.closest("[data-done]");
+        if (doneBox) {
+          state.done[doneBox.dataset.done] = doneBox.checked;
+          save();
+          render();
+          return;
+        }
+        const copy = event.target.closest("[data-copy]");
+        if (copy) {
+          const item = items().find((entry) => entry.id === copy.dataset.copy);
+          await navigator.clipboard.writeText(answer(item).text);
+          copy.textContent = "Copied";
+          return;
+        }
+        const clear = event.target.closest("[data-clear]");
+        if (clear) {
+          const database = await db();
+          await new Promise((resolve, reject) => {
+            const tx = database.transaction("files", "readwrite");
+            tx.objectStore("files").delete(clear.dataset.clear);
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => reject(tx.error);
+          });
+          delete files[clear.dataset.clear];
+          state.done[clear.dataset.clear] = false;
+          save();
+          render();
+          return;
+        }
+        const get = event.target.closest("[data-get]");
+        if (get) {
+          const file = files[get.dataset.get];
+          const url = URL.createObjectURL(file.blob);
+          const link = document.createElement("a");
+          link.href = url;
+          link.download = file.name;
+          link.click();
+          URL.revokeObjectURL(url);
+          return;
+        }
+        const line = event.target.closest(".title");
+        if (!line) return;
+        line.closest(".row").classList.toggle("open");
+      });
+      document.body.addEventListener("input", (event) => {
+        const field = event.target.closest("[data-text]");
+        if (!field) return;
+        const item = items().find((entry) => entry.id === field.dataset.text);
+        const current = answer(item);
+        current.text = field.value;
+        state.answers[item.id] = current;
         save();
-        const count = card.querySelector(".bar span:last-child");
-        if (q.limit && count) {
+        const count = field.parentElement.querySelector("[data-count]");
+        if (item.limit && count) {
           count.textContent = current.text.length + " / 256 characters";
-          count.className = current.text.length > 256 ? "over" : "";
+          count.className = current.text.length > 256 ? "over" : "gap";
         }
       });
-      $("list").addEventListener("change", (event) => {
-        const card = event.target.closest(".card");
-        if (!card || event.target.tagName !== "SELECT") return;
-        const q = seed.questions.find((item) => item.id === card.dataset.id);
-        const current = answer(q);
-        current.status = event.target.value;
-        state.answers[q.id] = current;
-        card.querySelector("header span").className = "status-" + current.status;
-        card.querySelector("header span").textContent = label(current.status);
+      document.body.addEventListener("change", async (event) => {
+        const input = event.target.closest("[data-file]");
+        if (!input || !input.files[0]) return;
+        const file = input.files[0];
+        const record = { name: file.name, type: file.type, blob: file };
+        const database = await db();
+        await new Promise((resolve, reject) => {
+          const tx = database.transaction("files", "readwrite");
+          tx.objectStore("files").put(record, input.dataset.file);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+        files[input.dataset.file] = record;
+        state.done[input.dataset.file] = true;
         save();
+        render();
       });
-      $("download").addEventListener("click", () => {
-        const blob = new Blob([pack()], { type: "text/markdown" });
-        const url = URL.createObjectURL(blob);
-        const link = document.createElement("a");
-        link.href = url;
-        link.download = "bfi-player-return-draft.md";
-        link.click();
-        URL.revokeObjectURL(url);
-      });
-      fetch("./bfi-seed.json").then((response) => response.json()).then((payload) => {
+
+      fetch("./bfi-seed.json").then((response) => response.json()).then(async (payload) => {
         seed = payload;
         load();
         render();
         countdown();
         setInterval(countdown, 60000);
+        readFiles().then((found) => { files = found; render(); }).catch(() => {});
       });
     </script>
   </body>
