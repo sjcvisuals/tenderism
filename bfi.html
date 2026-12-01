@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BFI Player return · Tenderism</title>
+    <meta name="description" content="Working return for the BFI Player motion design system. Nothing here is sent to the BFI." />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b0b0b; --panel: #151515; --fg: #fff;
+        --muted: rgb(255 255 255 / 0.62); --line: rgb(255 255 255 / 0.12);
+        --field: rgb(255 255 255 / 0.04); --accent: #4da3ff; --error: #f09880; --ok: #b7d4a8;
+        --radius: 6px;
+        font: 13px/1.45 "Helvetica Neue", Helvetica, "Segoe UI", system-ui, Arial, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--fg); }
+      a { color: var(--accent); }
+      button, textarea, select { font: inherit; color: inherit; }
+      button { cursor: pointer; }
+      :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .app-bar {
+        position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 12px;
+        min-height: 56px; padding: 8px 16px; border-bottom: 1px solid var(--line);
+        background: rgb(11 11 11 / 0.92);
+      }
+      .word { font-weight: 700; letter-spacing: -0.04em; text-decoration: none; color: inherit; font-size: 16px; }
+      .slash { opacity: 0.3; }
+      .app { color: var(--muted); text-decoration: none; }
+      .actions { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+      .button { font-weight: 700; border: 0; border-radius: 999px; padding: 6px 14px; background: #fff; color: #000; }
+      .button.secondary { background: none; color: var(--fg); border: 1px solid rgb(255 255 255 / 0.3); }
+      main { width: min(920px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 80px; }
+      h1 { margin: 0; font-size: 28px; letter-spacing: -0.025em; line-height: 1.05; }
+      h2 { margin: 28px 0 8px; font-size: 18px; }
+      .lede, .note { color: var(--muted); }
+      .lede { max-width: 68ch; }
+      .warn, .card, .uploads { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+      .warn { margin-top: 18px; border-color: rgb(240 152 128 / 0.45); }
+      .warn strong { color: var(--error); }
+      .label { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+      .uploads { margin-top: 12px; }
+      .uploads li { margin: 8px 0; }
+      .card { margin-top: 10px; }
+      .card h3 { margin: 0; font-size: 15px; }
+      .card header { display: flex; justify-content: space-between; gap: 12px; }
+      textarea { width: 100%; min-height: 120px; margin-top: 8px; padding: 8px 10px; background: var(--field); border: 1px solid var(--line); border-radius: var(--radius); }
+      .bar { display: flex; gap: 12px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
+      select { padding: 6px 10px; background: var(--field); border: 1px solid var(--line); border-radius: var(--radius); }
+      .facts { color: var(--muted); padding-left: 18px; }
+      .over { color: var(--error); }
+      .status-ready { color: var(--ok); }
+      .status-draft { color: var(--accent); }
+      .status-needs { color: var(--error); }
+      footer { margin-top: 28px; color: var(--muted); max-width: 70ch; }
+    </style>
+  </head>
+  <body>
+    <header class="app-bar">
+      <a class="word" href="https://www.borastudios.com">bora</a>
+      <span class="slash">/</span>
+      <a class="app" href="./">tenderism</a>
+      <span class="slash">/</span>
+      <span>BFI</span>
+      <div class="actions">
+        <span id="clock">Return</span>
+        <button class="button secondary" id="download" type="button">Download the draft</button>
+      </div>
+    </header>
+    <main>
+      <h1>BFI Player, the return.</h1>
+      <p class="lede" id="lede"></p>
+      <p><a id="portal" href="https://in-tendhost.co.uk/bfi/aspx/Home">Open the return on In-tend</a></p>
+      <div class="warn" id="gate"></div>
+      <div class="warn" id="contract"></div>
+      <h2>What has to be on the return</h2>
+      <ol class="uploads" id="uploads"></ol>
+      <p class="note" id="progress"></p>
+      <div id="list"></div>
+      <footer>
+        <p>The price stays off this page. Appendix E is filled in the spreadsheet, in Excel, and the total has to match the words on Appendix A. The BFI’s range is £30,000 to £35,000 excluding VAT. That is their number, not a fee the studio has agreed.</p>
+        <p>This page is public. The invitation says tender prices, and the tender itself, are not to be shared. Do not type the fee, the day rates or a client’s private details into a draft that stays on the open site. Nothing here is sent to In-tend. A person uploads it and submits the return.</p>
+      </footer>
+    </main>
+    <script>
+      const storeKey = "tenderism-bfi";
+      let seed = null;
+      let state = { answers: {} };
+      const $ = (id) => document.getElementById(id);
+
+      function load() {
+        try {
+          const saved = JSON.parse(localStorage.getItem(storeKey) || "null");
+          if (saved && saved.answers) state = saved;
+        } catch { /* keep the seed */ }
+      }
+      function save() { localStorage.setItem(storeKey, JSON.stringify(state)); renderProgress(); }
+      function answer(q) {
+        return state.answers[q.id] || { text: q.draft || "", status: q.draft ? "draft" : "needs" };
+      }
+      function label(status) {
+        if (status === "ready") return "Ready";
+        if (status === "draft") return "Draft";
+        return "Needs a fact";
+      }
+      function escapeHtml(value) {
+        return String(value).replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+      }
+      function countdown() {
+        const diff = new Date(seed.deadline).getTime() - Date.now();
+        if (diff <= 0) { $("clock").textContent = "The deadline has passed"; return; }
+        const hours = Math.floor(diff / 36e5);
+        const days = Math.floor(hours / 24);
+        $("clock").textContent = days + " days " + (hours % 24) + " hours left";
+      }
+      function renderProgress() {
+        const ready = seed.questions.filter((q) => answer(q).status === "ready").length;
+        $("progress").textContent = ready + " of " + seed.questions.length + " answers marked ready. A draft is not ready to paste into In-tend.";
+      }
+      function render() {
+        $("lede").textContent = "BFI reference " + seed.ref + ". Upload by Monday 7 December 2026 at noon UK. Quality is 80% of the mark and price is 20%. The portal will not accept the return until the online questionnaire is finished and the Central Digital Platform file or share code is attached. This page does not submit it.";
+        $("portal").href = seed.portal;
+        $("gate").innerHTML = "<span class='label'>The bid can be set aside on this</span><p><strong>Two streaming or broadcast projects.</strong> " + escapeHtml(seed.gate) + "</p>";
+        $("contract").innerHTML = "<span class='label'>Before accepting the terms</span><p>" + escapeHtml(seed.contract) + "</p>";
+        $("uploads").innerHTML = seed.uploads.map((item) => "<li><strong>" + escapeHtml(item.title) + ".</strong> " + escapeHtml(item.detail) + "</li>").join("");
+        let part = "";
+        $("list").innerHTML = seed.questions.map((q) => {
+          const current = answer(q);
+          const heading = q.part !== part ? "<h2>" + escapeHtml(q.part) + "</h2>" : "";
+          part = q.part;
+          const count = q.limit ? "<span class='" + (current.text.length > 256 ? "over" : "") + "'>" + current.text.length + " / 256 characters</span>" : "";
+          return heading + "<article class='card' data-id='" + q.id + "'><header><h3>" + escapeHtml(q.title) + "</h3><span class='status-" + current.status + "'>" + label(current.status) + "</span></header><p class='note'>" + escapeHtml(q.method) + "</p><p>" + escapeHtml(q.ask) + "</p>" + (q.note ? "<p class='note'>" + escapeHtml(q.note) + "</p>" : "") + (q.needs && q.needs.length ? "<ul class='facts'>" + q.needs.map((item) => "<li>" + escapeHtml(item) + "</li>").join("") + "</ul>" : "") + "<textarea aria-label='" + escapeHtml(q.title) + "'>" + escapeHtml(current.text) + "</textarea><div class='bar'><label><span class='label'>Status</span> <select><option value='needs'" + (current.status === "needs" ? " selected" : "") + ">Needs a fact</option><option value='draft'" + (current.status === "draft" ? " selected" : "") + ">Draft</option><option value='ready'" + (current.status === "ready" ? " selected" : "") + ">Ready to paste</option></select></label>" + count + "</div></article>";
+        }).join("");
+        renderProgress();
+      }
+      function pack() {
+        const lines = ["# BFI Player motion design system", "", "Draft for borabora studios. Not submitted. Deadline Monday 7 December 2026, 12:00 UK. Reference " + seed.ref + ".", "", seed.gate, ""];
+        for (const q of seed.questions) lines.push("## " + q.title, "", answer(q).text || "[No answer yet]", "");
+        return lines.join("\n");
+      }
+      $("list").addEventListener("input", (event) => {
+        const card = event.target.closest(".card");
+        if (!card || event.target.tagName !== "TEXTAREA") return;
+        const q = seed.questions.find((item) => item.id === card.dataset.id);
+        const current = answer(q);
+        current.text = event.target.value;
+        state.answers[q.id] = current;
+        save();
+        const count = card.querySelector(".bar span:last-child");
+        if (q.limit && count) {
+          count.textContent = current.text.length + " / 256 characters";
+          count.className = current.text.length > 256 ? "over" : "";
+        }
+      });
+      $("list").addEventListener("change", (event) => {
+        const card = event.target.closest(".card");
+        if (!card || event.target.tagName !== "SELECT") return;
+        const q = seed.questions.find((item) => item.id === card.dataset.id);
+        const current = answer(q);
+        current.status = event.target.value;
+        state.answers[q.id] = current;
+        card.querySelector("header span").className = "status-" + current.status;
+        card.querySelector("header span").textContent = label(current.status);
+        save();
+      });
+      $("download").addEventListener("click", () => {
+        const blob = new Blob([pack()], { type: "text/markdown" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = "bfi-player-return-draft.md";
+        link.click();
+        URL.revokeObjectURL(url);
+      });
+      fetch("./bfi-seed.json").then((response) => response.json()).then((payload) => {
+        seed = payload;
+        load();
+        render();
+        countdown();
+        setInterval(countdown, 60000);
+      });
+    </script>
+  </body>
+</html>

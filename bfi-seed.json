@@ -1,0 +1,261 @@
+{
+  "title": "BFI Player Motion Design System and Brand Toolkit",
+  "ref": "2026/487",
+  "deadline": "2026-12-07T12:00:00+00:00",
+  "portal": "https://in-tendhost.co.uk/bfi/aspx/Home",
+  "budget": "The BFI’s range is £30,000 to £35,000 excluding VAT. That is their figure. No price is entered here.",
+  "gate": "The bid fails if the studio cannot name two comparable motion-branding, channel-branding, motion-design-system or audiovisual-toolkit projects in streaming or broadcast, completed in the last five years. Saying no gives the BFI the right to set the tender aside. Outernet London, Snap Inc. in London, Happitat, Nike House of Innovation and Atlantis Dubai are not written in as those two projects.",
+  "contract": "Read Appendix F before question 14. On payment, new intellectual property in the work is assigned to the BFI, including source files, and moral rights are waived. The studio’s existing intellectual property is licensed to the BFI so the deliverables can be used. The BFI can end the contract on one month’s notice. Liability is capped at £500,000, except for death, injury and fraud. BFI material must not be used to train an AI model. Silence on the terms is treated as acceptance. A comment made after the award can lose the offer.",
+  "uploads": [
+    { "id": "response", "title": "Written response", "detail": "Pass or fail confirmation, the six quality answers, business continuity, and two references. Same order as section 5." },
+    { "id": "appendix-a", "title": "Appendix A, Form of Tender", "detail": "Signed. Wording must not be changed. Price in figures and in words, matching Appendix E. Valid for 90 days." },
+    { "id": "appendix-e", "title": "Appendix E, Pricing Schedule", "detail": "Excel only. Day rates, days by phase, expenses, and one total. No price is filled in on this page." },
+    { "id": "appendix-h", "title": "Appendix H, equality and diversity", "detail": "For information. Counts for the whole organisation. Not shared outside the BFI. Do not invent the numbers." },
+    { "id": "appendix-i", "title": "Appendix I, checklist", "detail": "Yes or no on each line, signed." },
+    { "id": "cdp", "title": "Central Digital Platform", "detail": "A share code or a PDF of the standard questionnaire. The portal will not take the return without it." },
+    { "id": "online", "title": "Online supplier questionnaire", "detail": "Fifteen questions, all mandatory. The portal shows it as Not started. It has to be completed in In-tend, not only on this page." }
+  ],
+  "questions": [
+    {
+      "id": "pass",
+      "part": "Scored response",
+      "title": "Two streaming or broadcast projects",
+      "method": "Pass or fail",
+      "ask": "Confirm at least two comparable motion branding, channel branding, motion design system or audiovisual toolkit projects in streaming or broadcast, in the last five years. Give client, project, year, scope and deliverables.",
+      "note": "A no here can end the bid. The two examples also have to appear inside the 25% case-study answer.",
+      "needs": ["Yes or no", "Two client names", "Year completed", "What was actually delivered"],
+      "draft": "Answer: [Yes or No]\n\n1. Client: [ ]\nProject: [ ]\nYear completed: [2021 or later]\nSector: [streaming or broadcast]\nScope and deliverables: [motion system, channel branding, or audiovisual toolkit]\n\n2. Client: [ ]\nProject: [ ]\nYear completed: [ ]\nSector: [streaming or broadcast]\nScope and deliverables: [ ]\n\nDo not use Outernet, Snap London, Happitat, Nike House of Innovation or Atlantis unless one of them was, in fact, a streaming or broadcast motion system. They are not described that way in the studio’s public account of the work."
+    },
+    {
+      "id": "approach",
+      "part": "Scored response",
+      "title": "Understanding and approach",
+      "method": "Quality · 30% of the 80% quality score",
+      "ask": "The project objectives, and how the studio would develop the motion design system and brand toolkit.",
+      "note": "This is not a rebrand. No new logo, palette or positioning. Motion first. Sound supports the picture. The system has to last two to three years and be usable by a small internal team and by other agencies.",
+      "needs": ["A read of the five clarifications already on In-tend", "The studio’s own wording where this draft is not how the team works"],
+      "draft": "BFI Player already has an identity. Audiences can meet it as a logo on a still. They do not yet meet it as a moving system, and the current films do not behave the same way from one channel to the next. The job is to decide how that existing brand moves, then leave a set of templates and a short guide that a small marketing team, and other suppliers, can use without calling the studio back.\n\nWe would start from the guidelines, the current motion, the interface, and a spread of live campaigns, including the ones that already feel inconsistent. From that we would write a small number of principles: the picture should be recognisable before the logo resolves; a title launch and a tactical end card should feel like the same service; captions, sound-off viewing and a television safe area are part of the system, not a later pass.\n\nThe toolkit would be the smallest set that covers the brief. Idents in more than one length, type in motion, a transition, lower thirds, a bug, content identifiers, and end cards for acquisition, engagement, a collection and a product message. Partner versions would be a lockup rule, not a new film for every distributor. Audio would be a sting and a bed that can be dropped, not a separate composition programme.\n\nFiles would be After Effects and Premiere, with the masters, the linked assets, the font names, the export presets and the stems. 16:9 and 9:16 would be designed first. 1:1, 4:5 and 1.91:1 would come from the same safe zones rather than as five unrelated layouts. Anything licensed from a third party, including fonts, would be listed with its restriction. New work made for the contract would be assigned to the BFI on payment, which is what Appendix F requires.\n\n[Replace any sentence that is not how the studio would actually run the job.]"
+    },
+    {
+      "id": "examples",
+      "part": "Scored response",
+      "title": "Three examples",
+      "method": "Quality · 25%",
+      "ask": "Up to three similar projects. Two of them must be the streaming or broadcast projects used for the pass or fail test.",
+      "note": "Client, project, year, and a short account of the scope. The third can be a brand framework outside streaming if the first two qualify.",
+      "needs": ["The same two projects as the pass or fail answer", "One further example if it helps", "Permission to name the clients"],
+      "draft": "Example 1, streaming or broadcast: [copy from the pass or fail answer and add what the system included, who used it after handover, and what the studio made versus what the client’s team made].\n\nExample 2, streaming or broadcast: [the same].\n\nExample 3, optional: [a motion or brand system. Say plainly if it is not streaming or broadcast].\n\nTwo references, separate from these write-ups, are required at the end of the response. They must be external. Nobody at the BFI."
+    },
+    {
+      "id": "adoption",
+      "part": "Scored response",
+      "title": "Adoption after handover",
+      "method": "Quality · 20%",
+      "ask": "How internal teams and external partners keep using the toolkit after the contract ends.",
+      "note": "The BFI does not want a system that only the originating studio can operate.",
+      "needs": ["Who would run the handover session"],
+      "draft": "The last ten days of March 2027 are for the guide and the handover, not for new films.\n\nThe guide would be short enough to use on a live job: the principles, where each component goes, caption and safe-area rules, minimum type sizes, how to open a template, and what not to change. Each template would open with the fonts and the footage already linked, and with a note of the export for the channel it is meant for.\n\nWe would spend a session with the internal team on their own machines, making one end card and one lower third from the templates, and a shorter session, or a recorded one, for an external partner. The test of the handover is that those files render without the studio in the room.\n\nAfter the contract, the BFI owns the new work and does not need a retainer to apply it. Questions that are really a new film are a new brief, not an implied extension.\n\n[Name the person who runs the handover.]"
+    },
+    {
+      "id": "timeline",
+      "part": "Scored response",
+      "title": "Delivery against the dates",
+      "method": "Quality · 10%",
+      "ask": "How the work fits 8 February to 31 March 2027.",
+      "note": "The BFI’s phases are fixed in the invitation. Contract start is 8 February 2027. Interviews, if they happen, are 25 to 27 January 2027.",
+      "needs": ["The people on the job, and that they are free in February and March 2027"],
+      "draft": "Phase 1, 8 to 19 February 2027. Read the guidelines and the current films. Agree the principles and the component list with the BFI before anything is built in bulk. One working review at the end of the first week. The list is closed at the end of this phase so the fee still covers the work.\n\nPhase 2, 22 February to 19 March 2027. Build the idents, the graphic system and the end cards. A cut once a week. Changes stay inside the agreed list.\n\nPhase 3, 22 to 31 March 2027. Templates cleaned, guide written, presets and stems delivered, handover on the BFI’s machines.\n\nOne person leads the relationship and the reviews. [Name]. The build sits with [names]. If that lead is unavailable, [second person] already has the files and can attend the weekly review. The BFI receives an export at the end of each week, so a week of work is never only on one computer.\n\n[The names have to be real, and those people have to be free.]"
+    },
+    {
+      "id": "sustainability",
+      "part": "Scored response",
+      "title": "Sustainability",
+      "method": "Quality · 5%",
+      "ask": "Environmental, economic and social practice, and what changes on this contract.",
+      "note": "Do not invent a carbon figure or a certification.",
+      "needs": ["Any real measure the studio already takes"],
+      "draft": "This contract is a design system delivered as files. We would not travel as a default. Reviews can be on a call, and the handover is the one session that needs to be in the room or on the BFI’s machines.\n\nThe environmental point of the system is that later campaigns reuse the templates instead of commissioning a new film each time. We would deliver once, in the formats the brief names, and list anything that has to be re-rendered so the BFI is not sent duplicate masters it does not need.\n\n[Add a real practice if the studio has one. Delete any sentence that is not true. There is no Science Based Target and no certificate to attach unless the studio has one.]"
+    },
+    {
+      "id": "social",
+      "part": "Scored response",
+      "title": "Social value, in-work progression",
+      "method": "Quality · 10%",
+      "ask": "How people on the contract, including people from historically marginalised groups, gain skills and move into higher paid work, and how that keeps the team and the quality steady.",
+      "note": "The contract is seven weeks. Do not describe a programme the studio does not run.",
+      "needs": ["Whether a junior or mid-weight designer will build templates on this job", "Who reviews their work"],
+      "draft": "The contract is short, so progression has to be a real role on this job rather than a scheme that starts after it.\n\n[Name] would build templates and document them, reviewed by the lead, and would leave the job able to open, adapt and export the system without asking for each step. That is the skill the BFI is also buying for its own team. Keeping the same people through all three phases is how the quality stays consistent. A new crew at each phase is the thing we would not do.\n\n[If nobody junior is on the job, rewrite this. Do not invent a post or a pay rise.]"
+    },
+    {
+      "id": "continuity",
+      "part": "Scored response",
+      "title": "Business continuity",
+      "method": "Mandatory written answer",
+      "ask": "How the contract continues if key people, the studio or the files are unavailable. How often that is tested.",
+      "note": "A full plan is not required. The invitation says a tender that does not deal with this may not be considered. The sentence in the document is mistyped, twice. The requirement is clear from the question itself.",
+      "needs": ["Where the project files actually live", "The second person"],
+      "draft": "The lead and one other person both have access to the project from the first week. Files sit on the studio’s shared storage, and the BFI receives a weekly export, so a lost machine does not take the week with it.\n\nIf the lead is out, the second person attends the review with the current cut and the open decisions. If the studio cannot be used, the work continues from the shared files on another machine. The handover week is the test: the templates are opened on a BFI machine and rendered there. We would repeat a short open-and-render check at the end of February and the end of March, and tell the BFI the result in the weekly note.\n\n[Name the storage and the second person.]"
+    },
+    {
+      "id": "references",
+      "part": "Scored response",
+      "title": "Two references",
+      "method": "Mandatory",
+      "ask": "Two external referees. Name, address, telephone and email. Not BFI staff.",
+      "note": "These can be the clients of the two qualifying projects. They have to know they may be called.",
+      "needs": ["Two people who will take a call", "Their direct phone and email"],
+      "draft": "Reference 1\nName: [ ]\nCompany: [ ]\nAddress: [ ]\nTelephone: [ ]\nEmail: [ ]\nContract: [the qualifying project]\n\nReference 2\nName: [ ]\nCompany: [ ]\nAddress: [ ]\nTelephone: [ ]\nEmail: [ ]\nContract: [the qualifying project]"
+    },
+    {
+      "id": "q1",
+      "part": "Online questionnaire",
+      "title": "Supplier name",
+      "method": "Mandatory",
+      "ask": "Full name of the potential supplier.",
+      "note": "The UK company is the one that would sign. Its registered name is not guessed here.",
+      "needs": ["Registered name"],
+      "draft": ""
+    },
+    {
+      "id": "q2",
+      "part": "Online questionnaire",
+      "title": "Contact",
+      "method": "Mandatory",
+      "ask": "Contact name and position.",
+      "note": "Spencer Chase is Director of Creative Technology. Use that only if he is the person In-tend should call.",
+      "needs": ["The person who will answer the BFI"],
+      "draft": "[Name], [position]"
+    },
+    {
+      "id": "q3",
+      "part": "Online questionnaire",
+      "title": "Phone",
+      "method": "Mandatory",
+      "ask": "Phone number.",
+      "note": "",
+      "needs": ["A number that is answered"],
+      "draft": ""
+    },
+    {
+      "id": "q4",
+      "part": "Online questionnaire",
+      "title": "Email",
+      "method": "Mandatory",
+      "ask": "Email address.",
+      "note": "The public studio address is info@studioborabora.com. A named address is better if the portal mail should reach one person.",
+      "needs": ["The inbox that will be watched through January"],
+      "draft": "info@studioborabora.com"
+    },
+    {
+      "id": "q5",
+      "part": "Online questionnaire",
+      "title": "Signatory",
+      "method": "Mandatory",
+      "ask": "Name and email of the person who will sign if the bid succeeds.",
+      "note": "This is a director of the UK company, not necessarily the day-to-day contact.",
+      "needs": ["Name", "Email", "Authority to sign"],
+      "draft": ""
+    },
+    {
+      "id": "q6",
+      "part": "Online questionnaire",
+      "title": "Employees",
+      "method": "Mandatory",
+      "ask": "Number of employees.",
+      "note": "",
+      "needs": ["The count the UK company will stand behind"],
+      "draft": ""
+    },
+    {
+      "id": "q7",
+      "part": "Online questionnaire",
+      "title": "SME",
+      "method": "Mandatory",
+      "ask": "Are you a small, medium or micro enterprise?",
+      "note": "The BFI says the answer does not affect the award. Tick it only once headcount and turnover are confirmed.",
+      "needs": ["Yes or no"],
+      "draft": ""
+    },
+    {
+      "id": "q8",
+      "part": "Online questionnaire",
+      "title": "Conflict of interest",
+      "method": "Mandatory",
+      "ask": "Yes or no. A conflict includes money, status, knowledge, relationships or reputation, for example a family member at a BFI supplier.",
+      "note": "Appendix A also asks the signatory to confirm there is none. The two answers have to match.",
+      "needs": ["Yes or no"],
+      "draft": ""
+    },
+    {
+      "id": "q9",
+      "part": "Online questionnaire",
+      "title": "Conflict details",
+      "method": "Mandatory if question 8 is yes",
+      "ask": "Details.",
+      "note": "Leave blank if question 8 is no.",
+      "needs": [],
+      "draft": ""
+    },
+    {
+      "id": "q10",
+      "part": "Online questionnaire",
+      "title": "Legal proceedings",
+      "method": "Mandatory",
+      "ask": "Any material pending or threatened claims, litigation, arbitration, adjudication or other proceedings.",
+      "note": "",
+      "needs": ["Yes or no, from the company"],
+      "draft": ""
+    },
+    {
+      "id": "q11",
+      "part": "Online questionnaire",
+      "title": "Where personal data is stored",
+      "method": "Mandatory",
+      "ask": "Every country where personal data is transferred or stored, including the UK.",
+      "note": "For this contract that means the tools used for contacts, review links and files.",
+      "needs": ["The tools", "The countries those tools use"],
+      "draft": "Personal data on this contract would be the contacts and the review correspondence. [List each tool and the country it stores data in, including the UK.]"
+    },
+    {
+      "id": "q12",
+      "part": "Online questionnaire",
+      "title": "Data security accreditations",
+      "method": "Mandatory",
+      "ask": "ISO 27001, Cyber Essentials, or whatever is actually held.",
+      "note": "Nothing of that kind is on file. Write none if that is true.",
+      "needs": ["The certificates, or a confirmation there are none"],
+      "draft": ""
+    },
+    {
+      "id": "q13",
+      "part": "Online questionnaire",
+      "title": "Insurance",
+      "method": "Mandatory · 256 characters",
+      "limit": "256 characters",
+      "ask": "Employers’ liability £5 million, public liability £2 million per occurrence per year, professional indemnity £500,000. Already held, or a commitment to obtain before the contract starts. Evidence only if awarded.",
+      "note": "The UK company does not hold this yet. Do not buy it for Monday. Do not attach the GmbH policy as if it were the UK company’s.",
+      "needs": ["A yes on the commitment, from a director"],
+      "draft": "Not held yet. The UK company commits to obtain before commencement employers’ liability of £5 million, public liability of £2 million per occurrence per year, and professional indemnity of £500,000. Evidence if awarded."
+    },
+    {
+      "id": "q14",
+      "part": "Online questionnaire",
+      "title": "Acceptance of the terms",
+      "method": "Mandatory",
+      "ask": "Accept Appendix F, or send comments. No answer is treated as acceptance.",
+      "note": "See the contract note at the top. Comments belong in this answer, not after an offer is made.",
+      "needs": ["A director’s acceptance, or the comments they actually want made"],
+      "draft": ""
+    },
+    {
+      "id": "q15",
+      "part": "Online questionnaire",
+      "title": "Appendix A uploaded",
+      "method": "Mandatory",
+      "ask": "Confirm the signed Form of Tender is uploaded.",
+      "note": "Answer yes only when the signed file is on the return.",
+      "needs": ["The signed Appendix A"],
+      "draft": ""
+    }
+  ]
+}

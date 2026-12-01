@@ -99,6 +99,8 @@
       <span class="slash">/</span>
       <span>desk</span>
       <span class="slash">/</span>
+      <a class="app" href="bfi.html">BFI</a>
+      <span class="slash">/</span>
       <a class="app" href="ng.html">National Gallery</a>
       <div class="actions">
         <span class="status" id="updated">Reading notices</span>
@@ -108,7 +110,8 @@
       <h1>What needs a decision.</h1>
       <p class="lede">
         Open UK notices that look like the exhibitions, attractions and installs borabora builds.
-        The BFI and the Science Museum sit at the top. Everything else is the soonest deadline first.
+        The BFI return is the live submission, due Monday 7 December 2026 at noon UK.
+        The Science Museum sits with it at the top. Everything else is the soonest deadline first.
         The National Gallery framework is under Passed. Notes stay in this browser. The page does not submit anything.
       </p>
       <div class="toolbar">
@@ -180,9 +183,12 @@
       function isPassed(id, store) {
         return Boolean(studioPass(id) || store.passed?.[id]);
       }
+      function isPursuing(id, store) {
+        return Boolean(studioPursuing.some((item) => item.id === id) || store.pursuing?.[id]);
+      }
       function row(notice, store) {
         const days = daysUntil(notice.deadline);
-        const pursuing = Boolean(store.pursuing?.[notice.id]);
+        const pursuing = isPursuing(notice.id, store);
         const decided = studioPass(notice.id);
         const passed = isPassed(notice.id, store);
         const lots = (notice.lots || []).map((lot) => `<div class="lot"><strong>${escape(lot.title || "Lot")}</strong><span>${escape(lot.description || "")}</span></div>`).join("");
@@ -213,6 +219,7 @@
               <textarea class="note" data-note>${escape(store.notes?.[notice.id] || "")}</textarea>
             </label>
             <div class="detail-actions">
+              ${notice.id === "fts-ocds-h6vhtk-07b94c" ? `<a class="button" href="bfi.html">Open the return</a>` : ""}
               ${notice.url ? `<a class="button" href="${escape(notice.url)}" target="_blank" rel="noreferrer">Official notice</a>` : ""}
               <button class="button secondary" type="button" data-pursue>${pursuing ? "Stop pursuing" : "Pursue"}</button>
               ${decided ? "" : `<button class="button danger" type="button" data-pass>${store.passed?.[notice.id] ? "Put back" : "Pass"}</button>`}
@@ -227,6 +234,7 @@
 
       let data = [];
       let studioPassed = [];
+      let studioPursuing = [];
       const app = document.querySelector("#app");
       const updated = document.querySelector("#updated");
 
@@ -245,10 +253,10 @@
         };
         const active = matched.filter((notice) => !isPassed(notice.id, store));
         const passed = matched.filter((notice) => isPassed(notice.id, store)).sort(byDeadline);
-        const first = FIRST.map((id) => active.find((notice) => notice.id === id && !store.pursuing?.[notice.id])).filter(Boolean);
-        const rest = active.filter((notice) => !FIRST.includes(notice.id) && !store.pursuing?.[notice.id]);
+        const first = FIRST.map((id) => active.find((notice) => notice.id === id && !isPursuing(notice.id, store))).filter(Boolean);
+        const rest = active.filter((notice) => !FIRST.includes(notice.id) && !isPursuing(notice.id, store));
         rest.sort(sort === "fit" ? (a, b) => b.score - a.score || byDeadline(a, b) : byDeadline);
-        const pursuing = active.filter((notice) => store.pursuing?.[notice.id]).sort(byDeadline);
+        const pursuing = active.filter((notice) => isPursuing(notice.id, store)).sort(byDeadline);
         if (!active.length && !passed.length) {
           app.innerHTML = `<p class="empty">Nothing matches. Clear the search.</p>`;
           return;
@@ -305,9 +313,11 @@
           return response.json();
         }),
         fetch("./passed.json").then((response) => (response.ok ? response.json() : { passed: [] })).catch(() => ({ passed: [] })),
+        fetch("./pursuing.json").then((response) => (response.ok ? response.json() : { pursuing: [] })).catch(() => ({ pursuing: [] })),
       ])
-        .then(([payload, passes]) => {
+        .then(([payload, passes, pursued]) => {
           studioPassed = Array.isArray(passes.passed) ? passes.passed : [];
+          studioPursuing = Array.isArray(pursued.pursuing) ? pursued.pursuing : [];
           data = Array.isArray(payload.notices) ? payload.notices : [];
           const generated = payload.generatedAt ? when(payload.generatedAt) : "";
           updated.textContent = generated ? `Updated ${generated}` : `${data.length} notices`;
