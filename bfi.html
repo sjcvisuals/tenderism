@@ -36,7 +36,14 @@
       h2 { margin: 28px 0 8px; font-size: 18px; }
       .lede, .note { color: var(--muted); }
       .lede { max-width: 68ch; }
-      .warn, .card, .uploads { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+      .warn, .card, .uploads, .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+      .board { display: grid; gap: 12px; margin-top: 16px; }
+      @media (min-width: 860px) { .board { grid-template-columns: 1fr 1fr; } .wide { grid-column: 1 / -1; } }
+      .panel h2 { margin: 4px 0 8px; }
+      .panel ol, .panel ul { margin: 8px 0 0; padding-left: 18px; }
+      .left a { display: block; padding: 8px 0; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
+      .left a:hover { color: var(--accent); }
+      .card { scroll-margin-top: 72px; }
       .warn { margin-top: 18px; border-color: rgb(240 152 128 / 0.45); }
       .warn strong { color: var(--error); }
       .label { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
@@ -72,6 +79,34 @@
       <h1>BFI Player, the return.</h1>
       <p class="lede" id="lede"></p>
       <p><a id="portal" href="https://in-tendhost.co.uk/bfi/aspx/Home">Open the return on In-tend</a></p>
+      <div class="board">
+        <section class="panel">
+          <span class="label">Where the draft is</span>
+          <h2>This page.</h2>
+          <p>The starting text is saved with the site, at this address. Anything you type is kept in this browser only. It is not on In-tend, and it does not appear on another computer until you download the draft and take that file with you.</p>
+        </section>
+        <section class="panel">
+          <span class="label">The tender</span>
+          <h2>A motion system, not a rebrand.</h2>
+          <p>BFI Player already has an identity. The job is how that identity moves, plus templates a small team can reuse. Sound supports the picture. Quality is 80% of the mark and price is 20%. Their range is £30,000 to £35,000 excluding VAT.</p>
+          <p class="note">Work would run 8 February to 31 March 2027. Interviews, if called, are 25 to 27 January 2027.</p>
+        </section>
+        <section class="panel wide">
+          <span class="label">Delivery setup</span>
+          <h2>Three phases, files they can open, no fee entered.</h2>
+          <ol>
+            <li>8 to 19 February 2027. Read their guidelines and current films. Agree the principles and the component list before the build starts.</li>
+            <li>22 February to 19 March 2027. Idents, the graphic system and the end cards. A cut once a week. Changes stay inside the list agreed in February.</li>
+            <li>22 to 31 March 2027. After Effects and Premiere templates, the guide, and a handover on the BFI’s own machines.</li>
+          </ol>
+          <p class="note">16:9 and 9:16 are designed first. The lead, the second person, and the fee are not named yet.</p>
+        </section>
+        <section class="panel wide">
+          <span class="label">Still to sort</span>
+          <h2 id="left-count">Reading the draft</h2>
+          <div class="left" id="left"></div>
+        </section>
+      </div>
       <div class="warn" id="gate"></div>
       <div class="warn" id="contract"></div>
       <h2>What has to be on the return</h2>
@@ -116,7 +151,13 @@
       }
       function renderProgress() {
         const ready = seed.questions.filter((q) => answer(q).status === "ready").length;
+        const open = seed.questions.filter((q) => answer(q).status !== "ready");
         $("progress").textContent = ready + " of " + seed.questions.length + " answers marked ready. A draft is not ready to paste into In-tend.";
+        $("left-count").textContent = open.length ? open.length + " still open" : "Nothing left on this page";
+        $("left").innerHTML = open.length ? open.map((q) => {
+          const gap = q.needs && q.needs.length ? q.needs.join(". ") : "Mark it ready once the text can be pasted into In-tend.";
+          return "<a href='#item-" + q.id + "'><strong>" + escapeHtml(q.title) + "</strong> · " + label(answer(q).status) + "<br><span class='note'>" + escapeHtml(gap) + "</span></a>";
+        }).join("") : "<p>Every answer is marked ready.</p>";
       }
       function render() {
         $("lede").textContent = "BFI reference " + seed.ref + ". Upload by Monday 7 December 2026 at noon UK. Quality is 80% of the mark and price is 20%. The portal will not accept the return until the online questionnaire is finished and the Central Digital Platform file or share code is attached. This page does not submit it.";
@@ -130,7 +171,7 @@
           const heading = q.part !== part ? "<h2>" + escapeHtml(q.part) + "</h2>" : "";
           part = q.part;
           const count = q.limit ? "<span class='" + (current.text.length > 256 ? "over" : "") + "'>" + current.text.length + " / 256 characters</span>" : "";
-          return heading + "<article class='card' data-id='" + q.id + "'><header><h3>" + escapeHtml(q.title) + "</h3><span class='status-" + current.status + "'>" + label(current.status) + "</span></header><p class='note'>" + escapeHtml(q.method) + "</p><p>" + escapeHtml(q.ask) + "</p>" + (q.note ? "<p class='note'>" + escapeHtml(q.note) + "</p>" : "") + (q.needs && q.needs.length ? "<ul class='facts'>" + q.needs.map((item) => "<li>" + escapeHtml(item) + "</li>").join("") + "</ul>" : "") + "<textarea aria-label='" + escapeHtml(q.title) + "'>" + escapeHtml(current.text) + "</textarea><div class='bar'><label><span class='label'>Status</span> <select><option value='needs'" + (current.status === "needs" ? " selected" : "") + ">Needs a fact</option><option value='draft'" + (current.status === "draft" ? " selected" : "") + ">Draft</option><option value='ready'" + (current.status === "ready" ? " selected" : "") + ">Ready to paste</option></select></label>" + count + "</div></article>";
+          return heading + "<article class='card' id='item-" + q.id + "' data-id='" + q.id + "'><header><h3>" + escapeHtml(q.title) + "</h3><span class='status-" + current.status + "'>" + label(current.status) + "</span></header><p class='note'>" + escapeHtml(q.method) + "</p><p>" + escapeHtml(q.ask) + "</p>" + (q.note ? "<p class='note'>" + escapeHtml(q.note) + "</p>" : "") + (q.needs && q.needs.length ? "<ul class='facts'>" + q.needs.map((item) => "<li>" + escapeHtml(item) + "</li>").join("") + "</ul>" : "") + "<textarea aria-label='" + escapeHtml(q.title) + "'>" + escapeHtml(current.text) + "</textarea><div class='bar'><label><span class='label'>Status</span> <select><option value='needs'" + (current.status === "needs" ? " selected" : "") + ">Needs a fact</option><option value='draft'" + (current.status === "draft" ? " selected" : "") + ">Draft</option><option value='ready'" + (current.status === "ready" ? " selected" : "") + ">Ready to paste</option></select></label>" + count + "</div></article>";
         }).join("");
         renderProgress();
       }
