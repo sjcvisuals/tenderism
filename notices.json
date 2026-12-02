@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:32:45.236Z",
+  "generatedAt": "2026-12-02T10:48:30.410Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
     {
@@ -203,6 +203,52 @@
       ],
       "priority": 0,
       "publishedAt": "2026-11-27T19:53:57Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07c7e6",
+      "ocid": "ocds-h6vhtk-07c7e6",
+      "source": "find-a-tender",
+      "title": "RFQ2026/52 - NMANDD PEACEPLUS “Thriving Together” Celebrating Cultures and Diversity 3.5 Neuro Diverse Festival",
+      "buyer": "Newry, Mourne and Down District Council (NMD)",
+      "description": "Competent and creative suppliers are invited to tender for the design, development, and delivery of a two-stage Neurodiverse Festival.",
+      "value": 19545,
+      "deadline": "2026-12-22T12:00:00Z",
+      "clarificationDeadline": "2026-12-17T12:00:00Z",
+      "region": "UK, United Kingdom · Newry, UKN08, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/113642-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 38,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: festival.",
+        "The published value sits under the studio's usual minimum."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-01T14:36:03Z"
+    },
+    {
+      "id": "cf-ocds-b5fd17-047f0b19-dd2b-48a8-b5cb-d8e0a3c07119",
+      "ocid": "ocds-b5fd17-047f0b19-dd2b-48a8-b5cb-d8e0a3c07119",
+      "source": "contracts-finder",
+      "title": "CA18765 - RFQ2026/52 - NMANDD PEACEPLUS \"Thriving Together\" Celebrating Cultures and Diversity 3.5 Neuro Diverse Festival",
+      "buyer": "Newry, Mourne and Down District Council (NMD)",
+      "description": "Competent and creative suppliers are invited to tender for the design, development, and delivery of a two-stage Neurodiverse Festival.\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18765.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18765 as the reason for registration.\n Any queries please contact MultiQuote on 020 3920 8054.",
+      "value": 19545,
+      "deadline": "2026-12-22T12:00:00Z",
+      "clarificationDeadline": null,
+      "region": "United Kingdom · Newry, England",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/a9f0514c-9470-4a3d-9686-a2350ed7a540",
+      "stage": "tender",
+      "lots": [],
+      "score": 38,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: festival.",
+        "The published value sits under the studio's usual minimum."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-01T14:36:16Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07c68a",
