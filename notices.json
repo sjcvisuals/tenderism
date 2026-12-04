@@ -1,52 +1,7 @@
 {
-  "generatedAt": "2026-12-03T15:02:53.230Z",
+  "generatedAt": "2026-12-04T20:46:39.300Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
-    {
-      "id": "fts-ocds-h6vhtk-07b757",
-      "ocid": "ocds-h6vhtk-07b757",
-      "source": "find-a-tender",
-      "title": "National Gallery Events Supplier Framework",
-      "buyer": "National Gallery",
-      "description": "The National Gallery wishes to establish a Framework Agreement for the provision of Event Services for events held across Gallery sites. The Framework will consist of 5 lots, namely: Catering; Floristry; Production; Furniture; Entertainment\nThe Gallery's ambitious and evolving events programme ranges from intimate receptions and dinners to exhibition openings, film screenings, experiential events, major brand activations and exclusive Gallery takeovers. Events can accommodate up to 2,000 guests, with multiple events taking place simultaneously.\nEvery event should contribute positively to the Gallery's reputation, deliver exceptional guest experiences, broaden audience engagement and generate vital income in support of the Gallery's charitable and cultural objectives.\nThe Framework is intended for experienced suppliers with a proven track record of delivering high-quality events in prestigious, heritage, cultural or similarly complex venues. Suppliers must demonstrate the resources, expertise and operational capability to meet the demands of a unique public building and a wide range of clients and event formats.\nWe are seeking creative, forward-thinking partners who bring fresh ideas and develop imaginative, practical and commercially viable solutions that enhance the Gallery's events offer and guest experience\nThe Approved Supplier List supports external clients including Corporate Members and Sponsors, Venue Hire Clients and Donors. Appointments are made directly by the client, and inclusion does not guarantee any minimum level of work, either directly from the Gallery or from clients. A 10% commission is payable to the Gallery on contracts awarded through the Approved Supplier List.\nThis Framework Agreement will operate for a period of four years. Note that the values for each Lot are estimates only and actuals may vary; these estimates include spend by external clients as well as Gallery spend.",
-      "value": 22720000,
-      "deadline": "2026-12-04T12:00:00Z",
-      "clarificationDeadline": "2026-11-23T12:00:00Z",
-      "region": "UKI32, United Kingdom · London, UKI32, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/106123-2026",
-      "stage": "tender",
-      "lots": [
-        {
-          "title": "Caterers",
-          "description": "The Gallery requires suppliers who provide event catering services, capable of adapting to a wide range of client expectations, budgets and event formats, providing creative, practical and commercially viable solutions that uphold the Gallery's standards and reputation.\nAll caterers appointed to the framework must deliver both food and beverage experiences of the highest standard, demonstrating excellence in both quality and presentation. Suppliers should prioritise responsibly and sustainably sourced produce and maintain full compliance with all applicable food safety legislation, standards and best practice throughout the supply chain and event delivery process."
-        },
-        {
-          "title": "Floristry",
-          "description": "The suppliers shall provide a range of floristry services to the Gallery for events. The floral displays supplied shall be of an exceptionally high standard and reflect the Gallery's reputation as one of the most important galleries in the world.\nMoving floral display within a building of significant national importance and priceless paintings requires suppliers to have and maintain appropriate resources to enable the movement and assembly of in accordance with the Gallery's strict policies and procedures without exception."
-        },
-        {
-          "title": "Production",
-          "description": "The suppliers shall provide a range of technical services to the Gallery, which shall include some or all of: lighting, audio, video, rigging and staging, project management. The suppliers shall have access to a suitable range of products, either as their own stock or via sub-contracted rental. The suppliers shall ensure that all products meet the necessary safety standards for use, and are appropriately maintained."
-        },
-        {
-          "title": "Furniture Hire",
-          "description": "The Gallery requires suppliers to provide a range of event furniture, capable of adapting to a wide range of client expectations, budgets and event formats, providing creative, practical and commercially viable solutions that uphold the Gallery's standards and reputation. The stock supplied shall be of an appropriate standard and reflect the Gallery's reputation as one of the most important galleries in the world.\nMoving furniture and setting up décor within a building of significant national importance and priceless paintings requires suppliers to have and maintain appropriate resources to enable the movement and assembly of in accordance with the Gallery's policies and procedures. Staffing"
-        },
-        {
-          "title": "Entertainment",
-          "description": "The Gallery requires a range of entertainment options for private and corporate client events as well as to make use of for our own events. The suppliers must be able to respond to a range of briefs and budgets, providing entertainment that is befitting of the Gallery's unique and historic venue. With a 2am licence, often entertainment can run late into the night and the suppliers must be able to provide and manage appropriate levels of staff during the event, maintaining consistently high levels of service throughout."
-        }
-      ],
-      "score": 68,
-      "verdict": "review",
-      "reasons": [
-        "The fit is the Production lot: lighting, audio, video and staging. Catering and floristry are other lots.",
-        "Reads as studio work: gallery, experiential, exhibition.",
-        "The published value is above the studio's usual band. Check whether it is a framework, not one job."
-      ],
-      "priority": 1,
-      "publishedAt": "2026-11-09T11:20:06Z"
-    },
     {
       "id": "fts-ocds-h6vhtk-07b94c",
       "ocid": "ocds-h6vhtk-07b94c",
@@ -346,6 +301,51 @@
       ],
       "priority": 0,
       "publishedAt": "2026-11-30T17:32:24Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07cbb5",
+      "ocid": "ocds-h6vhtk-07cbb5",
+      "source": "find-a-tender",
+      "title": "Creative Investment and Export Accelerator Programme",
+      "buyer": "West Yorkshire Combined Authority",
+      "description": "The West Yorkshire Combined Authority would like to invite interested suppliers to participate in this pre-market engagement activity to support the development of a forthcoming Creative Investment and Export Accelerator Programme. West Yorkshire is home to one of the UK's fastest-growing creative economies, contributing over £2.2 billion GVA, sustaining approximately 9,000 creative businesses, and employing nearly 60,000 people and freelancers. Through the West Yorkshire Creative Industries Cluster Action Plan and the wider You Can Make It Here programme, the Combined Authority has identified significant opportunities to accelerate growth across priority subsectors including Screen, Games, Music, Fashion & Textiles, and Immersive Live Experience. Building on the success of the Create Growth Programme and the Creative Export Accelerator Programme, the Combined Authority is seeking to procure an experienced delivery partner, or consortium of partners, to design and deliver a comprehensive programme that supports creative businesses to access investment, develop export capability, strengthen commercial readiness, and secure sustainable growth opportunities. The proposed programme will combine open-access community activity, targeted accelerator cohorts, commercial brokerage support, and bursary funding opportunities to support international market development activities. It will support creative founders and businesses to strengthen investment readiness, access domestic and international markets, develop commercial relationships with buyers, commissioners and investors, and contribute to a stronger pipeline of investable and export-capable creative businesses across West Yorkshire. The Combined Authority is particularly interested in engaging with organisations that have expertise in creative business growth, investment readiness, export development, investor engagement, business support delivery, ecosystem development, and commercial brokerage within the creative industries. Please note: This pre-market engagement activity is intended to inform the development of the procurement and final specification. Participation does not form part of any future procurement process and will not provide any advantage in any subsequent tender exercise. Additional Information A pre-market engagement event will be held via Microsoft Teams on Tuesday 15th December, from 11am – 12pm. Attending will be members of the Combined Authority's Culture, Heritage and Sport Team, alongside colleagues from the Commercial Team. To register for the event, please complete the registration form linked here: https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=_DvpNGbuRUOk_oBbZ-SAwPOPFfNtYt5FmXqWSs2bdjtURVZVM09MUVBXQ1JPVFIwUUxIQ1o5TVRXSC4u",
+      "value": 0,
+      "deadline": "2027-02-22T14:00:00+00:00",
+      "clarificationDeadline": "2027-02-08T12:00:00+00:00",
+      "region": "Leeds, UKE42, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/115355-2026",
+      "stage": "planning",
+      "lots": [],
+      "score": 36,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: immersive.",
+        "The published value sits under the studio's usual minimum."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-04T19:02:12Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07cb6e",
+      "ocid": "ocds-h6vhtk-07cb6e",
+      "source": "find-a-tender",
+      "title": "EUROs 2028 EVENT Medical Supplier",
+      "buyer": "Newcastle City Council",
+      "description": "Newcastle City Council (NCC) is seeking Expressions of Interest from suitably qualified and experienced organisations capable of planning, managing and delivering event medical services for the UEFA Festival in Newcastle as part of the Host City obligations for the UEFA EURO 2028 tournament.",
+      "value": 395000,
+      "deadline": null,
+      "clarificationDeadline": null,
+      "region": "UKC22, United Kingdom · Newcastle Upon Tyne, UKC22, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/115230-2026",
+      "stage": "planning",
+      "lots": [],
+      "score": 46,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: festival."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-04T14:46:04Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07ca16",
