@@ -12,7 +12,7 @@
     { "id": "appendix-e", "title": "Appendix E, Pricing Schedule", "detail": "Excel only. Day rates, days by phase, expenses, and one total. No price is filled in on this page." },
     { "id": "appendix-h", "title": "Appendix H, equality and diversity", "detail": "For information. Counts for the whole organisation. Not shared outside the BFI. Do not invent the numbers." },
     { "id": "appendix-i", "title": "Appendix I, checklist", "detail": "Yes or no on each line, signed." },
-    { "id": "cdp", "title": "Central Digital Platform", "detail": "A share code or a PDF of the standard questionnaire. The portal will not take the return without it." },
+    { "id": "cdp", "title": "Central Digital Platform", "detail": "Required. Register BORABORA INTERACTIVE LTD on Find a Tender, then enter a new share code or upload the PDF. The company is new, so this record does not exist yet. One of the two In-tend buttons is enough." },
     { "id": "online", "title": "Online supplier questionnaire", "detail": "Fifteen questions, all mandatory. The portal shows it as Not started. It has to be completed in In-tend, not only on this page." }
   ],
   "questions": [
@@ -112,9 +112,9 @@
       "title": "Supplier name",
       "method": "Mandatory",
       "ask": "Full name of the potential supplier.",
-      "note": "The UK company is the one that would sign. Its registered name is not guessed here.",
+      "note": "The registered name on Companies House is BORABORA INTERACTIVE LTD, number 17002171, incorporated 30 January 2026.",
       "needs": ["Registered name"],
-      "draft": ""
+      "draft": "BORABORA INTERACTIVE LTD"
     },
     {
       "id": "q2",
@@ -152,9 +152,9 @@
       "title": "Signatory",
       "method": "Mandatory",
       "ask": "Name and email of the person who will sign if the bid succeeds.",
-      "note": "This is a director of the UK company, not necessarily the day-to-day contact.",
+      "note": "Florian Woegerer is the director on the Companies House record, and the person with significant control. The email has to be his.",
       "needs": ["Name", "Email", "Authority to sign"],
-      "draft": ""
+      "draft": "Florian Woegerer, director, [email]"
     },
     {
       "id": "q6",

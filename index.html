@@ -110,7 +110,7 @@
       <h1>What needs a decision.</h1>
       <p class="lede">
         Open UK notices that look like the exhibitions, attractions and installs borabora builds.
-        The BFI return is the live submission, due Monday 7 December 2026 at noon UK.
+        The BFI return is the live submission, due Monday 7 December 2026 at noon UK, which is 1:00pm in Bratislava.
         The Science Museum sits with it at the top. Everything else is the soonest deadline first.
         The National Gallery framework is under Passed. Notes stay in this browser. The page does not submit anything.
       </p>
@@ -219,7 +219,7 @@
               <textarea class="note" data-note>${escape(store.notes?.[notice.id] || "")}</textarea>
             </label>
             <div class="detail-actions">
-              ${notice.id === "fts-ocds-h6vhtk-07b94c" ? `<a class="button" href="bfi.html">Open the return</a>` : ""}
+              ${notice.id === "fts-ocds-h6vhtk-07b94c" ? `<a class="button" href="bfi.html">How to submit</a>` : ""}
               ${notice.url ? `<a class="button" href="${escape(notice.url)}" target="_blank" rel="noreferrer">Official notice</a>` : ""}
               <button class="button secondary" type="button" data-pursue>${pursuing ? "Stop pursuing" : "Pursue"}</button>
               ${decided ? "" : `<button class="button danger" type="button" data-pass>${store.passed?.[notice.id] ? "Put back" : "Pass"}</button>`}

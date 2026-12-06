@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>BFI Player return · Tenderism</title>
-    <meta name="description" content="What the BFI Player tender is, and what is left before it can be submitted." />
+    <title>How to submit the BFI tender · Tenderism</title>
+    <meta name="description" content="What to do on In-tend to submit the BFI Player tender, and what is still missing." />
     <style>
       :root {
         color-scheme: dark;
@@ -30,22 +30,33 @@
       .clock { margin-left: auto; color: var(--muted); }
       main { width: min(760px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 72px; }
       h1 { margin: 0; font-size: 28px; letter-spacing: -0.025em; line-height: 1.05; }
+      h2 { margin: 32px 0 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
       .lede { max-width: 62ch; color: var(--muted); }
-      h2 { margin: 28px 0 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
-      .row { border-top: 1px solid var(--line); }
-      .line { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; align-items: start; padding: 12px 0; }
-      .title { width: 100%; text-align: left; background: none; border: 0; color: inherit; padding: 0; }
-      .line.done .name { color: var(--muted); text-decoration: line-through; }
-      .name { font-weight: 700; }
-      .group { margin: 18px 0 0; color: var(--muted); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
-      .gap { display: block; color: var(--muted); font-weight: 400; }
-      .box { width: 16px; height: 16px; margin-top: 2px; accent-color: var(--ok); }
-      .body { display: none; padding: 0 0 14px 32px; }
-      .row.open .body { display: block; }
-      textarea, input[type="text"] {
-        width: 100%; padding: 8px 10px; background: var(--field); border: 1px solid var(--line); border-radius: var(--radius);
+      .steps, .missing { margin: 0; padding: 0; list-style: none; counter-reset: step; }
+      .steps li, .missing li {
+        counter-increment: step; position: relative; border-top: 1px solid var(--line);
+        padding: 14px 0 14px 32px;
       }
-      textarea { min-height: 88px; }
+      .steps li::before, .missing li::before {
+        content: counter(step); position: absolute; left: 0; top: 14px; color: var(--accent); font-weight: 700;
+      }
+      .go {
+        display: inline-block; margin-top: 16px; border-radius: 999px; padding: 8px 14px;
+        background: var(--accent); color: #0b0b0b; text-decoration: none; font-weight: 700;
+      }
+      .group { margin: 18px 0 0; color: var(--muted); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+      .row { border-top: 1px solid var(--line); }
+      .line { padding: 12px 0; }
+      .title { width: 100%; text-align: left; background: none; border: 0; color: inherit; padding: 0; }
+      .name { font-weight: 700; }
+      .name.ready { color: var(--ok); }
+      .gap { display: block; color: var(--muted); font-weight: 400; }
+      .body { display: none; padding: 0 0 14px; }
+      .row.open .body { display: block; }
+      textarea {
+        width: 100%; min-height: 88px; padding: 8px 10px; background: var(--field);
+        border: 1px solid var(--line); border-radius: var(--radius);
+      }
       .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
       .button, .file {
         border-radius: 999px; padding: 6px 12px; background: none; color: var(--fg); border: 1px solid rgb(255 255 255 / 0.3);
@@ -64,19 +75,37 @@
       <a class="app" href="./">tenderism</a>
       <span class="slash">/</span>
       <span>BFI</span>
-      <span class="clock" id="clock">Return</span>
+      <span class="clock" id="clock">Noon UK on Monday</span>
     </header>
     <main>
-      <h1>BFI Player.</h1>
-      <p class="lede" id="lede"></p>
-      <p><a id="portal" href="https://in-tendhost.co.uk/bfi/aspx/Home">The return on In-tend</a></p>
-      <h2 id="open-label">Still to do</h2>
-      <div id="open"></div>
-      <h2 id="done-label">Ready</h2>
-      <div id="done"></div>
+      <h1>How to submit.</h1>
+      <p class="lede" id="lede">A motion design system for the existing BFI Player brand. Reference 2026/487. You submit it on In-tend. This page does not.</p>
+      <h2>The Central Digital Platform, yes</h2>
+      <p class="lede">In-tend will not take the return until BORABORA INTERACTIVE LTD is on the UK Government’s Central Digital Platform. The company was incorporated on 30 January 2026, number 17002171, and has no accounts filed yet. That is why this has not been done. It is not a reason to skip it.</p>
+      <ol class="steps">
+        <li>On <a href="https://www.find-tender.service.gov.uk/">Find a Tender</a>, sign in with GOV.UK One Login and register the organisation as a supplier. Enter company number 17002171. The registered name and office come from Companies House.</li>
+        <li>Complete the supplier information. Florian Woegerer is the director and the person with significant control, so he is the connected person. For qualifications, enter only what the company actually holds. Answer the exclusion questions from fact.</li>
+        <li>For the finances, there is no full year of accounts. First accounts are not due until 30 October 2027. If the form says you do not have a full year, upload a statement of this company’s own financial standing. Do not upload the GmbH’s accounts as if they were the Ltd’s.</li>
+        <li>Choose “Share my information”, then create a share code for this tender only. A code is used once.</li>
+        <li>Back on the In-tend screen, either “Enter CDP Share Code” or “Upload CDP Details as PDF”. One of those two is enough.</li>
+      </ol>
+      <h2>Then on In-tend, in this order</h2>
+      <ol class="steps">
+        <li>Sign in and open the ITT stage, BFI Player Motion Design System.</li>
+        <li>Read the clarifications on that notice. Five of them were not in the document pack.</li>
+        <li>Do the Central Digital Platform step above. The return stops without it.</li>
+        <li>Complete “BFI Supplier Supporting Information Under Threshold”. The portal shows it as Not started. Paste the fifteen answers from the bottom of this page. The supplier name is BORABORA INTERACTIVE LTD.</li>
+        <li>Upload the written response, signed Appendix A, the Appendix E spreadsheet, Appendix H, and signed Appendix I.</li>
+        <li>Submit, and save the receipt.</li>
+      </ol>
+      <p><a class="go" href="https://supplier.in-tend.co.uk/bfi/home">Open the BFI return on In-tend</a></p>
+      <h2 id="gap-label">Still to sort before that</h2>
+      <ol class="missing" id="gaps"></ol>
+      <h2>Answers and files</h2>
+      <p class="lede">The lines below are the material for those steps. Open one, fill the blank, then copy it into In-tend or attach the file.</p>
+      <div id="work"></div>
       <footer>
-        <p>Tick a line when it is finished. Attach the file here so the set stays in one place. Questionnaire answers can be copied straight into In-tend. This page does not submit the return.</p>
-        <p>Typed answers and attached files stay in this browser. The price stays off this page. Their range is £30,000 to £35,000 excluding VAT.</p>
+        <p>Answers and attached files stay in this browser. The price belongs in Appendix E only. Their range is £30,000 to £35,000 excluding VAT. Nothing here is sent to the BFI.</p>
       </footer>
     </main>
     <script>
@@ -85,6 +114,7 @@
       let state = { answers: {}, done: {} };
       let files = {};
       const $ = (id) => document.getElementById(id);
+      const writtenIds = ["approach", "examples", "adoption", "timeline", "sustainability", "social", "continuity"];
 
       function load() {
         try {
@@ -117,11 +147,23 @@
           request.onerror = () => resolve(found);
         });
       }
+      function byId(id) {
+        return items().find((item) => item.id === id);
+      }
       function answer(item) {
         return state.answers[item.id] || { text: item.draft || "" };
       }
-      function isDone(item) {
-        return Boolean(state.done[item.id]);
+      function text(id) {
+        const item = byId(id);
+        return item ? answer(item).text || "" : "";
+      }
+      function unfinished(value) {
+        const current = String(value || "").trim();
+        if (!current) return true;
+        return /\[[^\]\n]+\]/.test(current);
+      }
+      function saysYes(value) {
+        return /^\s*yes\b/i.test(value || "");
       }
       function escapeHtml(value) {
         return String(value ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
@@ -130,64 +172,100 @@
         const questions = seed.questions.filter((item) => item.part === "Online questionnaire").map((item) => ({ ...item, kind: "question" }));
         const writing = seed.questions.filter((item) => item.part !== "Online questionnaire").map((item) => ({ ...item, kind: "answer" }));
         const docs = seed.uploads.filter((item) => !["online", "response"].includes(item.id)).map((item) => ({ ...item, kind: "file", ask: item.detail }));
-        return [...questions, ...writing, ...docs];
+        const response = seed.uploads.filter((item) => item.id === "response").map((item) => ({ ...item, kind: "file", ask: item.detail }));
+        return [...questions, ...docs, ...response, ...writing];
+      }
+      function blockers() {
+        return [
+          { id: "pass", show: unfinished(text("pass")), label: "Write yes or no, and name two streaming or broadcast projects finished in the last five years. If the answer is no, do not submit." },
+          { id: "references", show: unfinished(text("references")), label: "Name two referees who are not at the BFI, with a phone number and an email. Tell them they may be called." },
+          { id: "q1", show: unfinished(text("q1")), label: "Write the UK company’s registered name." },
+          { id: "q2", show: unfinished(text("q2")), label: "Name the person In-tend should call, and their position." },
+          { id: "q3", show: unfinished(text("q3")), label: "Add a phone number that will be answered." },
+          { id: "q5", show: unfinished(text("q5")), label: "Name the director who will sign, and their email." },
+          { id: "q6", show: unfinished(text("q6")), label: "Put the employee count." },
+          { id: "q7", show: unfinished(text("q7")), label: "Say whether the company is a small, medium or micro enterprise." },
+          { id: "q8", show: unfinished(text("q8")), label: "Say yes or no to a conflict of interest. Appendix A has to say the same thing." },
+          { id: "q9", show: saysYes(text("q8")) && unfinished(text("q9")), label: "Write what the conflict is." },
+          { id: "q10", show: unfinished(text("q10")), label: "Say whether any legal proceedings are pending or threatened." },
+          { id: "q11", show: unfinished(text("q11")), label: "List every country where the contact and file data is stored, including the UK." },
+          { id: "q12", show: unfinished(text("q12")), label: "Name any security certificate the company holds, or write none." },
+          { id: "q13", show: unfinished(text("q13")) || text("q13").length > 256, label: "Keep the insurance answer inside 256 characters. Do not buy a policy for Monday, and do not send the GmbH policy as if it were the UK company’s." },
+          { id: "q14", show: unfinished(text("q14")), label: "Accept Appendix F, or write the comments a director actually wants made. Saying nothing counts as acceptance." },
+          { id: "approach", show: writtenIds.some((id) => unfinished(text(id))), label: "Read the drafted quality answers and replace every bracket before they go into the written response." },
+          { id: "response", show: !files.response, label: "Save the written answers as one document and attach it. It needs the yes or no, the six quality answers, business continuity, and the two references." },
+          { id: "appendix-a", show: !files["appendix-a"], label: "Sign Appendix A. Do not change the wording. Put the price in figures and in words, the same as the spreadsheet, valid for 90 days." },
+          { id: "appendix-e", show: !files["appendix-e"], label: "Fill Appendix E in Excel: day rates, days, expenses, and one total. Keep that price off this page." },
+          { id: "appendix-h", show: !files["appendix-h"], label: "Fill Appendix H with real counts for the whole organisation. Do not invent the numbers." },
+          { id: "appendix-i", show: !files["appendix-i"], label: "Mark Appendix I yes or no on each line, and sign it." },
+          { id: "cdp", show: !files.cdp, label: "Register BORABORA INTERACTIVE LTD on Find a Tender, create a share code for this tender, and attach the code or the PDF. In-tend will not take the return without one of them." }
+        ].filter((item) => item.show);
+      }
+      function showGaps() {
+        const open = blockers();
+        $("gap-label").textContent = open.length ? `Still to sort before that · ${open.length}` : "Still to sort before that";
+        $("gaps").innerHTML = open.length
+          ? open.map((item) => `<li><a data-jump="${item.id}" href="#${item.id}">${escapeHtml(item.label)}</a></li>`).join("")
+          : `<li>Nothing on this page is still blank. Do the five steps above, on In-tend, before noon UK on Monday.</li>`;
+      }
+      function ready(item) {
+        if (item.kind === "file") return Boolean(files[item.id]);
+        return !unfinished(answer(item).text) && !(item.limit && answer(item).text.length > 256);
       }
       function gap(item) {
         if (item.kind === "file") return files[item.id] ? files[item.id].name : item.detail;
-        if (item.needs && item.needs.length && !isDone(item)) return item.needs.join(". ");
+        if (ready(item)) return "Ready to copy";
+        if (item.needs && item.needs.length) return item.needs.join(". ");
         return item.ask;
       }
       function row(item) {
         const current = answer(item);
-        const done = isDone(item);
         const count = item.limit ? `<p class="${current.text.length > 256 ? "over" : "gap"}" data-count="${item.id}">${current.text.length} / 256 characters</p>` : "";
         const field = item.kind === "file"
           ? `<div class="actions"><label class="file">Attach<input type="file" data-file="${item.id}" /></label>${files[item.id] ? `<span class="held">${escapeHtml(files[item.id].name)}</span><button class="button" type="button" data-get="${item.id}">Download</button><button class="button" type="button" data-clear="${item.id}">Remove</button>` : ""}</div>`
           : `<textarea data-text="${item.id}" aria-label="${escapeHtml(item.title)}">${escapeHtml(current.text)}</textarea>${count}<div class="actions"><button class="button" type="button" data-copy="${item.id}">Copy answer</button></div>`;
-        return `<article class="row" data-id="${item.id}">
-          <div class="line ${done ? "done" : ""}">
-            <input class="box" type="checkbox" data-done="${item.id}" ${done ? "checked" : ""} aria-label="Done: ${escapeHtml(item.title)}" />
-            <button class="title" type="button"><span class="name">${escapeHtml(item.title)}</span><span class="gap">${escapeHtml(gap(item))}</span></button>
+        return `<article class="row" id="${item.id}" data-id="${item.id}">
+          <div class="line">
+            <button class="title" type="button"><span class="name ${ready(item) ? "ready" : ""}">${escapeHtml(item.title)}</span><span class="gap">${escapeHtml(gap(item))}</span></button>
           </div>
           <div class="body">${item.note ? `<p class="gap">${escapeHtml(item.note)}</p>` : ""}${field}</div>
         </article>`;
       }
       function pile(list) {
-        if (!list.length) return "";
         return [
-          ["Documents", list.filter((item) => item.kind === "file")],
-          ["Questionnaire", list.filter((item) => item.kind === "question")],
-          ["Written response", list.filter((item) => item.kind === "answer")],
+          ["Paste these into the portal questionnaire", list.filter((item) => item.kind === "question")],
+          ["Upload these files", list.filter((item) => item.kind === "file")],
+          ["Put these in the written response", list.filter((item) => item.kind === "answer")]
         ].filter((entry) => entry[1].length).map(([name, rows]) => `<p class="group">${name}</p>${rows.map(row).join("")}`).join("");
       }
+      function deadlineLine() {
+        const deadline = new Date(seed.deadline);
+        const uk = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(deadline);
+        const here = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Bratislava", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(deadline);
+        return `A motion design system for the existing BFI Player brand. Reference ${seed.ref}. Submit by ${uk} UK time, which is ${here} in Bratislava. You do that on In-tend. This page does not.`;
+      }
       function render() {
-        const list = items();
-        const open = list.filter((item) => !isDone(item));
-        const done = list.filter((item) => isDone(item));
-        $("open-label").textContent = open.length ? `Still to do · ${open.length}` : "Still to do";
-        $("done-label").textContent = done.length ? `Ready · ${done.length}` : "Ready";
-        $("open").innerHTML = pile(open) || `<p class="gap">Nothing left on this list.</p>`;
-        $("done").innerHTML = pile(done) || `<p class="gap">Nothing ticked yet.</p>`;
-        $("lede").textContent = "Motion design system and brand toolkit for the existing BFI Player brand. Reference " + seed.ref + ". Upload by Monday 7 December 2026 at noon UK. Quality is 80% of the mark and price is 20%. Without two streaming or broadcast projects from the last five years, the BFI can set the bid aside.";
-        $("portal").href = seed.portal;
+        $("lede").textContent = deadlineLine();
+        $("work").innerHTML = pile(items());
+        showGaps();
       }
       function countdown() {
         const diff = new Date(seed.deadline).getTime() - Date.now();
         if (diff <= 0) { $("clock").textContent = "Deadline passed"; return; }
         const hours = Math.floor(diff / 36e5);
-        $("clock").textContent = Math.floor(hours / 24) + " days " + (hours % 24) + " hours";
+        const days = Math.floor(hours / 24);
+        $("clock").textContent = (days ? days + " days " : "") + (hours % 24) + " hours to noon UK";
       }
       document.body.addEventListener("click", async (event) => {
-        const doneBox = event.target.closest("[data-done]");
-        if (doneBox) {
-          state.done[doneBox.dataset.done] = doneBox.checked;
-          save();
-          render();
+        const jump = event.target.closest("[data-jump]");
+        if (jump) {
+          const row = document.getElementById(jump.dataset.jump);
+          if (row) row.classList.add("open");
           return;
         }
         const copy = event.target.closest("[data-copy]");
         if (copy) {
-          const item = items().find((entry) => entry.id === copy.dataset.copy);
+          const item = byId(copy.dataset.copy);
           await navigator.clipboard.writeText(answer(item).text);
           copy.textContent = "Copied";
           return;
@@ -202,8 +280,6 @@
             tx.onerror = () => reject(tx.error);
           });
           delete files[clear.dataset.clear];
-          state.done[clear.dataset.clear] = false;
-          save();
           render();
           return;
         }
@@ -225,7 +301,7 @@
       document.body.addEventListener("input", (event) => {
         const field = event.target.closest("[data-text]");
         if (!field) return;
-        const item = items().find((entry) => entry.id === field.dataset.text);
+        const item = byId(field.dataset.text);
         const current = answer(item);
         current.text = field.value;
         state.answers[item.id] = current;
@@ -235,6 +311,9 @@
           count.textContent = current.text.length + " / 256 characters";
           count.className = current.text.length > 256 ? "over" : "gap";
         }
+        const name = field.closest(".row").querySelector(".name");
+        name.classList.toggle("ready", ready(item));
+        showGaps();
       });
       document.body.addEventListener("change", async (event) => {
         const input = event.target.closest("[data-file]");
@@ -249,12 +328,10 @@
           tx.onerror = () => reject(tx.error);
         });
         files[input.dataset.file] = record;
-        state.done[input.dataset.file] = true;
-        save();
         render();
       });
 
-      fetch("./bfi-seed.json").then((response) => response.json()).then(async (payload) => {
+      fetch("./bfi-seed.json").then((response) => response.json()).then((payload) => {
         seed = payload;
         load();
         render();
