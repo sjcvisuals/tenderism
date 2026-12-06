@@ -243,7 +243,7 @@
       "title": "Acceptance of the terms",
       "method": "Mandatory",
       "ask": "Accept Appendix F, or send comments. No answer is treated as acceptance.",
-      "note": "See the contract note at the top. Comments belong in this answer, not after an offer is made.",
+      "note": "A director decides this. Saying nothing is acceptance. A comment after the award can lose the offer, so it has to be written here, before Monday. New work, including the source files, is assigned to the BFI on payment and moral rights are waived. Existing studio intellectual property stays the studio’s and is licensed so the deliverables can be used. The BFI can end the contract on one month’s notice. Liability is capped at £500,000 except for death, injury and fraud. BFI material must not be used to train an AI model. The questionnaire asks for public liability of £2 million and professional indemnity of £500,000. The agreement template also states public liability of £5 million and professional indemnity of £2 million. Employers’ liability is £5 million in both. If the company will not commit to the higher figures, say so in this answer.",
       "needs": ["A director’s acceptance, or the comments they actually want made"],
       "draft": ""
     },
