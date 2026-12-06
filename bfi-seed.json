@@ -222,7 +222,7 @@
       "title": "Data security accreditations",
       "method": "Mandatory",
       "ask": "ISO 27001, Cyber Essentials, or whatever is actually held.",
-      "note": "Nothing is on file for BORABORA INTERACTIVE LTD. A public search does not show ISO 27001 or Cyber Essentials for the Ltd, the GmbH, or the studio. Other companies named Bora do hold ISO 27001. They are not this supplier. Replace this only if a certificate actually names the UK company.",
+      "note": "Answer None. The question asks what is held now. It is not the test that can set the bid aside, and it does not ask for a promise to obtain one. Do not buy ISO 27001 or Cyber Essentials for Monday. A certificate would have to be issued already, in BORABORA INTERACTIVE LTD’s name. Nothing is on file, and a public search does not show one for the Ltd, the GmbH, or the studio. Other companies named Bora do hold ISO 27001. They are not this supplier.",
       "needs": ["The certificates, or a confirmation there are none"],
       "draft": "None."
     },
