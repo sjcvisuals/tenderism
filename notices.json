@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-07T08:02:01.612Z",
+  "generatedAt": "2026-12-08T01:57:23.506Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
-    {
-      "id": "fts-ocds-h6vhtk-07b94c",
-      "ocid": "ocds-h6vhtk-07b94c",
-      "source": "find-a-tender",
-      "title": "BFI Player Motion Design System and Brand Toolkit",
-      "buyer": "British Film Institute",
-      "description": "BFI Player has an established visual identity and style guide, but limited guidance on how that identity should behave across motion and audiovisual communications.\nAs audiovisual content is becoming an increasingly important part of how audiences discover, engage with, and recognise BFI Player, we are looking to evolve our existing brand framework into a codified motion design system and audiovisual toolkit.\nWe are seeking a creative partner to define how the existing BFI Player brand behaves in motion, translating into a practical system of assets, templates and guidance that can be applied consistently across future marketing, product, and partner activity.",
-      "value": 35000,
-      "deadline": "2026-12-07T12:00:00+00:00",
-      "clarificationDeadline": "2026-11-30T12:00:00+00:00",
-      "region": "LONDON, UKI31, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/106993-2026",
-      "stage": "tender",
-      "lots": [],
-      "score": 72,
-      "verdict": "go",
-      "reasons": [
-        "Reads as studio work: motion design, creative partner, audiovisual."
-      ],
-      "priority": 2,
-      "publishedAt": "2026-11-11T10:41:54Z"
-    },
     {
       "id": "fts-ocds-h6vhtk-07b7e5",
       "ocid": "ocds-h6vhtk-07b7e5",
@@ -257,6 +235,29 @@
       ],
       "priority": 0,
       "publishedAt": "2026-11-30T16:00:12Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07ccbe",
+      "ocid": "ocds-h6vhtk-07ccbe",
+      "source": "find-a-tender",
+      "title": "Ramsgate Clock House Fit out Design and Interpretation Consultant",
+      "buyer": "Thanet District Council",
+      "description": "Thanet District Council is seeking an experienced multidisciplinary Exhibition and Interpretation Design team to transform the Ramsgate Clock House into an engaging and inspiring exhibition space that brings its rich museum collection to life, telling its unique stories. As a Grade II* Listed landmark and a vital catalyst for local heritage-led regeneration, the Clock House has been through a refurbishment, including sensitive restoration. This next phase of robust community co-curation, and exceptional design standards across RIBA Stages 2 to 7 will reactivate this iconic harbourside building into a sustainable, accessible, and vibrant cultural hub for residents and visitors.\nThanet District Council is now seeking to appoint an Exhibition Design and Interpretation Consultant to develop designs for permanent and temporary gallery spaces, including spatial design, interpretative strategy, concepts for interactives (physical and digital), proposals for digital media and graphic development for all the museum gallery spaces.\nThe Contract is anticipated to commence upon 8 March 2027 and will continue for a period of two years and 11 months, unless terminated in accordance with the Conditions of the Contract. (12 Months for the Development Stage, with 1 year 11 months for the Delivery Phase, commencing in August 2028 and finishing in January 2030).\nPlease note that part of this contract is subject to National Heritage Lottery Fund award and timescales, and a break clause has been included at the end of RIBA Stage 3. Progression from the Development Phase (RIBA Stages 2–3) to the Delivery Phase (RIBA Stages 4–7) is subject to the successful submission and approval of the Round Two application to the National Lottery Heritage Fund (NLHF) and receipt of formal permission to start. The council reserves the right to exercise a break clause between the end of February and August 2028, following the completion of RIBA Stage 3. This break clause allows the council to review project costs, confirm listed building consent requirements, and secure formal NLHF delivery stage confirmation. Subsequent RIBA Stages 4 to 7 are entirely dependent upon the Consultant's receipt of a written Notice to Proceed from the council. Should funding or formal project approval not be secured within this window, the contract relating to the Delivery Phase shall cease, and no further works or associated fees for Stages 4 to 7 shall be incurred.\nImportant Information: All procurement documents are attached to this notice and available for suppliers to download and complete according to instructions contained.\nThe procurement process will be undertaken on the basis of formal quotations. Evaluation will be on the basis of criteria and methodology as set out in the Invitation to Tender document.\nAny clarifications or questions must be submitted via the Message area of the Kent Business Portal by no later than 14.00hrs on 13 January 2026.\nCompleted tender documents must be submitted electronically via the Kent Business Portal by no later than 14.00hrs on 20 January 2026.\nFor more information about this opportunity, please visit the eSourcing portal at:\nhttps://www.kentbusinessportal.org.uk/tenders/UK-UK-Margate:-Signage./HZUH3HR3S3\nTo respond to this opportunity, please click here:\nhttps://www.kentbusinessportal.org.uk/respond/HZUH3HR3S3",
+      "value": 148949,
+      "deadline": "2027-01-20T14:00:00+00:00",
+      "clarificationDeadline": "2027-01-13T14:00:00+00:00",
+      "region": "UKJ44, United Kingdom · Margate, UKJ44, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/115814-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 96,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: interpretation, exhibition design, exhibition.",
+        "The title reads as advice or a written plan. Confirm there is something to design and install."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-07T16:59:37Z"
     },
     {
       "id": "fts-ocds-h6vhtk-069744",
