@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:57:23.506Z",
+  "generatedAt": "2026-12-08T18:16:43.941Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
     {
@@ -162,6 +162,50 @@
       "publishedAt": "2026-12-01T14:36:16Z"
     },
     {
+      "id": "fts-ocds-h6vhtk-07cd8d",
+      "ocid": "ocds-h6vhtk-07cd8d",
+      "source": "find-a-tender",
+      "title": "Interpretation and Exhibition Designer",
+      "buyer": "ROYAL ARTILLERY MUSEUM",
+      "description": "The Royal Artillery Museum (RAM) tells the story of artillery and its human impact.\nWe are seeking expressions of interest from suitably qualified and experienced Interpretation and Exhibition designers for our Guns on the Plain project at Larkhill, Salisbury. The appointment will support the creation of a sustainable, purpose-built museum and collection centre that reconnects our nationally significant collection with both the Royal Artillery and a broad public audience, as well as with our surroundings on Salisbury Plain, where Gunners have trained for over 125 years.\nThe National Lottery Heritage Fund has awarded a grant to support the Development Phase of the project, and a Stage 2 application will be submitted in due course.\nThe appointment is expected to encompass interpretation planning, narrative and content development, visitor experience, permanent and temporary exhibition design, collection interpretation, digital engagement, external interpretation and exhibition delivery. It will cover the Development Phase, with potential continuation through the Delivery Phase, subject to funding, approvals and satisfactory performance.\nFurther details are in the Expression of Interest pdf document.",
+      "value": 80000,
+      "deadline": "2026-12-22T12:00:00Z",
+      "clarificationDeadline": null,
+      "region": "UKK15, United Kingdom · Salisbury, UKK15, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/116183-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 96,
+      "verdict": "go",
+      "reasons": [
+        "Reads as studio work: interpretation, exhibition, visitor experience."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-08T14:58:36Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07cd62",
+      "ocid": "ocds-h6vhtk-07cd62",
+      "source": "find-a-tender",
+      "title": "Architect",
+      "buyer": "ROYAL ARTILLERY MUSEUM",
+      "description": "The Royal Artillery Museum (RAM) is seeking expressions of interest from suitably qualified and experienced architectural practices for appointment as Project Architect and Lead Designer for the 'Guns on the Plain' development project. The project will create a sustainable, purpose-built museum and collection centre on land to the east of the Larkhill Artillery Barracks, returning RAM's nationally significant collection to public access and reconnecting it with the home of the Royal Artillery.\nThis appointment will cover the Development phase at RIBA Stages 2 and 3, with the potential to continue through the Delivery phase RIBA Stages 4 to 7. Progression beyond RIBA Stage 3 will be subject to a successful National Lottery Heritage Fund (NLHF) Delivery Phase application in November 2027, other funding and approvals, and satisfactory performance under the Development appointment.\nFurther details, including the scope of services, are in the Expression of Interest pdf document.",
+      "value": 152750,
+      "deadline": "2026-12-22T12:00:00Z",
+      "clarificationDeadline": null,
+      "region": "UKK15, United Kingdom · Salisbury, UKK15, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/116104-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 44,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: lead designer, museum."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-08T13:38:19Z"
+    },
+    {
       "id": "fts-ocds-h6vhtk-07c68a",
       "ocid": "ocds-h6vhtk-07c68a",
       "source": "find-a-tender",
@@ -265,12 +309,12 @@
       "source": "find-a-tender",
       "title": "NHM150 Prehistoric Animatronics",
       "buyer": "Natural History Museum",
-      "description": "As part of the NHM150 programme, the Natural History Museum (NHM) is procuring a contractor to design, manufacture, deliver and install up to 4 showpiece animatronics, representing prehistoric creatures, in a new gallery to open in November 2028.\nThe Dinosaur Experience gallery(working title) will be an innovative flagship creative dinosaur and prehistoric creature themed experience space at the NHM, reflecting modern museum priorities and opportunities by combining spectacle, educational and commercial activity in innovative ways.\nIn order to participate in this tender, all interested suppliers must sign and return the NDA contained in the SQ stage. Once this has been received suppliers will be added to the Tenderbox with the full tender documentation. It is anticipated that the tender documents will be made available by the 7th December.\nFor more information about this opportunity, please visit the eSourcing portal at:\nhttps://www.delta-esourcing.com/tenders/UK-UK-London:-Scale-models./6SJ7KB2B6M\nTo respond to this opportunity, please click here:\nhttps://www.delta-esourcing.com/respond/6SJ7KB2B6M",
-      "value": 550000,
+      "description": "As part of the NHM150 programme, the Natural History Museum (NHM) is procuring a contractor to design, manufacture, deliver and install up to 4 showpiece animatronics, representing prehistoric creatures, in a new gallery to open in November 2028.\nThe Dinosaur Experience gallery(working title) will be an innovative flagship creative dinosaur and prehistoric creature themed experience space at the NHM, reflecting modern museum priorities and opportunities by combining spectacle, educational and commercial activity in innovative ways.\nIn order to participate in this tender, all interested suppliers must sign and return the NDA contained in the SQ stage. Once this has been received suppliers will be added to the Tenderbox with the full tender documentation. It is anticipated that the tender documents will be made available by the 7th December.",
+      "value": 450000,
       "deadline": "2027-01-25T12:00:00+00:00",
       "clarificationDeadline": "2027-01-06T12:00:00+00:00",
       "region": "UKI, United Kingdom · London, UKI33, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/114105-2026",
+      "url": "https://www.find-tender.service.gov.uk/Notice/115797-2026",
       "stage": "tender",
       "lots": [],
       "score": 44,
@@ -279,7 +323,7 @@
         "Reads as studio work: gallery, museum."
       ],
       "priority": 0,
-      "publishedAt": "2026-12-02T13:08:42Z"
+      "publishedAt": "2026-12-07T16:39:30Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07c72a",
@@ -370,51 +414,6 @@
       ],
       "priority": 0,
       "publishedAt": "2026-12-03T12:19:39Z"
-    },
-    {
-      "id": "fts-ocds-h6vhtk-07c928",
-      "ocid": "ocds-h6vhtk-07c928",
-      "source": "find-a-tender",
-      "title": "Counter Uncrewed System Immersive Training Capability- RFI",
-      "buyer": "Ministry of Defence",
-      "description": "REQUEST FOR INFORMATION (RFI)\n Counter Uncrewed Aircraft System (C-UAS) Immersive Training Capability\nAuthority: Ministry of Defence (MOD)\nReference: CSOC (Cyber Security Operations Centre) Technology Market Engagement RFI Project CONDOR Market Engagement RFI\nIssue Date: 2nd December 2026\nResponse Deadline: 4th January 2027\nCounter Uncrewed Aircraft System (C-UAS) Immersive Training Capability\n1.\t1. INTRODUCTION\nThe Ministry of Defence (MOD) is seeking information from suppliers regarding immersive training capabilities that may support the delivery of Counter Uncrewed Aircraft System (C-UAS) training within Defence.\nThe purpose of this Request for Information (RFI) is to improve the Authority's understanding of currently available commercial solutions, market maturity, delivery models, implementation approaches and associated costs relating to immersive C-UAS training.\nThe Authority is interested in commercially available capabilities that can provide realistic, immersive and repeatable training environments to support the development of individual and small team C-UAS skills.\nThis RFI is issued solely for information gathering and market engagement purposes. It does not constitute a call for competition, invitation to tender, request for quotation or commitment by the Authority to undertake any future procurement activity.\n2.\t2. BACKGROUND\nProject CONDOR is exploring options for the provision of an immersive C-UAS training capability to bridge the gap between classroom instruction and live training.\nThe Authority is interested in capabilities capable of supporting:\n•\tDetection and recognition of uncrewed aircraft threats\n•\tThreat assessment and prioritisation\n•\tTeam decision making and coordination\n•\tSimulated C-UAS responses\n•\tInstructor-led learning and performance review\n•\tProgressive and repeatable training scenarios\nThe Authority's initial requirement is for a supplier supported training service deliverable at United Kingdom Defence locations.\nThe Authority welcomes responses from suppliers offering:\n•\tVirtual Reality (VR)\n•\tAugmented Reality (AR)\n•\tMixed Reality (MR)\n•\tHybrid XR solutions\n•\tDome or projection-based immersive systems\n•\tOther immersive training technologies capable of meeting the objectives described within this RFI\nThe Authority is primarily interested in Commercial Off the Shelf (COTS) capabilities already in operational use or training service.\n3.\t3. MARKET ENGAGEMENT OBJECTIVES\nThe Authority wishes to:\n•\tUnderstand the maturity of immersive training technologies.\n•\tIdentify existing C-UAS training capabilities.\n•\tUnderstand how immersive technologies can support section-level C-UAS training.\n•\tAssess achievable deployment and implementation timescales.\n•\tUnderstand scaling options for larger training audiences.\n•\tUnderstand support, maintenance, and development models.\n•\tUnderstand security, accreditation and assurance implications.\n•\tInform future requirement development and commercial strategy.\n4.\t4. IMPORTANT INFORMATION\nParticipation is voluntary.\nThe Authority reserves the right:\n•\tTo take no further action.\n•\tTo undertake further market engagement.\n•\tTo conduct demonstrations or workshops.\n•\tTo initiate a future procurement.\n•\tNot to proceed with any procurement activity.\nInformation supplied in response to this RFI shall be used solely to support market analysis, business planning and requirement development.\nParticipation in this market engagement will not provide any advantage in any future procurement.\nThe Authority is conducting this engagement in accordance with the market engagement provisions contained within the Procurement Act 2023.\n5.\t5. RESPONSE REQUIREMENTS AND TIMETABLE\nActivity\tDate\nPublication of RFI\t27th November 2026\nDeadline for\nRFI responses\t4th January 2027\nNo Clarification Period\nNo formal clarification will be provided as part of this exercise. Suppliers are responsible for reviewing the documentation and submitting a complete response by the deadline. Responses will be e",
-      "value": 0,
-      "deadline": null,
-      "clarificationDeadline": null,
-      "region": "Bristol, UKK12, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/114171-2026",
-      "stage": "planning",
-      "lots": [],
-      "score": 72,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: immersive, augmented reality, virtual reality.",
-        "The published value sits under the studio's usual minimum."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-02T14:17:41Z"
-    },
-    {
-      "id": "fts-ocds-h6vhtk-07c8ac",
-      "ocid": "ocds-h6vhtk-07c8ac",
-      "source": "find-a-tender",
-      "title": "AT1520 3rd Floor Apex House Refurbishment",
-      "buyer": "Luton Council",
-      "description": "The council is looking to refurbish the 3rd floor of Apex house into dedicated training facilities; with a flexible space for employee engagement and immersive learning activities.",
-      "value": 750000,
-      "deadline": null,
-      "clarificationDeadline": null,
-      "region": "UK, United Kingdom · Luton, UKH21, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/113974-2026",
-      "stage": "planning",
-      "lots": [],
-      "score": 36,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: immersive."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-02T10:52:20Z"
     }
   ]
 }
