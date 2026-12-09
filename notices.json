@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:48:00.479Z",
+  "generatedAt": "2026-12-09T20:51:35.412Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
     {
@@ -304,6 +304,38 @@
       "publishedAt": "2026-12-07T16:59:37Z"
     },
     {
+      "id": "fts-ocds-h6vhtk-07ce27",
+      "ocid": "ocds-h6vhtk-07ce27",
+      "source": "find-a-tender",
+      "title": "Provision of Display (Exhibition and Signage) Services",
+      "buyer": "Bristol City Council",
+      "description": "Provision of Display (Exhibition and Signage) Services. The project would be split into 2 LOTS:-\nLOT 1 - Signage and wayfinding\nLOT 2 - Exhibition and display production\nBristol City Council are looking to appoint maximum of 3 successful bidders for LOT 1 and 3 successful bidders for LOT 2.",
+      "value": 9160000,
+      "deadline": "2027-01-22T12:00:00Z",
+      "clarificationDeadline": "2027-01-15T12:00:00Z",
+      "region": "UKK, United Kingdom · Bristol, UKK11, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/116470-2026",
+      "stage": "tender",
+      "lots": [
+        {
+          "title": "Signage and Wayfinding",
+          "description": "Lot 1 covers the production, supply, delivery and installation of signage and wayfinding solutions for indoor and outdoor environments.\nTypical requirements may include:\n•\twayfinding and directional signage\n•\tinformation and interpretation signage\n•\tpublic realm and open space signage\n•\tbuilding signage\n•\tplaques and commemorative displays\n•\ttemporary and permanent signage solutions\n•\tassociated installation, maintenance and replacement services\nSuppliers appointed to this Lot should be capable of supporting projects ranging from individual signage items through to larger wayfinding and interpretation schemes"
+        },
+        {
+          "title": "Exhibition and display production",
+          "description": "Lot 2 covers the production, supply, delivery and installation of exhibition and display solutions for indoor and outdoor environments.\nTypical requirements may include:\n•\texhibitions and exhibition graphics\n•\tdisplay and interpretation graphics\n•\tconsultation and engagement displays\n•\tvinyl applications\n•\tevent and promotional displays\n•\tassociated installation, removal and replacement services\nSuppliers appointed to this Lot should be capable of supporting projects ranging from simple display materials through to complex exhibition and interpretation projects requiring project planning, fabrication and installation."
+        }
+      ],
+      "score": 64,
+      "verdict": "go",
+      "reasons": [
+        "Reads as studio work: exhibition, interpretation, wayfinding.",
+        "The published value is above the studio's usual band. Check whether it is a framework, not one job."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-09T10:54:51Z"
+    },
+    {
       "id": "fts-ocds-h6vhtk-069744",
       "ocid": "ocds-h6vhtk-069744",
       "source": "find-a-tender",
@@ -371,6 +403,29 @@
       "publishedAt": "2026-12-04T19:02:12Z"
     },
     {
+      "id": "fts-ocds-h6vhtk-07ce5b",
+      "ocid": "ocds-h6vhtk-07ce5b",
+      "source": "find-a-tender",
+      "title": "Market Engagement Event for a Delivery Partner for Pop-up Palaces: Historic Royal Palaces’ new primary schools outreach programme",
+      "buyer": "Historic Royal Palaces",
+      "description": "Historic Royal Palaces (HRP) is a registered charity, responsible for the care, conservation, and presentation of HM Tower of London (TOL), Hampton Court Palace (HCP), Kensington Palace State Apartments, (KP) the Banqueting House at Whitehall (BH), Kew Palace (KEW) and Hillsborough Castle and Gardens, (HCG) the official residence of HM The King in Northern Ireland and residence of the Secretary of State for Northern Ireland. The palaces are the setting for the stories that shapes us all, and we’re bringing them to people in ways that mean more to them. We want everyone to find themselves in the spaces and stories we share.\nHRP derives its income principally from admissions, retail, licensing, commercial events, sponsorship and support from donors and members.\nWe intend to run a tender process for the appointment of a Delivery Partner for Pop-up Palaces: Historic Royal Palaces’ new primary schools outreach programme, with the intention of establishing a framework agreement. We anticipate for this tender process to commence in January 2027 for contract award in July 2027.\nHRP is seeking a specialist delivery partner for Pop-up Palaces, an ambitious new primary school outreach programme that brings the stories of our palaces directly into schools through a 360° short immersive film in a mobile dome and follow on workshops delivered by trained costumed practitioners.\nThis programme commenced in January 2026, and an initial test experience has already been developed and will be tested with 5 schools local to Hampton Court Palace from January – April 2027 with our current Creative Partner. We are now seeking a longer-term delivery partner to take on touring and delivery of the programme across an initial two-year duration, starting with the West Midlands during the 2027/28 academic year.\nSubject to the success of the 2-year pilot, the successful supplier would have the opportunity to work with us to expand the programme's reach, develop new content and experiences, and help shape its long-term growth across the UK, for an additional three years.\nWe are particularly interested in hearing from organisations that:\nSpecialise in theatre-in-education for primary-aged audiences.\nHave extensive experience of delivering high-quality programmes in school settings.\nHave experience managing and delivering school-based programmes across multiple locations or regions, including logistics, school bookings and stakeholder communications.\nAre excited by the opportunity to help build and expand a new national outreach programme.\nPlease note that the estimated value of £2,010,000, excluding VAT, reflects the potential value of the framework agreement over its full five-year term. This is based on an initial two-year period with the potential to extend for up to a further three years, subject to the success of the programme.",
+      "value": 2010000,
+      "deadline": null,
+      "clarificationDeadline": null,
+      "region": "UK, United Kingdom · East Molesey, UKI75, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/116577-2026",
+      "stage": "planning",
+      "lots": [],
+      "score": 58,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: creative partner, immersive.",
+        "The published value is above the studio's usual band. Check whether it is a framework, not one job."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-09T12:41:55Z"
+    },
+    {
       "id": "fts-ocds-h6vhtk-07cb6e",
       "ocid": "ocds-h6vhtk-07cb6e",
       "source": "find-a-tender",
@@ -391,29 +446,6 @@
       ],
       "priority": 0,
       "publishedAt": "2026-12-04T14:46:04Z"
-    },
-    {
-      "id": "fts-ocds-h6vhtk-07ca16",
-      "ocid": "ocds-h6vhtk-07ca16",
-      "source": "find-a-tender",
-      "title": "BST Hyde Park Event Organiser",
-      "buyer": "TRP Trading Company Limited",
-      "description": "TRP anticipates conducting a procurement to identify an Event Organiser to manage and deliver the BST Hyde Park music festival from summer 2029 until summer 2036 (extendable to summer 2039). Any contract entered into by TRP will be a concession contract for light-touch services.\nThe Event Organiser, which will have a proven track record in delivering major outdoor music events, will manage the provision and development of the programme for BST. The programme will consist of a series of concerts each year headlined by world-class artists. In addition, the partner will organise and provide an ‘Open House’ series of free-to-enter mid-week activities as part of BST. The management consists of the stagings of the concerts and the provision of the BST site, including, amongst other things, fencing, technology, sanitary facilities, and food and beverage provision.\nTRP's core priorities from the contract are to:\n1. Deliver world-class summer concerts and exceptional audience experiences\n2. Achieve long-term commercial success, resilience and sustainable growth\n3. Celebrate BST Hyde Park’s unique identity\n4. Deliver positive community impact and social good\n5. Deliver a sustainable and environmentally responsible event and protect Hyde Park\n6. Drive innovation, growth and continuous improvement\nTRP seeks a bold and original visual identity for the BST event site that delivers a distinctive and memorable customer experience. This will require capital investment by the Event Organiser. Every element of the site should feel intentionally connected, with innovative infrastructure, design features and customer touchpoints working together to create a cohesive environment and clearly communicate a compelling event narrative. The look and feel should complement both the BST Hyde Park brand and the event vision, reinforcing its position as one of the world's most iconic live music destinations. The site should inspire exploration and discovery, while consistently delivering a premium experience that feels welcoming, high quality and uniquely BST Hyde Park.\nAt this early stage, TRP is unable to give an estimated value of the arrangement; however, it will do so in any Tender Notice that is published.\nFor more information about this opportunity, please visit the eSourcing portal at:\nhttps://www.delta-esourcing.com/tenders/UK-UK-London:-Event-services./4T296X768G\nTo respond to this opportunity, please click here:\nhttps://www.delta-esourcing.com/respond/4T296X768G",
-      "value": 0,
-      "deadline": null,
-      "clarificationDeadline": null,
-      "region": "UKI, United Kingdom · London, UKI32, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/114601-2026",
-      "stage": "planning",
-      "lots": [],
-      "score": 46,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: festival.",
-        "The published value sits under the studio's usual minimum."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-03T12:19:39Z"
     }
   ]
 }
