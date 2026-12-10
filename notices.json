@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:51:35.412Z",
+  "generatedAt": "2026-12-10T14:26:08.366Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
     {
@@ -78,10 +78,10 @@
       "buyer": "Science Museum Group",
       "description": "Station Hall is a grade II listed building and permanent exhibition space. Following extensive construction works and a new permanent exhibition, the gallery re-opened in September 2025. We want to evaluate how well the redeveloped Station Hall meets its aims and intended outcomes, understand visitor responses and identify priorities for future development. The research will have two strands:\n•\tSummative evaluation of the existing exhibition and visitor experience.\n•\tFront-end research to inform future public programme activities and interactive exhibits.\nFindings should help identify gaps in the current visitor offer and support the museum’s audience growth. The evaluation should encompass responses to the content, interpretive methods and spatial environment of the galleries. The soundscape, gallery interpretation and engagement activities should have particular attention paid to them.",
       "value": 30000,
-      "deadline": "2026-12-18T23:59:59+00:00",
-      "clarificationDeadline": null,
+      "deadline": "2026-12-18T17:00:00+00:00",
+      "clarificationDeadline": "2026-12-11T17:00:00+00:00",
       "region": "London, UKI33, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/112826-2026",
+      "url": "https://www.find-tender.service.gov.uk/Notice/116931-2026",
       "stage": "tender",
       "lots": [],
       "score": 96,
@@ -91,7 +91,7 @@
         "The title reads as advice or a written plan. Confirm there is something to design and install."
       ],
       "priority": 4,
-      "publishedAt": "2026-11-28T12:24:38Z"
+      "publishedAt": "2026-12-10T10:27:07Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07c63b",
@@ -237,6 +237,50 @@
       "publishedAt": "2026-11-30T11:57:16Z"
     },
     {
+      "id": "fts-ocds-h6vhtk-07cf28",
+      "ocid": "ocds-h6vhtk-07cf28",
+      "source": "find-a-tender",
+      "title": "Tender 76/2026 - Provision of Certified Security Personnel at Kilbroney, Castlewellan and Delamont Caravan Parks, 2027 to 2030",
+      "buyer": "Newry, Mourne and Down District Council (NMD)",
+      "description": "The Council-managed caravan parks at Kilbroney Park, Castlewellan Forest Park and Delamont Country Park are key components of the district’s tourism offering. It is essential that these facilities reflect the highest standards of quality, safety and visitor experience, representing both the Council and the wider district positively. Central to achieving this is the provision of suitably trained, experienced and SIA-licensed security personnel to maintain safe, secure and welcoming holiday environments.",
+      "value": 480000,
+      "deadline": "2027-01-13T12:00:00Z",
+      "clarificationDeadline": "2027-01-06T12:00:00Z",
+      "region": "UK, United Kingdom · Newry, UKN08, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/116958-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 38,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: visitor experience."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-10T10:57:04Z"
+    },
+    {
+      "id": "cf-ocds-b5fd17-285294d8-0469-4c8c-a09f-f8fbd1fbf098",
+      "ocid": "ocds-b5fd17-285294d8-0469-4c8c-a09f-f8fbd1fbf098",
+      "source": "contracts-finder",
+      "title": "CA18810 - Tender 76/2026 - Provision of Certified Security Personnel at Kilbroney, Castlewellan and Delamont Caravan Parks, 2027 to 2030",
+      "buyer": "Newry, Mourne and Down District Council (NMD)",
+      "description": "The Council-managed caravan parks at Kilbroney Park, Castlewellan Forest Park and Delamont Country Park are key components of the district's tourism offering. It is essential that these facilities reflect the highest standards of quality, safety and visitor experience, representing both the Council and the wider district positively. Central to achieving this is the provision of suitably trained, experienced and SIA-licensed security personnel to maintain safe, secure and welcoming holiday environments.\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18810.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18810 as the reason for registration.\n Any queries please contact MultiQuote on 020 3920 8054.",
+      "value": 480000,
+      "deadline": "2027-01-13T12:00:00Z",
+      "clarificationDeadline": null,
+      "region": "United Kingdom · Newry, England",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/2eb89395-4061-4179-90a8-6e9635184742",
+      "stage": "tender",
+      "lots": [],
+      "score": 38,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: visitor experience."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-10T10:57:16Z"
+    },
+    {
       "id": "fts-ocds-h6vhtk-0612f9",
       "ocid": "ocds-h6vhtk-0612f9",
       "source": "find-a-tender",
@@ -364,20 +408,20 @@
       "title": "Costumed Interpretation Service for the Roman Baths",
       "buyer": "Bath & North East Somerset Council",
       "description": "Bath & North East Somerset Council intends to procure a professional Costumed Interpretation Service for the Roman Baths. The service will provide high-quality, historically accurate live interpretation to enhance visitor engagement, learning and the overall visitor experience. The requirement will include costumed character encounters, support for family programming and trails, scheduled first-person performances, development and delivery of a summer family theatre show, and associated training, script development and performance management.\nThe Council is seeking a suitably experienced provider with specialist expertise in professional theatre and performance, historical interpretation, casting and management of performers, and delivering engaging, inclusive experiences within The Roman Baths. The contract is expected to commence on 1 April 2027, for an initial three-year term with the potential to extend for a further two years.",
-      "value": null,
-      "deadline": "2027-02-05T23:59:59Z",
+      "value": 909000,
+      "deadline": "2027-02-05T12:00:00Z",
       "clarificationDeadline": null,
       "region": "UKK1, United Kingdom · Bath, UKK12, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/113257-2026",
-      "stage": "planning",
+      "url": "https://www.find-tender.service.gov.uk/Notice/116880-2026",
+      "stage": "tender",
       "lots": [],
-      "score": 66,
-      "verdict": "review",
+      "score": 74,
+      "verdict": "go",
       "reasons": [
         "Reads as studio work: interpretation, visitor experience."
       ],
       "priority": 0,
-      "publishedAt": "2026-11-30T17:32:24Z"
+      "publishedAt": "2026-12-10T09:05:33Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07cbb5",
