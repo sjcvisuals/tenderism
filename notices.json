@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-10T14:26:08.366Z",
+  "generatedAt": "2026-12-11T09:13:39.873Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
-    {
-      "id": "fts-ocds-h6vhtk-07b7e5",
-      "ocid": "ocds-h6vhtk-07b7e5",
-      "source": "find-a-tender",
-      "title": "NRM Great Hall Visitor Offer - Lead Designer",
-      "buyer": "Science Museum Group",
-      "description": "The Science Museum Group (SMG) is looking to appoint a creative Lead Designer: Exhibition and Graphic Designer to develop and deliver the reinterpretation of the Great Hall; a large permanent gallery space at the National Railway Museum (NRM) in York",
-      "value": 150000,
-      "deadline": "2026-12-10T17:00:00+00:00",
-      "clarificationDeadline": "2026-11-27T17:00:00+00:00",
-      "region": "London, UKI33, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/106364-2026",
-      "stage": "tender",
-      "lots": [],
-      "score": 80,
-      "verdict": "go",
-      "reasons": [
-        "Reads as studio work: lead designer, exhibition, gallery."
-      ],
-      "priority": 3,
-      "publishedAt": "2026-11-09T15:51:49Z"
-    },
     {
       "id": "cf-ocds-b5fd17-960c3f3f-87df-44ff-93ff-1f8113ffcb06",
       "ocid": "ocds-b5fd17-960c3f3f-87df-44ff-93ff-1f8113ffcb06",
@@ -468,28 +446,6 @@
       ],
       "priority": 0,
       "publishedAt": "2026-12-09T12:41:55Z"
-    },
-    {
-      "id": "fts-ocds-h6vhtk-07cb6e",
-      "ocid": "ocds-h6vhtk-07cb6e",
-      "source": "find-a-tender",
-      "title": "EUROs 2028 EVENT Medical Supplier",
-      "buyer": "Newcastle City Council",
-      "description": "Newcastle City Council (NCC) is seeking Expressions of Interest from suitably qualified and experienced organisations capable of planning, managing and delivering event medical services for the UEFA Festival in Newcastle as part of the Host City obligations for the UEFA EURO 2028 tournament.",
-      "value": 395000,
-      "deadline": null,
-      "clarificationDeadline": null,
-      "region": "UKC22, United Kingdom · Newcastle Upon Tyne, UKC22, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/115230-2026",
-      "stage": "planning",
-      "lots": [],
-      "score": 46,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: festival."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-04T14:46:04Z"
     }
   ]
 }
