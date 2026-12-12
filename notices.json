@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:13:39.873Z",
+  "generatedAt": "2026-12-12T05:51:51.312Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
     {
@@ -259,6 +259,54 @@
       "publishedAt": "2026-12-10T10:57:16Z"
     },
     {
+      "id": "fts-ocds-h6vhtk-07d10e",
+      "ocid": "ocds-h6vhtk-07d10e",
+      "source": "find-a-tender",
+      "title": "Welsh and English Translation, Transcription & Interpretation Framework",
+      "buyer": "Senedd Cymru / Welsh Parliament",
+      "description": "Mae Comisiwn y Senedd wrthi’n aildendro ei fframwaith ar gyfer gwasanaethau cyfieithu, trawsgrifio a chyfieithu ar y pryd Cymraeg a Saesneg sydd i'w ddarparu gan ddarparwyr allanol. Mae'r fframwaith wedi'i drefnu’n Lotiau a bydd yn cwmpasu gofynion rheolaidd ac ad hoc ar gyfer ein gofynion cyfieithu ysgrifenedig, cyfieithu ar y pryd, a thrawsgrifio.\n------\nThe Senedd Commission is re-tendering their framework for Welsh and English text translation, transcription & interpretation services to be delivered by external providers. The framework has been Lotted and will cover scheduled and ad-hoc requirements for our written translation, simultaneous interpretation, and transcription requirements.",
+      "value": 1795600,
+      "deadline": "2027-01-14T12:00:00+00:00",
+      "clarificationDeadline": "2027-01-11T12:00:00+00:00",
+      "region": "UKL, United Kingdom · Cardiff, UKL22, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/117833-2026",
+      "stage": "tender",
+      "lots": [
+        {
+          "title": "Cyfieithu ar y pryd (Etholaethol) / Simultaneous interpretation (Constituency)",
+          "description": "Ceisiadau cyfieithu ar y pryd o’r Gymraeg i’r Saesneg a gomisiynir ar gyfer Aelodau o’r Senedd ar gyfer cyfarfodydd a digwyddiadau etholaethol a chyfarfodydd a digwyddiadau amhleidiol eraill.\n-----\nWelsh to English interpretation commissioned for Members of the Senedd for non-party-political constituency meetings and events and other external, non-party-political meetings and events."
+        },
+        {
+          "title": "Cyfieithu ar y pryd (cyfarfodydd a digwyddiadau'r Senedd) / Simultaneous interpretation (Senedd Meetings and Events)",
+          "description": "Ceisiadau cyfieithu ar y pryd o’r Gymraeg i’r Saesneg a gomisiynir gan y Gwasanaeth ar gyfer cyfarfodydd a digwyddiadau’r Comisiwn a gynhelir ar ystad y Senedd ac mewn mannau eraill.\n------\nWelsh to English interpretation commissioned by the Service for Senedd Commission meetings and events held on the Senedd estate and elsewhere."
+        },
+        {
+          "title": "Gwaith etholaethol yr Aelodau / Member’s Constituency Work",
+          "description": "Bydd Aelodau o’r Senedd neu eu staff cymorth yn cysylltu â’r cyflenwr yn uniongyrchol yn Gymraeg neu yn Saesneg i wneud cais am gyfieithiadau testun o fathau amrywiol o ddogfennau e.e. llythyrau, hysbysiadau cymorthfeydd, posteri. Bydd hyd y dogfennau’n amrywio ond mae’r rhain yn tueddu i fod yn geisiadau byrrach gyda therfynau amser tyn. Bydd angen i’r contractwr gael cyfeiriad e-bost a rhif ffôn dynodedig i ymdrin â’r gwaith hwn rhwng 9:00 a 17:00 o ddydd Llun i ddydd Gwener, a hynny tra bydd y contract yn parhau.\n---------------\nMembers of the Senedd or their support staff will contact the supplier directly in Welsh or English requesting text translations of various types of documents of "
+        },
+        {
+          "title": "Cyfieithu o’r Saesneg i'r Gymraeg (cyffredinol a gwaith Gwasanaeth Ymchwil y Senedd) / English to Welsh translation (General & Senedd Research Services)",
+          "description": "Testun cyffredinol o wahanol hyd ond, yn fwy cyffredin, adroddiadau pwyllgor hir sydd â therfynau amser tyn.\n---------\nGeneral text translation of various lengths but more commonly lengthy committee reports with very tight deadlines."
+        },
+        {
+          "title": "Cyfieithu o’r Saesneg i'r Gymraeg (cyfreithiol) / English to Welsh translation (Legal)",
+          "description": "Bydd y gwaith cyfieithu hwn yn cefnogi'r Tîm Cyfreithiol gyda chyfieithu Biliau, Memoranda Esboniadol, gwelliannau i Filiau neu ddogfennau eraill sy’n dechnegol eu naws.\n-------\nThis translation will support the Legal Team with the translation of Bills, Explanatory Memoranda, amendments to Bills or other documents of technical content."
+        },
+        {
+          "title": "Cyfieithu o'r Gymraeg i'r Saesneg / Welsh to English translation",
+          "description": "Fel arfer, gohebiaeth a anfonir gan sefydliadau allanol a gaiff ei chyfieithu yn fewnol i alluogi staff a/neu Aelodau i ddeall y cynnwys.\n------\nUsually, correspondence sent by external organisations which are translated into English in order to enable staff and/or Members to understand the content."
+        }
+      ],
+      "score": 40,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: interpretation.",
+        "The published value is above the studio's usual band. Check whether it is a framework, not one job."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-11T16:38:45Z"
+    },
+    {
       "id": "fts-ocds-h6vhtk-0612f9",
       "ocid": "ocds-h6vhtk-0612f9",
       "source": "find-a-tender",
@@ -301,6 +349,29 @@
       ],
       "priority": 0,
       "publishedAt": "2026-11-30T16:00:12Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07d0c2",
+      "ocid": "ocds-h6vhtk-07d0c2",
+      "source": "find-a-tender",
+      "title": "Carrickfergus Regeneration Contract 2 (Visitor Centre, Public Realm, Belfast Ramp & Other Works) Belfast Region City Deal funded project",
+      "buyer": "Mid and east Antrim Borough Council",
+      "description": "The contract is for the provision of regeneration works throughout Carrickfergus Town:\n•\tBREEAM Excellent New Build Visitor Centre\no\tDemolition of existing Danske bank building & new build 3 storey BREEAM Excellent Visitor Centre on Carrickfergus High Street. The Visitor Centre will showcase and provide new visitor offering within the Town and will comprise:\n\tApprox 1000m2, steel frame construction.\n\tGround floor: Dual frontage/access. Tourism ticketing/information, café, retail space & toilets including a Changing Places facility.\n\tFirst Floor: Exhibition spaces to house an AV experience (AV experience provided by Others), learning centre & sensory room.\n\tSecond Floor: Events/gallery community space & outdoor terrace offering views to the Castle. Separate staff facilities.\n\tBuilding services works, passenger lift.\n\tNew car parking layout & provision of bus drop off within High street Car Park/Marine Highway.\n\tHard & soft landscaping\n\tOther ancillary works.\n•\tPublic Realm Improvement Works including New Build Ramp to Castle\no\tPublic Realm improvements throughout Carrickfergus Town, including New Castle Ramp, development of a new Town Walls walking route & improvements to Car Parks, applying the principals of BREEAM Infrastructure. Such elements include:\n\tNew public realm around the curtilage of the Castle Walls, resurfacing to create a 'parade square', re-development of existing Harbour Car Park with updates to the layout.\n\tNew build pedestrian access Ramp to Carrickfergus Castle.\n\tImprovement & upgrades to the existing pedestrian underpass which runs beneath Marine Highway.\n\tNew 'pocket park' located at North Gate.\n\tEstablish a new walking route around the perimeter of the historic Town Walls, including within Lancasterian Street Car Park.\n\tRe-developed North East Bastian park area within historic Town Walls, featuring interpretative interventions. New Joymount House private resident's garden.\n\tUpgrades to Irish Gate, installation of Interpretative Irish Gate structure.\n\tInstallation of new lighting, hard & soft landscaping throughout the town.\n\tSubstructure works to facilitate installation of wayfinding, information boards/lecterns, interpretative sculptures, etc.\n\tOther ancillary works.",
+      "value": 16200000,
+      "deadline": "2027-01-15T15:00:00Z",
+      "clarificationDeadline": "2027-01-13T23:59:59Z",
+      "region": "UKN, United Kingdom · Ballymena, UKN0F, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/117692-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 50,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: visitor centre, exhibition, wayfinding.",
+        "The published value is above the studio's usual band. Check whether it is a framework, not one job."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-11T14:31:29Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07ccbe",
@@ -380,6 +451,28 @@
       "publishedAt": "2026-12-07T16:39:30Z"
     },
     {
+      "id": "fts-ocds-h6vhtk-07d041",
+      "ocid": "ocds-h6vhtk-07d041",
+      "source": "find-a-tender",
+      "title": "T26-119CRO Museum and Visitor Services Catering Restricted List",
+      "buyer": "Derry City and Strabane District Council",
+      "description": "Derry City and Strabane District Council (DCSDC) wishes to establish a Restricted List of approved suppliers for the provision of high-quality, sustainable catering services. DCSDC's Museum and Visitor Services team manages a portfolio of landmark heritage and cultural venues, including the Guildhall, Tower Museum and Harbour House. These venues host a diverse range of civic, cultural, corporate and tourism events, including meetings, conferences, receptions, weddings, exhibitions and VIP visits. DCSDC is seeking catering providers capable of delivering professional, flexible and reliable services that enhance the visitor experience and reflect the quality and reputation of its venues. Suppliers will be expected to support the Council's commitment to sustainability, accessibility, inclusivity and local economic benefit through the delivery of high-quality food, excellent customer service and environmentally responsible practices. DCSDC will allocate successful suppliers to appropriate catering categories based on the services, capacity and experience demonstrated in their tender submission. Suppliers may be appointed to one or multiple categories and are not required to deliver all catering types to be included on the Restricted List. For internal Council events, suppliers may be invited to participate in a value-for-money quotation/tender process in line with Councils Procurement Policy. In certain circumstances, such as tourism, promotional or destination-marketing events, the Council may appoint the supplier best suited to the specific requirements of the event, taking account of factors such as menu offering, event type and the use of locally sourced ingredients where relevant. Your submission must be submitted via eTendersNI, via this CFT. No other method of submissions will be accepted. Please refer to the CfT documents for further detail.",
+      "value": 90000,
+      "deadline": "2027-01-29T12:00:00+00:00",
+      "clarificationDeadline": "2027-01-15T12:00:00+00:00",
+      "region": "UKN0A, United Kingdom · Derry, UKN0A, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/117482-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 38,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: museum, visitor experience."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-11T10:49:32Z"
+    },
+    {
       "id": "fts-ocds-h6vhtk-07c72a",
       "ocid": "ocds-h6vhtk-07c72a",
       "source": "find-a-tender",
@@ -423,6 +516,29 @@
       ],
       "priority": 0,
       "publishedAt": "2026-12-04T19:02:12Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07d0d6",
+      "ocid": "ocds-h6vhtk-07d0d6",
+      "source": "find-a-tender",
+      "title": "Seasonal Illuminated Trails",
+      "buyer": "Forestry Commission",
+      "description": "Forestry England is undertaking preliminary market engagement ahead of a proposed procurement for the future delivery of large-scale seasonal illuminated trail events across the Forestry England estate.\nThe anticipated core requirement is for the continued delivery and development of established Christmas illuminated trails at Bedgebury National Pinetum and Forest and Westonbirt, The National Arboretum, from the 2028 season onwards.\nForestry England is seeking to explore the market's capability and appetite to enter into a long-term commercial partnership for the creative development, production, promotion and operational delivery of high-quality, ticketed illuminated trail experiences within Forestry England's unique forest and arboretum environments.\nThe successful delivery model is expected to combine creative and production expertise with strong event management, commercial, marketing, ticketing and audience-development capability. The events should provide distinctive, high-quality visitor experiences while generating sustainable commercial returns and protecting Forestry England's sites, landscapes and natural environment.\nThe future contract may also provide for the development and delivery of additional seasonal illuminated trails at other suitable Forestry England locations during the contract term. Forestry England is therefore particularly interested in understanding suppliers' ability to develop a scalable model capable of being adapted to different sites, audiences and commercial opportunities. No commitment is being made at this stage regarding the number, location, scale or timing of any additional events.\nPotential areas of responsibility may include:\n- creative development and annual refresh of the visitor experience;\n- event production, technical delivery, lighting, sound and installations;\n- build, installation, operation and de-rig;\n- event and production management, including management of contractors and subcontractors;\n- event safety, CDM compliance, risk management and contingency planning;\n- front-of-house and customer experience;\n- ticketing, access control and customer data arrangements;\n- marketing, PR, promotion and audience development;\n- commercial and financial management;\n- sponsorship and other ancillary revenue opportunities, subject to Forestry England approval;\n- environmental sustainability and management of ecological impacts;\n- accessibility and inclusive customer experiences; and\n- potential development of further locations across Forestry England's estate.\n-Forestry England is open to market feedback on the optimum commercial and contractual structure, including allocation of financial risk and reward, responsibilities between Forestry England and its delivery partner, appropriate contract duration, mechanisms for incorporating additional sites and the most effective approach to marketing and ticketing.\nThis preliminary market engagement will inform the development of the final procurement strategy and specification. Participation will not provide any advantage in a subsequent procurement and Forestry England is not committing through this exercise to commencing a procurement or awarding a contract.",
+      "value": 0,
+      "deadline": null,
+      "clarificationDeadline": null,
+      "region": "Bristol, UKK12, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/117728-2026",
+      "stage": "planning",
+      "lots": [],
+      "score": 66,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: visitor experience, event production.",
+        "The published value sits under the studio's usual minimum."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-11T14:59:35Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07ce5b",
