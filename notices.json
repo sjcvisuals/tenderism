@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:50:25.138Z",
+  "generatedAt": "2026-12-15T10:02:47.337Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
     {
@@ -75,14 +75,14 @@
       "id": "fts-ocds-h6vhtk-07c63b",
       "ocid": "ocds-h6vhtk-07c63b",
       "source": "find-a-tender",
-      "title": "Request for Quotation for the Provision of a Creative Partner for the Bolsover Creative Heath Capus",
+      "title": "Request for Quotation for the Provision of a Creative Partner for the Bolsover Creative Health Campus",
       "buyer": "Bolsover District Council",
       "description": "Bolsover District Council is seeking a Creative Partner to help turn the Bolsover Creative Health Campus from an emerging proposition into an active, connected, investable and sustainable programme. The Campus is an ecosystem approach linking town-centre assets, public realm, existing infrastructure, organisations, businesses and community activity. It includes the former Co-op, former White Swan, 36/36a Market Place, public realm and wider cultural and community infrastructure across Bolsover town centre.",
       "value": 50000,
       "deadline": "2026-12-21T12:00:00Z",
       "clarificationDeadline": "2026-12-21T12:00:00Z",
       "region": "UKF12, United Kingdom · Clowne, UKF12, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/112821-2026",
+      "url": "https://www.find-tender.service.gov.uk/Notice/117992-2026",
       "stage": "tender",
       "lots": [],
       "score": 40,
@@ -91,7 +91,7 @@
         "Reads as studio work: creative partner."
       ],
       "priority": 0,
-      "publishedAt": "2026-11-27T19:53:57Z"
+      "publishedAt": "2026-12-14T11:11:44Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07c7e6",
@@ -471,6 +471,28 @@
       ],
       "priority": 0,
       "publishedAt": "2026-12-11T10:49:32Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07d1cb",
+      "ocid": "ocds-h6vhtk-07d1cb",
+      "source": "find-a-tender",
+      "title": "Science and Industry Museum 1830 Station Architect",
+      "buyer": "Science Museum Group",
+      "description": "The purpose of this Planned Procurement Notice (UK3) is to inform the market of a future upcoming tender opportunity for The Science Museum Group to appoint an architect to lead the base build team to deliver the facilities at the 1830 Station at the Science and Industry Museum. A separate appointment will be made for the exhibition designer and coordination with the exhibition design will be required.\nLead Architect will lead a team including Structural Engineer, Basebuild Lighting Design, Building Regulations Principle Designer and CDM Principle Design.\nThe Science and Industry Museum explores ideas that change the world and is situated on a globally significant industrial heritage site. The site includes the world’s oldest surviving passenger railway station, and the world’s first railway warehouse, at the heart of the world’s first industrial city. What happened here changed the world, triggering a revolution in trade, technology, travel and time.\nIn 2030, this unique historic site will be 200 years old.\nFollowing the museum’s first phase of repair and improvement (including external repairs to the station and 1830 viaduct to solve historic water ingress), feasibility work has recently taken place to continue to create compelling galleries that tell the story of the world’s first industrial city, open-up and celebrate its historic site and inspire the next generation of innovators, thinkers, creators, technicians and scientists whose ideas will continue to change the world.\nThe museum’s ambition is to develop a visitor experience that tells the story of this revolutionary railroad.\nThe feasibility work has established the spatial requirements and location within 1830 Station of the Revolutionary Railroad exhibition, the Learning Hub and passenger lift and stair core in order for the museum to re-open the historic building ahead of the Liverpool-Manchester railway bicentenary in 2030. It also confirmed the entrances for school groups and general visitors and the visitor journey for the exhibition.\nDesign Vision\nThe base build design for 1830 Station will create an open and welcoming space that retains and celebrates the historic configuration of the building including 1st and 2nd class waiting rooms and ticket offices. The base build will be sensitive to the surroundings and foreground its historic features wherever possible. The design will provide a historic canvas with decoration, power and lighting solutions to accommodate the future uses of the space.\nAs a Grade I listed structure, care will be taken to minimise the impact of the new intervention on the historic fabric whilst also ensuring the space is accessible at all levels for school groups entering via Liverpool Road and visitors entering at platform level.",
+      "value": 350000,
+      "deadline": "2027-01-29T12:00:00Z",
+      "clarificationDeadline": "2027-01-19T17:00:00Z",
+      "region": "UKD3, United Kingdom · London, UKI33, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/118179-2026",
+      "stage": "planning",
+      "lots": [],
+      "score": 72,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: museum, visitor experience, exhibition design."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-14T14:39:28Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07c72a",
