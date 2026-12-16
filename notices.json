@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:02:47.337Z",
+  "generatedAt": "2026-12-16T05:55:31.442Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
     {
@@ -451,6 +451,28 @@
       "publishedAt": "2026-12-07T16:39:30Z"
     },
     {
+      "id": "fts-ocds-h6vhtk-07d296",
+      "ocid": "ocds-h6vhtk-07d296",
+      "source": "find-a-tender",
+      "title": "BIBA Stand Design",
+      "buyer": "Pool Re Services Limited",
+      "description": "Pool Re is seeking to appoint an agency to develop and deliver a bespoke exhibition stand for the 2027 BIBA Conference with the option to extend the contract to deliver for 2028 and 2029.\nFor more information about this opportunity, please visit the eSourcing portal at:\nhttps://poolre.delta-esourcing.com/tenders/UK-UK-London:-Exhibition-stands./M7YETV45YB\nTo respond to this opportunity, please click here:\nhttps://poolre.delta-esourcing.com/respond/M7YETV45YB",
+      "value": 105000,
+      "deadline": "2027-01-26T14:00:00+00:00",
+      "clarificationDeadline": "2027-01-08T14:00:00+00:00",
+      "region": "UK, United Kingdom · London, UKI31, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/118529-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 44,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: exhibition."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-15T11:15:37Z"
+    },
+    {
       "id": "fts-ocds-h6vhtk-07d041",
       "ocid": "ocds-h6vhtk-07d041",
       "source": "find-a-tender",
@@ -540,6 +562,29 @@
       "publishedAt": "2026-12-04T19:02:12Z"
     },
     {
+      "id": "fts-ocds-h6vhtk-07d346",
+      "ocid": "ocds-h6vhtk-07d346",
+      "source": "find-a-tender",
+      "title": "Wales Drowning Prevention Strategy Implementation",
+      "buyer": "Llywodraeth Cymru / Welsh Government",
+      "description": "WALES DROWNING PREVENTION STRATEGY IMPLEMENTATION PRE-MARKET NOTICE DESCRIPTION\nWelsh Government intends to invite tenders for the ‘Wales Drowning Prevention Strategy Implementation’ contract. This notice seeks to gauge the interest of potential suppliers.\nWales has a disproportionately high number of accidental drownings in relation to its population size . The drowning rate in Wales is almost double that of the UK as a whole. Many of these deaths are water-related suicide. In Wales this is almost 20% higher than in the rest of the UK.\nThis underlines the importance of continued action to improve water safety awareness and reduce risk.\nThe original Drowning Prevention Strategy was procured and delivered 2023-2026. A new four-year Drowning Prevention Strategy ( https://www.rospa.com/water-safety-wales/SysSiteAssets/about/strategy/wales-drowning-prevention-strategy-2020-2026.pdf) to 2030 was published, by Water Safety Wales, on 24 July 2026. This sets out clear priorities and practical actions to strengthen prevention activity and reduce drowning risk across Wales. Welsh Government now wishes to procure work to support the implementation of the new Drowning Prevention Strategy.\nThe Wales Drowning Prevention Strategy has 4 stated outcomes:\na.\tA nationally coordinated and evidence-led approach to drowning prevention;\nb.\tA water-safe and resilient population;\nc.\tEmpowered and responsible landowners;\nd.\tEveryone able to play their part.\nOver the four years of funding, the appointed provider will be required to:\nOverall aims\n-\tStrengthen Water Safety Wales’ leadership, coordination and delivery.\n-\tSupport implementation of Wales’ Drowning Prevention Strategy.\n-\tReduce drowning and other water-related harm across Wales.\nCore objectives\n-\tProvide effective governance and secretariat support.\n-\tCoordinate meetings, subgroups and communications.\n-\tMaintain an active and representative membership.\n-\tSet clear priorities, outcomes and reporting arrangements.\n-\tAlign activity with Welsh Government, UK and international policy.\n-\tImprove drowning data, evidence and incident review.\n-\tIncrease public awareness of water-related risks.\n-\tStrengthen local Water Safety Partnerships.\n-\tDevelop water safety policies in high-risk local authorities.\n-\tImprove education resources for children and young people.\n-\tReflect the experiences of families affected by drowning.\n-\tSupport work to reduce water-related suicide.\nEnhanced delivery objectives\n-\tTarget communications at underrepresented and higher-risk groups.\n-\tDevelop heatwave and climate-related safety communications.\n-\tCoordinate engagement with local Water Safety Partnerships.\n-\tAccelerate implementation of drowning incident review processes.\n-\tStrengthen collaboration with Public Health Wales.\n-\tSupport local authorities through training and drop-in sessions.\n-\tDevelop additional guidance, training and educational resources, including working with the Welsh Government’s Nofio Ysgol programme.\nAdditional project objectives\n-\tCreate a local authority Water Safety Leadership Framework.\n-\tDeliver inclusive, community-designed media campaigns.\n-\tDevelop water safety training and resources for teachers.\n-\tImprove drowning and incident data collection and reporting.\n-\tProvide practical, immersive water safety programmes for young people.\n-\tShowcase Welsh drowning-prevention practice through a national conference.\nThe Welsh Government requires a delivery partner with appropriate knowledge and the necessary expertise working in the Water Safety & Accident Prevention sector to implement the specified recommendations of the Senedd Petitions Committee, and lead the continuation of the delivery implementation of the WDPS through four key work streams:\n1.\tSecretariat to Water Safety Wales\n2.\tLeadership and strategic management\n3.\tDelivery of Projects from the Water Safety Wales Work Programme\n4.\tAdditional projects\nThe appointed provider will be expected to produce the following outcomes:\na)\tWorking in harm",
+      "value": 1700000,
+      "deadline": null,
+      "clarificationDeadline": null,
+      "region": "UKL, United Kingdom · Aberystwyth, UKL14, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/118834-2026",
+      "stage": "planning",
+      "lots": [],
+      "score": 36,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: immersive.",
+        "The published value is above the studio's usual band. Check whether it is a framework, not one job."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-15T16:07:29Z"
+    },
+    {
       "id": "fts-ocds-h6vhtk-07d0d6",
       "ocid": "ocds-h6vhtk-07d0d6",
       "source": "find-a-tender",
@@ -561,29 +606,6 @@
       ],
       "priority": 0,
       "publishedAt": "2026-12-11T14:59:35Z"
-    },
-    {
-      "id": "fts-ocds-h6vhtk-07ce5b",
-      "ocid": "ocds-h6vhtk-07ce5b",
-      "source": "find-a-tender",
-      "title": "Market Engagement Event for a Delivery Partner for Pop-up Palaces: Historic Royal Palaces’ new primary schools outreach programme",
-      "buyer": "Historic Royal Palaces",
-      "description": "Historic Royal Palaces (HRP) is a registered charity, responsible for the care, conservation, and presentation of HM Tower of London (TOL), Hampton Court Palace (HCP), Kensington Palace State Apartments, (KP) the Banqueting House at Whitehall (BH), Kew Palace (KEW) and Hillsborough Castle and Gardens, (HCG) the official residence of HM The King in Northern Ireland and residence of the Secretary of State for Northern Ireland. The palaces are the setting for the stories that shapes us all, and we’re bringing them to people in ways that mean more to them. We want everyone to find themselves in the spaces and stories we share.\nHRP derives its income principally from admissions, retail, licensing, commercial events, sponsorship and support from donors and members.\nWe intend to run a tender process for the appointment of a Delivery Partner for Pop-up Palaces: Historic Royal Palaces’ new primary schools outreach programme, with the intention of establishing a framework agreement. We anticipate for this tender process to commence in January 2027 for contract award in July 2027.\nHRP is seeking a specialist delivery partner for Pop-up Palaces, an ambitious new primary school outreach programme that brings the stories of our palaces directly into schools through a 360° short immersive film in a mobile dome and follow on workshops delivered by trained costumed practitioners.\nThis programme commenced in January 2026, and an initial test experience has already been developed and will be tested with 5 schools local to Hampton Court Palace from January – April 2027 with our current Creative Partner. We are now seeking a longer-term delivery partner to take on touring and delivery of the programme across an initial two-year duration, starting with the West Midlands during the 2027/28 academic year.\nSubject to the success of the 2-year pilot, the successful supplier would have the opportunity to work with us to expand the programme's reach, develop new content and experiences, and help shape its long-term growth across the UK, for an additional three years.\nWe are particularly interested in hearing from organisations that:\nSpecialise in theatre-in-education for primary-aged audiences.\nHave extensive experience of delivering high-quality programmes in school settings.\nHave experience managing and delivering school-based programmes across multiple locations or regions, including logistics, school bookings and stakeholder communications.\nAre excited by the opportunity to help build and expand a new national outreach programme.\nPlease note that the estimated value of £2,010,000, excluding VAT, reflects the potential value of the framework agreement over its full five-year term. This is based on an initial two-year period with the potential to extend for up to a further three years, subject to the success of the programme.",
-      "value": 2010000,
-      "deadline": null,
-      "clarificationDeadline": null,
-      "region": "UK, United Kingdom · East Molesey, UKI75, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/116577-2026",
-      "stage": "planning",
-      "lots": [],
-      "score": 58,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: creative partner, immersive.",
-        "The published value is above the studio's usual band. Check whether it is a framework, not one job."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-09T12:41:55Z"
     }
   ]
 }
