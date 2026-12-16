@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:55:31.442Z",
+  "generatedAt": "2026-12-16T17:10:24.269Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
     {
@@ -429,6 +429,28 @@
       "publishedAt": "2026-12-09T10:54:51Z"
     },
     {
+      "id": "fts-ocds-h6vhtk-07d4a3",
+      "ocid": "ocds-h6vhtk-07d4a3",
+      "source": "find-a-tender",
+      "title": "Audio Visual Design and Pre-Construction Services with the Potential for Subsequent Integration Works at The National Railway Museum Futures Gallery",
+      "buyer": "Science Museum Group",
+      "description": "SMG wishes to establish a contract for the provision of audio visual (AV) design consultancy and associated services under a Pre-Construction Services Agreement (PCSA) (Design Stage), followed by the supply, integration, and commissioning of AV systems and associated services through an Integration Stage appointment (Intermediate Building Contract with contractor’s design 2024). These services are sought in relation to the Railway Futures Gallery project at the National Railway Museum in York.\nProgression to Integration Stage will be subject to the Authority's approval of the completed design, affordability, value for money, satisfactory Design Stage performance and the relevant internal approvals. The Authority reserves the right not to proceed with Integration Stage and may, where appropriate, undertake a separate competitive procurement for the Integration Stage requirements. Appointment under Design Stage does not guarantee appointment to Integration Stage.\nFurther details can be found in the tender documents.",
+      "value": 290000,
+      "deadline": "2027-01-22T23:59:00+00:00",
+      "clarificationDeadline": "2027-01-15T16:00:00+00:00",
+      "region": "London, UKI33, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/119434-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 76,
+      "verdict": "go",
+      "reasons": [
+        "Reads as studio work: audio visual, gallery, museum."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-16T16:41:10Z"
+    },
+    {
       "id": "fts-ocds-h6vhtk-069744",
       "ocid": "ocds-h6vhtk-069744",
       "source": "find-a-tender",
@@ -517,6 +539,28 @@
       "publishedAt": "2026-12-14T14:39:28Z"
     },
     {
+      "id": "fts-ocds-h6vhtk-07d459",
+      "ocid": "ocds-h6vhtk-07d459",
+      "source": "find-a-tender",
+      "title": "Public Art Commission for Hafan Y Dderwen Extra Care Scheme, Penarth",
+      "buyer": "Wales and West Housing Association Ltd",
+      "description": "Mae Enfys Developments, cangen ddatblygu Cymdeithas Tai Wales & West, yn chwilio am artist uchelgeisiol a llawn dychymyg i gynllunio a chreu gwaith celf gyhoeddus barhaol ar gyfer Hafan y Dderwen, cynllun gofal ychwanegol newydd ym Mhenarth. ⁠⁠\nMae hwn yn gyfle cyffrous i greu gwaith celf unigryw sy'n rhan annatod o'r mannau cyhoeddus o amgylch y datblygiad, gan wneud profiadau bob dydd preswylwyr ac ymwelwyr yn fwy pleserus a meithrin cysylltiadau cryfach â'r gymuned ehangach. ⁠ ⁠ ⁠\nRydym yn gwahodd artistiaid i fynegi eu diddordeb (gan gynnwys artistiaid unigol, partneriaethau artistiaid, grwpiau o artistiaid a stiwdios sy'n cael eu harwain gan artistiaid. Rhaid bod ganddynt hanes profedig o greu gwaith celf gyhoeddus barhaol o safon uchel, y profiad proffesiynol a thechnegol i gyflawni comisiwn o'r maint hwn, a gwaith sy'n dangos uchelgais artistig, gwreiddioldeb a dealltwriaeth sensitif o'r lleoliad.\nNid oes angen cyflwyno cynigion dylunio ar hyn o bryd. Bydd y comisiwn yn cael ei ddatblygu drwy gyfnod o ymchwil, datblygu creadigol ac ymgysylltu â phreswylwyr, teuluoedd, staff, cymunedau lleol a rhanddeiliaid eraill. Rydym yn croesawu syniadau creadigol sy'n adlewyrchu tirwedd arfordirol, treftadaeth, ecoleg a hunaniaeth ddiwylliannol Penarth, gan gydnabod hefyd bwysigrwydd hygyrchedd, llesiant ac ymdeimlad o berthyn mewn lleoliad gofal ychwanegol.\nEnfys Developments, the development arm of Wales & West Housing Association, is seeking an ambitious and imaginative artist to develop and deliver a permanent public artwork for Hafan Y Dderwen, a new Extra Care Scheme in Penarth.\nThis is an exciting opportunity to create an integrated and distinctive artistic response to the development's surrounding public realm, enriching the everyday experiences of residents and visitors, and strengthening connections with the wider community.\nWe welcome expressions of interest from artists (including individuals, artist partnerships, collectives and artist-led studios) with a proven track record of delivering high-quality permanent public artworks, the professional and technical experience required for a commission of this scale, and whose practice demonstrates artistic ambition, originality and a thoughtful response to place.\nNo design proposals are required at this stage. The commission will be developed through a period of research, creative development and engagement with residents, families, staff, local communities and other stakeholders. We welcome imaginative approaches that respond to Penarth's coastal landscape, heritage, ecology and cultural identity, while recognising the importance of accessibility, wellbeing and a sense of belonging within an Extra Care setting.",
+      "value": 120000,
+      "deadline": "2027-02-01T17:00:00+00:00",
+      "clarificationDeadline": "2027-01-25T12:00:00+00:00",
+      "region": "UKL22, United Kingdom · Cardiff, UKL22, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/119313-2026",
+      "stage": "tender",
+      "lots": [],
+      "score": 46,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: public art."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-16T15:08:50Z"
+    },
+    {
       "id": "fts-ocds-h6vhtk-07c72a",
       "ocid": "ocds-h6vhtk-07c72a",
       "source": "find-a-tender",
@@ -537,6 +581,33 @@
       ],
       "priority": 0,
       "publishedAt": "2026-12-10T09:05:33Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07d466",
+      "ocid": "ocds-h6vhtk-07d466",
+      "source": "find-a-tender",
+      "title": "West Highland Museum: Architect-Led Multi-Disciplinary Design Team",
+      "buyer": "West Highland Museum Trust",
+      "description": "The West Highland Museum (WHM), the ‘Client, seeks a suitably qualified design team to be their creative partner, in the delivery of the redevelopment of the West Highland Museum.\nThe commission has two appointment stages:\n- Development Stage: develop and coordinate the design, stakeholder consultation, support cost plan development (by a separately appointed Quantity Surveyor) and prepare information for the relevant National Lottery Heritage Fund (Heritage Fund) development-stage review and the Client’s decision to proceed to delivery.\n- Delivery Stage (subject to the Client exercising the break clause and confirming the appointment): technical design, procurement, production, installation, commissioning and completion of the works.",
+      "value": null,
+      "deadline": "2027-02-08T12:00:00Z",
+      "clarificationDeadline": null,
+      "region": "Fort William, UK, United Kingdom · Fort William, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/119336-2026",
+      "stage": "tender",
+      "lots": [
+        {
+          "title": "",
+          "description": "The West Highland Museum (WHM), the ‘Client, seeks a suitably qualified design team to be their creative partner, in the delivery of the redevelopment of the West Highland Museum.\nThe commission has two appointment stages:\n- Development Stage: develop and coordinate the design, stakeholder consultation, support cost plan development (by a separately appointed Quantity Surveyor) and prepare information for the relevant National Lottery Heritage Fund (Heritage Fund) development-stage review and the Client’s decision to proceed to delivery.\n- Delivery Stage (subject to the Client exercising the break clause and confirming the appointment): technical design, procurement, production, installation"
+        }
+      ],
+      "score": 48,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: museum, creative partner."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-16T15:20:35Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07cbb5",
@@ -562,6 +633,28 @@
       "publishedAt": "2026-12-04T19:02:12Z"
     },
     {
+      "id": "fts-ocds-h6vhtk-07d461",
+      "ocid": "ocds-h6vhtk-07d461",
+      "source": "find-a-tender",
+      "title": "Two interactive galleries base build works at the Science and Industry Museum",
+      "buyer": "Science Museum Group",
+      "description": "Science Museum Group is preparing to procure two packages of base build works for two interactive galleries (‘Technicians’ and ‘Wonderlab’) proposed within the New Warehouse at the Science and Industry Museum, Manchester. The works are intended to prepare the existing building and gallery accommodation for subsequent exhibition fit-out.\nThe anticipated works include elements of strip-out and demolition, protection and retention of historic building fabric, structural and builders’ works interventions, and replacement or upgrade of building services. The two projects will require coordination of architectural, and MEP works, testing and commissioning, and management of interfaces with the future exhibition fit-out.\nThe definitive scope, design responsibilities and package interfaces will be set out in the final issued drawings, specifications, preliminaries and scope responsibility matrix. This notice does not constitute a construction specification.",
+      "value": 1500000,
+      "deadline": "2027-03-25T23:59:00Z",
+      "clarificationDeadline": null,
+      "region": "UKD3, United Kingdom · York, UKE21, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/119330-2026",
+      "stage": "planning",
+      "lots": [],
+      "score": 44,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: museum, exhibition fit, gallery."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-16T15:15:30Z"
+    },
+    {
       "id": "fts-ocds-h6vhtk-07d346",
       "ocid": "ocds-h6vhtk-07d346",
       "source": "find-a-tender",
@@ -583,6 +676,28 @@
       ],
       "priority": 0,
       "publishedAt": "2026-12-15T16:07:29Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-07d453",
+      "ocid": "ocds-h6vhtk-07d453",
+      "source": "find-a-tender",
+      "title": "London Transport Museum Catering Services: Preliminary Market Engagement",
+      "buyer": "Transport for London",
+      "description": "Transport for London (TfL), working with London Transport Museum (LTM), is undertaking Preliminary Market Engagement (PME) to inform the development of a future catering services concession at the Museum's Covent Garden location.\nLTM welcomes interest from catering and hospitality operators, including SMEs and specialist providers with experience in museums, heritage venues, visitor attractions and comparable environments.\nThe proposed contract will support LTM's visitor experience, commercial objectives and the ongoing LTM50 transformation programme.\nProposed services\nThe anticipated services include:\n- Public café and visitor catering, including secondary and temporary outlets.\n- Daytime hospitality, conferences and events.\n- Evening and out-of-hours event catering opportunities.\n- Catering equipment investment, maintenance and replacement.\n- Staffing, mobilisation, food safety, accessibility and sustainable operations.\nProposed commercial structure\nLTM intends to appoint a single Service Provider under one contract comprising two separately accounted modules:\n- Module A: Exclusive public catering and designated daytime hospitality services, operating under a concession model without a general LTM operating subsidy. Suppliers will propose their Module A concession percentage or percentage structure during the formal tender process.\n- Module B: Preferred but non-exclusive evening and out-of-hours event catering opportunities. LTM and its venue-hire clients may appoint other approved caterers. A fixed 10% commercial percentage is proposed for qualifying Module B services delivered by the appointed Service Provider.\nNo minimum turnover, customer numbers or event volumes are guaranteed.\nContract duration and refurbishment\nThe proposed contract commencement is January 2028, with an initial duration of eight years and an option to extend for up to two additional years.\nThe contract will operate alongside the LTM50 refurbishment programme, which may affect catering facilities, customer access and trading opportunities during the initial contract period.\nPurpose of the engagement\nTfL and LTM are seeking non-binding market feedback on supplier interest, commercial viability, capital investment, refurbishment implications, mobilisation and potential TUPE considerations.\nThe feedback will inform the final service requirements, commercial arrangements and future procurement strategy.\nThis engagement does not constitute an invitation to tender.",
+      "value": null,
+      "deadline": null,
+      "clarificationDeadline": null,
+      "region": "UKI32, United Kingdom · London, UKI41, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/119296-2026",
+      "stage": "planning",
+      "lots": [],
+      "score": 36,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: museum, visitor experience."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-16T14:57:17Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07d0d6",
