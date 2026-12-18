@@ -1,30 +1,7 @@
 {
-  "generatedAt": "2026-12-18T12:39:08.422Z",
+  "generatedAt": "2026-12-18T21:56:15.066Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
-    {
-      "id": "fts-ocds-h6vhtk-07c63c",
-      "ocid": "ocds-h6vhtk-07c63c",
-      "source": "find-a-tender",
-      "title": "Station Hall Evaluation Services",
-      "buyer": "Science Museum Group",
-      "description": "Station Hall is a grade II listed building and permanent exhibition space. Following extensive construction works and a new permanent exhibition, the gallery re-opened in September 2025. We want to evaluate how well the redeveloped Station Hall meets its aims and intended outcomes, understand visitor responses and identify priorities for future development. The research will have two strands:\n•\tSummative evaluation of the existing exhibition and visitor experience.\n•\tFront-end research to inform future public programme activities and interactive exhibits.\nFindings should help identify gaps in the current visitor offer and support the museum’s audience growth. The evaluation should encompass responses to the content, interpretive methods and spatial environment of the galleries. The soundscape, gallery interpretation and engagement activities should have particular attention paid to them.",
-      "value": 30000,
-      "deadline": "2026-12-18T17:00:00+00:00",
-      "clarificationDeadline": "2026-12-11T17:00:00+00:00",
-      "region": "London, UKI33, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/116931-2026",
-      "stage": "tender",
-      "lots": [],
-      "score": 96,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: visitor experience, interpretation, interpretive.",
-        "The title reads as advice or a written plan. Confirm there is something to design and install."
-      ],
-      "priority": 4,
-      "publishedAt": "2026-12-10T10:27:07Z"
-    },
     {
       "id": "fts-ocds-h6vhtk-07c63b",
       "ocid": "ocds-h6vhtk-07c63b",
