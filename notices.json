@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-21T05:32:53.485Z",
+  "generatedAt": "2026-12-21T15:07:43.889Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
-    {
-      "id": "fts-ocds-h6vhtk-07c63b",
-      "ocid": "ocds-h6vhtk-07c63b",
-      "source": "find-a-tender",
-      "title": "Request for Quotation for the Provision of a Creative Partner for the Bolsover Creative Health Campus",
-      "buyer": "Bolsover District Council",
-      "description": "Bolsover District Council is seeking a Creative Partner to help turn the Bolsover Creative Health Campus from an emerging proposition into an active, connected, investable and sustainable programme. The Campus is an ecosystem approach linking town-centre assets, public realm, existing infrastructure, organisations, businesses and community activity. It includes the former Co-op, former White Swan, 36/36a Market Place, public realm and wider cultural and community infrastructure across Bolsover town centre.",
-      "value": 50000,
-      "deadline": "2026-12-21T12:00:00Z",
-      "clarificationDeadline": "2026-12-21T12:00:00Z",
-      "region": "UKF12, United Kingdom · Clowne, UKF12, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/117992-2026",
-      "stage": "tender",
-      "lots": [],
-      "score": 40,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: creative partner."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-14T11:11:44Z"
-    },
     {
       "id": "fts-ocds-h6vhtk-07c7e6",
       "ocid": "ocds-h6vhtk-07c7e6",
@@ -618,7 +596,7 @@
       "deadline": null,
       "clarificationDeadline": null,
       "region": "UKL, United Kingdom · Aberystwyth, UKL14, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/118834-2026",
+      "url": "https://www.find-tender.service.gov.uk/Notice/119318-2026",
       "stage": "planning",
       "lots": [],
       "score": 36,
@@ -628,7 +606,7 @@
         "The published value is above the studio's usual band. Check whether it is a framework, not one job."
       ],
       "priority": 0,
-      "publishedAt": "2026-12-15T16:07:29Z"
+      "publishedAt": "2026-12-16T15:10:17Z"
     },
     {
       "id": "fts-ocds-h6vhtk-07d453",
