@@ -1,97 +1,7 @@
 {
-  "generatedAt": "2026-12-22T00:30:05.899Z",
+  "generatedAt": "2026-12-22T13:56:15.410Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
-    {
-      "id": "fts-ocds-h6vhtk-07c7e6",
-      "ocid": "ocds-h6vhtk-07c7e6",
-      "source": "find-a-tender",
-      "title": "RFQ2026/52 - NMANDD PEACEPLUS “Thriving Together” Celebrating Cultures and Diversity 3.5 Neuro Diverse Festival",
-      "buyer": "Newry, Mourne and Down District Council (NMD)",
-      "description": "Competent and creative suppliers are invited to tender for the design, development, and delivery of a two-stage Neurodiverse Festival.",
-      "value": 19545,
-      "deadline": "2026-12-22T12:00:00Z",
-      "clarificationDeadline": "2026-12-17T12:00:00Z",
-      "region": "UK, United Kingdom · Newry, UKN08, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/113642-2026",
-      "stage": "tender",
-      "lots": [],
-      "score": 38,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: festival.",
-        "The published value sits under the studio's usual minimum."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-01T14:36:03Z"
-    },
-    {
-      "id": "cf-ocds-b5fd17-047f0b19-dd2b-48a8-b5cb-d8e0a3c07119",
-      "ocid": "ocds-b5fd17-047f0b19-dd2b-48a8-b5cb-d8e0a3c07119",
-      "source": "contracts-finder",
-      "title": "CA18765 - RFQ2026/52 - NMANDD PEACEPLUS \"Thriving Together\" Celebrating Cultures and Diversity 3.5 Neuro Diverse Festival",
-      "buyer": "Newry, Mourne and Down District Council (NMD)",
-      "description": "Competent and creative suppliers are invited to tender for the design, development, and delivery of a two-stage Neurodiverse Festival.\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18765.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18765 as the reason for registration.\n Any queries please contact MultiQuote on 020 3920 8054.",
-      "value": 19545,
-      "deadline": "2026-12-22T12:00:00Z",
-      "clarificationDeadline": null,
-      "region": "United Kingdom · Newry, England",
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/a9f0514c-9470-4a3d-9686-a2350ed7a540",
-      "stage": "tender",
-      "lots": [],
-      "score": 38,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: festival.",
-        "The published value sits under the studio's usual minimum."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-01T14:36:16Z"
-    },
-    {
-      "id": "fts-ocds-h6vhtk-07cd8d",
-      "ocid": "ocds-h6vhtk-07cd8d",
-      "source": "find-a-tender",
-      "title": "Interpretation and Exhibition Designer",
-      "buyer": "ROYAL ARTILLERY MUSEUM",
-      "description": "The Royal Artillery Museum (RAM) tells the story of artillery and its human impact.\nWe are seeking expressions of interest from suitably qualified and experienced Interpretation and Exhibition designers for our Guns on the Plain project at Larkhill, Salisbury. The appointment will support the creation of a sustainable, purpose-built museum and collection centre that reconnects our nationally significant collection with both the Royal Artillery and a broad public audience, as well as with our surroundings on Salisbury Plain, where Gunners have trained for over 125 years.\nThe National Lottery Heritage Fund has awarded a grant to support the Development Phase of the project, and a Stage 2 application will be submitted in due course.\nThe appointment is expected to encompass interpretation planning, narrative and content development, visitor experience, permanent and temporary exhibition design, collection interpretation, digital engagement, external interpretation and exhibition delivery. It will cover the Development Phase, with potential continuation through the Delivery Phase, subject to funding, approvals and satisfactory performance.\nFurther details are in the Expression of Interest pdf document.",
-      "value": 80000,
-      "deadline": "2026-12-22T12:00:00Z",
-      "clarificationDeadline": null,
-      "region": "UKK15, United Kingdom · Salisbury, UKK15, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/116183-2026",
-      "stage": "tender",
-      "lots": [],
-      "score": 96,
-      "verdict": "go",
-      "reasons": [
-        "Reads as studio work: interpretation, exhibition, visitor experience."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-08T14:58:36Z"
-    },
-    {
-      "id": "fts-ocds-h6vhtk-07cd62",
-      "ocid": "ocds-h6vhtk-07cd62",
-      "source": "find-a-tender",
-      "title": "Architect",
-      "buyer": "ROYAL ARTILLERY MUSEUM",
-      "description": "The Royal Artillery Museum (RAM) is seeking expressions of interest from suitably qualified and experienced architectural practices for appointment as Project Architect and Lead Designer for the 'Guns on the Plain' development project. The project will create a sustainable, purpose-built museum and collection centre on land to the east of the Larkhill Artillery Barracks, returning RAM's nationally significant collection to public access and reconnecting it with the home of the Royal Artillery.\nThis appointment will cover the Development phase at RIBA Stages 2 and 3, with the potential to continue through the Delivery phase RIBA Stages 4 to 7. Progression beyond RIBA Stage 3 will be subject to a successful National Lottery Heritage Fund (NLHF) Delivery Phase application in November 2027, other funding and approvals, and satisfactory performance under the Development appointment.\nFurther details, including the scope of services, are in the Expression of Interest pdf document.",
-      "value": 152750,
-      "deadline": "2026-12-22T12:00:00Z",
-      "clarificationDeadline": null,
-      "region": "UKK15, United Kingdom · Salisbury, UKK15, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/116104-2026",
-      "stage": "tender",
-      "lots": [],
-      "score": 44,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: lead designer, museum."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-08T13:38:19Z"
-    },
     {
       "id": "fts-ocds-h6vhtk-07c68a",
       "ocid": "ocds-h6vhtk-07c68a",
@@ -341,23 +251,23 @@
       "id": "fts-ocds-h6vhtk-07d4a3",
       "ocid": "ocds-h6vhtk-07d4a3",
       "source": "find-a-tender",
-      "title": "Audio Visual Design and Pre-Construction Services with the Potential for Subsequent Integration Works at The National Railway Museum Futures Gallery",
+      "title": "National Railway Museum Futures Gallery AV Procurement",
       "buyer": "Science Museum Group",
       "description": "SMG wishes to establish a contract for the provision of audio visual (AV) design consultancy and associated services under a Pre-Construction Services Agreement (PCSA) (Design Stage), followed by the supply, integration, and commissioning of AV systems and associated services through an Integration Stage appointment (Intermediate Building Contract with contractor’s design 2024). These services are sought in relation to the Railway Futures Gallery project at the National Railway Museum in York.\nProgression to Integration Stage will be subject to the Authority's approval of the completed design, affordability, value for money, satisfactory Design Stage performance and the relevant internal approvals. The Authority reserves the right not to proceed with Integration Stage and may, where appropriate, undertake a separate competitive procurement for the Integration Stage requirements. Appointment under Design Stage does not guarantee appointment to Integration Stage.\nFurther details can be found in the tender documents.",
       "value": 290000,
       "deadline": "2027-01-22T23:59:00+00:00",
       "clarificationDeadline": "2027-01-15T16:00:00+00:00",
       "region": "London, UKI33, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/119434-2026",
+      "url": "https://www.find-tender.service.gov.uk/Notice/119441-2026",
       "stage": "tender",
       "lots": [],
-      "score": 76,
+      "score": 70,
       "verdict": "go",
       "reasons": [
-        "Reads as studio work: audio visual, gallery, museum."
+        "Reads as studio work: gallery, museum, audio visual."
       ],
       "priority": 0,
-      "publishedAt": "2026-12-16T16:41:10Z"
+      "publishedAt": "2026-12-16T16:47:29Z"
     },
     {
       "id": "fts-ocds-h6vhtk-069744",
@@ -584,51 +494,6 @@
       ],
       "priority": 0,
       "publishedAt": "2026-12-18T11:10:45Z"
-    },
-    {
-      "id": "fts-ocds-h6vhtk-07d346",
-      "ocid": "ocds-h6vhtk-07d346",
-      "source": "find-a-tender",
-      "title": "Wales Drowning Prevention Strategy Implementation",
-      "buyer": "Llywodraeth Cymru / Welsh Government",
-      "description": "WALES DROWNING PREVENTION STRATEGY IMPLEMENTATION PRE-MARKET NOTICE DESCRIPTION\nWelsh Government intends to invite tenders for the ‘Wales Drowning Prevention Strategy Implementation’ contract. This notice seeks to gauge the interest of potential suppliers.\nWales has a disproportionately high number of accidental drownings in relation to its population size . The drowning rate in Wales is almost double that of the UK as a whole. Many of these deaths are water-related suicide. In Wales this is almost 20% higher than in the rest of the UK.\nThis underlines the importance of continued action to improve water safety awareness and reduce risk.\nThe original Drowning Prevention Strategy was procured and delivered 2023-2026. A new four-year Drowning Prevention Strategy ( https://www.rospa.com/water-safety-wales/SysSiteAssets/about/strategy/wales-drowning-prevention-strategy-2020-2026.pdf) to 2030 was published, by Water Safety Wales, on 24 July 2026. This sets out clear priorities and practical actions to strengthen prevention activity and reduce drowning risk across Wales. Welsh Government now wishes to procure work to support the implementation of the new Drowning Prevention Strategy.\nThe Wales Drowning Prevention Strategy has 4 stated outcomes:\na.\tA nationally coordinated and evidence-led approach to drowning prevention;\nb.\tA water-safe and resilient population;\nc.\tEmpowered and responsible landowners;\nd.\tEveryone able to play their part.\nOver the four years of funding, the appointed provider will be required to:\nOverall aims\n-\tStrengthen Water Safety Wales’ leadership, coordination and delivery.\n-\tSupport implementation of Wales’ Drowning Prevention Strategy.\n-\tReduce drowning and other water-related harm across Wales.\nCore objectives\n-\tProvide effective governance and secretariat support.\n-\tCoordinate meetings, subgroups and communications.\n-\tMaintain an active and representative membership.\n-\tSet clear priorities, outcomes and reporting arrangements.\n-\tAlign activity with Welsh Government, UK and international policy.\n-\tImprove drowning data, evidence and incident review.\n-\tIncrease public awareness of water-related risks.\n-\tStrengthen local Water Safety Partnerships.\n-\tDevelop water safety policies in high-risk local authorities.\n-\tImprove education resources for children and young people.\n-\tReflect the experiences of families affected by drowning.\n-\tSupport work to reduce water-related suicide.\nEnhanced delivery objectives\n-\tTarget communications at underrepresented and higher-risk groups.\n-\tDevelop heatwave and climate-related safety communications.\n-\tCoordinate engagement with local Water Safety Partnerships.\n-\tAccelerate implementation of drowning incident review processes.\n-\tStrengthen collaboration with Public Health Wales.\n-\tSupport local authorities through training and drop-in sessions.\n-\tDevelop additional guidance, training and educational resources, including working with the Welsh Government’s Nofio Ysgol programme.\nAdditional project objectives\n-\tCreate a local authority Water Safety Leadership Framework.\n-\tDeliver inclusive, community-designed media campaigns.\n-\tDevelop water safety training and resources for teachers.\n-\tImprove drowning and incident data collection and reporting.\n-\tProvide practical, immersive water safety programmes for young people.\n-\tShowcase Welsh drowning-prevention practice through a national conference.\nThe Welsh Government requires a delivery partner with appropriate knowledge and the necessary expertise working in the Water Safety & Accident Prevention sector to implement the specified recommendations of the Senedd Petitions Committee, and lead the continuation of the delivery implementation of the WDPS through four key work streams:\n1.\tSecretariat to Water Safety Wales\n2.\tLeadership and strategic management\n3.\tDelivery of Projects from the Water Safety Wales Work Programme\n4.\tAdditional projects\nThe appointed provider will be expected to produce the following outcomes:\na)\tWorking in harm",
-      "value": 1700000,
-      "deadline": null,
-      "clarificationDeadline": null,
-      "region": "UKL, United Kingdom · Aberystwyth, UKL14, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/119318-2026",
-      "stage": "planning",
-      "lots": [],
-      "score": 36,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: immersive.",
-        "The published value is above the studio's usual band. Check whether it is a framework, not one job."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-16T15:10:17Z"
-    },
-    {
-      "id": "fts-ocds-h6vhtk-07d453",
-      "ocid": "ocds-h6vhtk-07d453",
-      "source": "find-a-tender",
-      "title": "London Transport Museum Catering Services: Preliminary Market Engagement",
-      "buyer": "Transport for London",
-      "description": "Transport for London (TfL), working with London Transport Museum (LTM), is undertaking Preliminary Market Engagement (PME) to inform the development of a future catering services concession at the Museum's Covent Garden location.\nLTM welcomes interest from catering and hospitality operators, including SMEs and specialist providers with experience in museums, heritage venues, visitor attractions and comparable environments.\nThe proposed contract will support LTM's visitor experience, commercial objectives and the ongoing LTM50 transformation programme.\nProposed services\nThe anticipated services include:\n- Public café and visitor catering, including secondary and temporary outlets.\n- Daytime hospitality, conferences and events.\n- Evening and out-of-hours event catering opportunities.\n- Catering equipment investment, maintenance and replacement.\n- Staffing, mobilisation, food safety, accessibility and sustainable operations.\nProposed commercial structure\nLTM intends to appoint a single Service Provider under one contract comprising two separately accounted modules:\n- Module A: Exclusive public catering and designated daytime hospitality services, operating under a concession model without a general LTM operating subsidy. Suppliers will propose their Module A concession percentage or percentage structure during the formal tender process.\n- Module B: Preferred but non-exclusive evening and out-of-hours event catering opportunities. LTM and its venue-hire clients may appoint other approved caterers. A fixed 10% commercial percentage is proposed for qualifying Module B services delivered by the appointed Service Provider.\nNo minimum turnover, customer numbers or event volumes are guaranteed.\nContract duration and refurbishment\nThe proposed contract commencement is January 2028, with an initial duration of eight years and an option to extend for up to two additional years.\nThe contract will operate alongside the LTM50 refurbishment programme, which may affect catering facilities, customer access and trading opportunities during the initial contract period.\nPurpose of the engagement\nTfL and LTM are seeking non-binding market feedback on supplier interest, commercial viability, capital investment, refurbishment implications, mobilisation and potential TUPE considerations.\nThe feedback will inform the final service requirements, commercial arrangements and future procurement strategy.\nThis engagement does not constitute an invitation to tender.",
-      "value": null,
-      "deadline": null,
-      "clarificationDeadline": null,
-      "region": "UKI32, United Kingdom · London, UKI41, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/119296-2026",
-      "stage": "planning",
-      "lots": [],
-      "score": 36,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: museum, visitor experience."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-16T14:57:17Z"
     }
   ]
 }
