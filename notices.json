@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:58:50.201Z",
+  "generatedAt": "2026-12-24T13:47:29.202Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
     {
@@ -472,28 +472,6 @@
       ],
       "priority": 0,
       "publishedAt": "2026-12-16T15:15:30Z"
-    },
-    {
-      "id": "fts-ocds-h6vhtk-07d658",
-      "ocid": "ocds-h6vhtk-07d658",
-      "source": "find-a-tender",
-      "title": "WH28 Exhibition AV Interactives Developer",
-      "buyer": "Natural History Museum",
-      "description": "The Supplier will be required to take concept ideas, and design and develop them into tangible interactive experiences. The Supplier will be expected to develop software components, digital games, and 2D graphics for digital media, and liaise with 3D design and technical teams as well as fit out contractors on set build displays and housing for interactives. In addition, the Supplier will need to take a lead on the creative direction and delivery of individual interactives, to ensure the holistic design co-ordination of all digital and physical elements.",
-      "value": 134000,
-      "deadline": null,
-      "clarificationDeadline": null,
-      "region": "UKI, United Kingdom · London, UKI33, United Kingdom",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120206-2026",
-      "stage": "planning",
-      "lots": [],
-      "score": 38,
-      "verdict": "review",
-      "reasons": [
-        "Reads as studio work: exhibition."
-      ],
-      "priority": 0,
-      "publishedAt": "2026-12-18T11:10:45Z"
     }
   ]
 }
