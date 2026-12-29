@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:00:06.162Z",
+  "generatedAt": "2026-12-29T19:54:58.248Z",
   "source": "Find a Tender and Contracts Finder",
   "notices": [
     {
@@ -441,6 +441,28 @@
       ],
       "priority": 0,
       "publishedAt": "2026-12-16T15:15:30Z"
+    },
+    {
+      "id": "fts-ocds-h6vhtk-078e12",
+      "ocid": "ocds-h6vhtk-078e12",
+      "source": "find-a-tender",
+      "title": "Single Procurement of Council Streaming Services and Audio Visual Solutions",
+      "buyer": "London Borough of Lewisham",
+      "description": "The project seeks to consolidate the delivery, maintenance and support of hybrid meeting technology across Lewisham Council's Council Chamber and relevant meeting rooms under a single primary supplier. The scope includes audio-visual equipment upgrades, Microsoft Teams integration, live webcasting, recording and secure storage and ongoing technical support, including evening meetings. It will establish consistent room configurations, clear service ownership and reliable meeting facilities, with capacity for future expansion.\nThe London Borough of Lewisham intends to undertake a procurement exercise for the provision of Audio Visual (AV), Streaming and Hybrid Meeting Room solutions across its civic and corporate estate.\nThe Council is seeking pre-market engagement with suitably qualified suppliers to inform a future procurement covering the potential supply, installation, commissioning, support and maintenance of AV and hybrid meeting technologies.\nThe initial focus of the procurement is expected to include:\n- Council Chamber AV and streaming facilities\n- Civic Suite Committee Rooms\n- Existing hybrid-enabled meeting rooms within the Civic Suite\n- Associated collaboration, conferencing and presentation technologies\n- Ongoing maintenance and support services\n- Replacement, upgrade and modernisation of end-of-life equipment\n- Accessibility solutions including hearing loop systems\n- Integration with Microsoft Teams and other collaboration platforms\nThe Council is exploring a range of commercial options including:\n- Direct purchase of equipment\n- Lease arrangements\n- Managed service provision\n- Hybrid commercial models\nThe outcome of this engagement will help shape the final procurement strategy, technical specification, Leasing Vs Buying approach and contract structure.\nThe Council anticipates that implementation may require a phased approach, including transition from existing arrangements and migration to new solutions.\nCurrent contracts are expected to require continuity arrangements during implementation, commissioning and user acceptance testing.\nIndicative commencement date:\n- Implementation expected from August 2027 onwards\n- Final dates subject to governance approvals, funding approvals and procurement outcomes.\nAreas Where Market Feedback is Specifically Requested\nThe Council is particularly interested in obtaining supplier feedback on:\n- Modern Council Chamber AV / webcasting solutions\n- Committee room and democratic services technologies\n- Streaming and webcast services\n- Microsoft Teams Room integration\n- AV-as-a-Service and leasing models\n- Accessibility and hearing enhancement technologies\n- Support and maintenance models\n- Transition and migration approaches\n- Opportunities for standardisation across multiple locations\n- Sustainability and social value opportunities\n- Potential Routes to Market, including frameworks and Dynamic Markets (section 35 of PA23)\nAdditional Information\nThe Council intends for this procurement to support a long-term, scalable and supportable AV estate that enhances democratic services, hybrid working and public engagement.\nSuppliers should note that the Council may adopt a phased implementation approach, prioritising civic and democratic services locations before expanding to other corporate facilities, subject to funding and governance approvals.",
+      "value": null,
+      "deadline": null,
+      "clarificationDeadline": null,
+      "region": "UKI44, United Kingdom · Catford, UKI44, United Kingdom",
+      "url": "https://www.find-tender.service.gov.uk/Notice/122524-2026",
+      "stage": "planning",
+      "lots": [],
+      "score": 46,
+      "verdict": "review",
+      "reasons": [
+        "Reads as studio work: audio visual, audio-visual."
+      ],
+      "priority": 0,
+      "publishedAt": "2026-12-29T14:03:26Z"
     }
   ]
 }
